@@ -1,0 +1,39 @@
+{
+  "ref": "0103",
+  "marca": "Jeep",
+  "modelo": "Compass",
+  "versao": "Longitude 2.0",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2022,
+  "km": 39000,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": "Cinza",
+  "categoria": "SUV",
+  "preco": 139900,
+  "itens": [
+    "Teto solar",
+    "Partida sem chave",
+    "Faróis full LED",
+    "Carregador por indução"
+  ],
+  "descricao": "SUV completo, pneus novos, revisões em dia.",
+  "origem": "Particular",
+  "status": "disponivel",
+  "destaque": true,
+  "exemplo": true,
+  "fotos": [],
+  "fipe": 142000,
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em concessionária",
+    "Pneus novos"
+  ],
+  "parecer": "SUV completo de proprietário cuidadoso. Conferi pessoalmente: interior impecável e pneus trocados recentemente.",
+  "data_entrada": "2026-11-18",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Baixa quilometragem"
+  ]
+}

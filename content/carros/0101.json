@@ -1,0 +1,42 @@
+{
+  "ref": "0101",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.0 Turbo",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2021,
+  "km": 48000,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "cor": "Prata",
+  "categoria": "Hatch",
+  "preco": 79900,
+  "itens": [
+    "Central multimídia",
+    "Câmera de ré",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "6 airbags"
+  ],
+  "descricao": "Único dono, revisões em concessionária, manual e chave reserva.",
+  "origem": "Loja parceira",
+  "status": "disponivel",
+  "destaque": true,
+  "exemplo": true,
+  "fotos": [],
+  "fipe": 82400,
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em concessionária",
+    "Único dono",
+    "Manual e chave reserva"
+  ],
+  "parecer": "Um dos hatches mais equilibrados da categoria. Este tem revisões todas na concessionária e motor turbo econômico na cidade. Indico para quem quer automático sem gastar muito.",
+  "data_entrada": "2026-11-20",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono",
+    "Abaixo da FIPE"
+  ]
+}

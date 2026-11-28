@@ -1,0 +1,18 @@
+[build]
+  command = "node build.js"
+  publish = "dist"
+
+# Quando o domínio estiver pronto e o conteúdo aprovado, mude INDEXAR para "1"
+[build.environment]
+  INDEXAR = "0"
+
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"

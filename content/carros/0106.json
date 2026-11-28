@@ -1,0 +1,37 @@
+{
+  "ref": "0106",
+  "marca": "Honda",
+  "modelo": "HR-V",
+  "versao": "EXL 1.8",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 58000,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "cor": "Azul",
+  "categoria": "SUV",
+  "preco": 118900,
+  "itens": [
+    "Bancos em couro",
+    "Câmera de ré",
+    "Paddle shift",
+    "Piloto automático"
+  ],
+  "descricao": "Muito bem conservado, histórico de revisões completo.",
+  "origem": "Loja parceira",
+  "status": "vendido",
+  "destaque": false,
+  "exemplo": true,
+  "fotos": [],
+  "fipe": 121000,
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em concessionária"
+  ],
+  "parecer": "Vendido em poucos dias. Se você procura um HR-V, me chama que eu encontro outro no mesmo padrão.",
+  "data_entrada": "2026-10-01",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ]
+}

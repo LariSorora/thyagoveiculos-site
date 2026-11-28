@@ -1,0 +1,88 @@
+# Painel de cadastro (Decap CMS)
+# Para ativar: trocar "repo" pelo repositório do GitHub e configurar o OAuth do GitHub no Netlify.
+backend:
+  name: github
+  repo: LariSorora/thyagoveiculos-site
+  branch: main
+
+locale: pt
+site_url: https://thyagoveiculos.com.br
+display_url: https://thyagoveiculos.com.br
+media_folder: static/assets/carros
+public_folder: /assets/carros
+
+collections:
+  - name: carros
+    label: Carros
+    label_singular: Carro
+    folder: content/carros
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: ref
+    slug: "{{ref}}"
+    summary: "{{ref}} · {{marca}} {{modelo}} {{ano_modelo}} · {{status}}"
+    sortable_fields: [ref, marca, preco, status]
+    view_filters:
+      - { label: Disponíveis, field: status, pattern: disponivel }
+      - { label: Vendidos, field: status, pattern: vendido }
+    fields:
+      - { name: status, label: Situação, widget: select, default: disponivel, options: [{ label: Disponível, value: disponivel }, { label: Reservado, value: reservado }, { label: Vendido, value: vendido }] }
+      - { name: ref, label: "Código (REF)", widget: string, hint: "Número único do carro, ex.: 0107. Aparece na mensagem do WhatsApp." }
+      - { name: marca, label: Marca, widget: string }
+      - { name: modelo, label: Modelo, widget: string }
+      - { name: versao, label: Versão, widget: string, hint: "Ex.: LT 1.0 Turbo" }
+      - { name: ano_fabricacao, label: Ano de fabricação, widget: number, value_type: int }
+      - { name: ano_modelo, label: Ano do modelo, widget: number, value_type: int }
+      - { name: km, label: Quilometragem, widget: number, value_type: int }
+      - { name: preco, label: "Preço (R$)", widget: number, value_type: int }
+      - { name: cambio, label: Câmbio, widget: select, options: [Manual, Automático, CVT, Automatizado] }
+      - { name: combustivel, label: Combustível, widget: select, default: Flex, options: [Flex, Gasolina, Etanol, Diesel, Híbrido, Elétrico] }
+      - { name: categoria, label: Categoria, widget: select, options: [Hatch, Sedã, SUV, Picape, Minivan, Utilitário] }
+      - { name: cor, label: Cor, widget: string }
+      - { name: origem, label: Tipo de vendedor, widget: select, required: true, default: Loja parceira, options: [Loja parceira, Particular], hint: "Obrigatório. Aparece no anúncio para o comprador saber com quem vai negociar." }
+      - { name: preco_anterior, label: "Preço anterior (R$)", widget: number, value_type: int, required: false, hint: "Preencha só se baixou o preço. Mostra o selo 'Baixou o preço'." }
+      - { name: fipe, label: "Valor FIPE (R$)", widget: number, value_type: int, required: false, hint: "Mostra quanto o carro está abaixo da FIPE." }
+      - { name: data_entrada, label: Data de entrada no catálogo, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Até 10 dias aparece o selo 'Novo no catálogo'." }
+      - name: etiquetas
+        label: Etiquetas (Seleção Premium)
+        widget: select
+        multiple: true
+        required: false
+        hint: "Qualquer etiqueta coloca o carro na Seleção Premium. 'Abaixo da FIPE' entra sozinha quando o valor FIPE é maior que o preço."
+        options: ["Laudo cautelar 100%", "Laudo cautelar aprovado", "Baixa quilometragem", "Único dono", "Abaixo da FIPE"]
+      - name: curadoria
+        label: Informações verificadas deste carro
+        widget: select
+        multiple: true
+        required: false
+        options: ["Laudo cautelar aprovado", "Documentação conferida", "Revisões em concessionária", "Revisões em dia", "Único dono", "Manual e chave reserva", "Pneus novos", "Sem detalhes de funilaria", "Garantia de fábrica"]
+      - { name: parecer, label: Por que eu indico este carro, widget: text, required: false, hint: "2 ou 3 frases suas sobre este carro. É o texto que mais vende e ajuda no Google." }
+      - { name: fotos, label: Fotos, widget: list, field: { name: foto, label: Foto, widget: image }, hint: "A primeira foto é a capa." }
+      - { name: video, label: Link do vídeo, widget: string, required: false, hint: "YouTube ou Instagram." }
+      - { name: itens, label: Itens de destaque, widget: list, required: false }
+      - { name: descricao, label: Descrição, widget: text, required: false }
+      - { name: destaque, label: Mostrar na página inicial, widget: boolean, default: false, required: false }
+      - { name: exemplo, label: Carro de exemplo, widget: boolean, default: false, required: false }
+
+  - name: entregas
+    label: Entregas
+    label_singular: Entrega
+    folder: content/entregas
+    media_folder: /static/assets/entregas
+    public_folder: /assets/entregas
+    extension: json
+    format: json
+    create: true
+    delete: true
+    identifier_field: cliente
+    slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
+    summary: "{{cliente}} · {{carro}}"
+    fields:
+      - { name: foto, label: Foto da entrega, widget: image, hint: "Só use com autorização do cliente." }
+      - { name: cliente, label: Nome do cliente, widget: string, hint: "Pode ser só o primeiro nome." }
+      - { name: carro, label: Carro, widget: string }
+      - { name: cidade, label: Cidade, widget: string, required: false }
+      - { name: depoimento, label: Depoimento, widget: text, required: false }
+      - { name: data, label: Data, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false }
