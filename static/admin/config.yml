@@ -4,6 +4,10 @@ backend:
   name: github
   repo: LariSorora/thyagoveiculos-site
   branch: main
+  # O login do painel usa o serviço de autenticação do Netlify (gratuito, não gasta créditos),
+  # mesmo com o site hospedado no Cloudflare Pages. Não excluir o projeto no Netlify.
+  base_url: https://api.netlify.com
+  site_domain: thyagoveiculosrp.netlify.app
 
 locale: pt
 site_url: https://thyagoveiculos.com.br
@@ -21,6 +25,7 @@ collections:
     create: true
     delete: true
     identifier_field: ref
+    editor: { preview: false }
     slug: "{{ref}}"
     summary: "{{ref}} · {{marca}} {{modelo}} {{ano_modelo}} · {{status}}"
     sortable_fields: [ref, marca, preco, status]
@@ -44,7 +49,7 @@ collections:
       - { name: origem, label: Tipo de vendedor, widget: select, required: true, default: Loja parceira, options: [Loja parceira, Particular], hint: "Obrigatório. Aparece no anúncio para o comprador saber com quem vai negociar." }
       - { name: preco_anterior, label: "Preço anterior (R$)", widget: number, value_type: int, required: false, hint: "Preencha só se baixou o preço. Mostra o selo 'Baixou o preço'." }
       - { name: fipe, label: "Valor FIPE (R$)", widget: number, value_type: int, required: false, hint: "Mostra quanto o carro está abaixo da FIPE." }
-      - { name: data_entrada, label: Data de entrada no catálogo, widget: datetime, format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Até 10 dias aparece o selo 'Novo no catálogo'." }
+      - { name: data_entrada, label: Data de entrada no catálogo, widget: datetime, default: "{{now}}", format: "YYYY-MM-DD", date_format: "DD/MM/YYYY", time_format: false, hint: "Já vem com a data de hoje. Até 10 dias aparece o selo 'Novo no catálogo'." }
       - name: etiquetas
         label: Etiquetas (Seleção Premium)
         widget: select
@@ -59,12 +64,11 @@ collections:
         required: false
         options: ["Laudo cautelar aprovado", "Documentação conferida", "Revisões em concessionária", "Revisões em dia", "Único dono", "Manual e chave reserva", "Pneus novos", "Sem detalhes de funilaria", "Garantia de fábrica"]
       - { name: parecer, label: Por que eu indico este carro, widget: text, required: false, hint: "2 ou 3 frases suas sobre este carro. É o texto que mais vende e ajuda no Google." }
-      - { name: fotos, label: Fotos, widget: list, field: { name: foto, label: Foto, widget: image }, hint: "A primeira foto é a capa." }
+      - { name: fotos, label: Fotos (opcional), widget: list, required: false, field: { name: foto, label: Foto, widget: image }, hint: "Jeito mais rápido: suba todas as fotos de uma vez no GitHub, numa pasta com o código REF dentro de static/assets/carros (ex.: static/assets/carros/0107). O site encontra sozinho. Use este campo só para adicionar uma foto avulsa." }
       - { name: video, label: Link do vídeo, widget: string, required: false, hint: "YouTube ou Instagram." }
       - { name: itens, label: Itens de destaque, widget: list, required: false }
       - { name: descricao, label: Descrição, widget: text, required: false }
       - { name: destaque, label: Mostrar na página inicial, widget: boolean, default: false, required: false }
-      - { name: exemplo, label: Carro de exemplo, widget: boolean, default: false, required: false }
 
   - name: entregas
     label: Entregas
@@ -77,6 +81,7 @@ collections:
     create: true
     delete: true
     identifier_field: cliente
+    editor: { preview: false }
     slug: "{{year}}-{{month}}-{{day}}-{{slug}}"
     summary: "{{cliente}} · {{carro}}"
     fields:

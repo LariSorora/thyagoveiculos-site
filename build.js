@@ -23,18 +23,54 @@ const km = v => Number(v).toLocaleString('pt-BR') + ' km';
 const wa = msg => `https://wa.me/${site.whatsapp}?text=${encodeURIComponent(msg)}`;
 const write = (rel, html) => { const f = path.join(OUT, rel); fs.mkdirSync(path.dirname(f), { recursive: true }); fs.writeFileSync(f, html); };
 const abs = p => site.url.replace(/\/$/, '') + p;
-const lerPasta = dir => { const d = path.join(ROOT, dir); return fs.existsSync(d) ? fs.readdirSync(d).filter(f => f.endsWith('.json')).map(f => JSON.parse(fs.readFileSync(path.join(d, f), 'utf8'))) : []; };
+const avisos = [];
+const lerPasta = dir => {
+  const d = path.join(ROOT, dir);
+  if (!fs.existsSync(d)) return [];
+  return fs.readdirSync(d).filter(f => f.endsWith('.json')).map(f => {
+    try { const o = JSON.parse(fs.readFileSync(path.join(d, f), 'utf8')); o._arquivo = f; return o; }
+    catch (e) { avisos.push(`${dir}/${f} ignorado: JSON inválido (${e.message})`); return null; }
+  }).filter(Boolean);
+};
+// "79.900", "R$ 79.900,00" ou 79900 viram 79900
+const numero = v => typeof v === 'number' ? v : Number(String(v ?? '').replace(/[^\d,]/g, '').replace(/,\d{1,2}$/, '').replace(/,/g, '')) || 0;
+const EXT_FOTO = /\.(jpe?g|png|webp)$/i;
+// Fotos da pasta static/assets/carros/<REF>/, em ordem de nome (a primeira é a capa)
+const fotosDaPasta = ref => {
+  const d = path.join(ROOT, 'static/assets/carros', String(ref));
+  if (!fs.existsSync(d) || !fs.statSync(d).isDirectory()) return [];
+  return fs.readdirSync(d).filter(f => EXT_FOTO.test(f)).sort((a, b) => a.localeCompare(b, 'pt-BR', { numeric: true })).map(f => `/assets/carros/${encodeURIComponent(String(ref))}/${encodeURIComponent(f)}`);
+};
 const plural = (n, s, p) => `${n} ${n === 1 ? s : p}`;
 const md = s => esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>');
 
 // ---------- dados ----------
 const carros = lerPasta('content/carros')
+  .filter(c => {
+    const falta = ['ref', 'marca', 'modelo', 'ano_modelo', 'preco', 'km'].filter(k => !c[k]);
+    if (falta.length) { avisos.push(`content/carros/${c._arquivo} ignorado: faltam ${falta.join(', ')}`); return false; }
+    return true;
+  })
+  .map(c => {
+    c.ref = String(c.ref).trim();
+    c.status = ['disponivel', 'reservado', 'vendido'].includes(c.status) ? c.status : 'disponivel';
+    for (const k of ['ano_fabricacao', 'ano_modelo', 'km', 'preco', 'preco_anterior', 'fipe']) if (c[k] !== undefined && c[k] !== '') c[k] = numero(c[k]);
+    c.ano_fabricacao = c.ano_fabricacao || c.ano_modelo;
+    c.versao = c.versao || '';
+    for (const k of ['cambio', 'combustivel', 'categoria', 'cor']) c[k] = c[k] || '';
+    c.fotos = [...(c.fotos || []), ...fotosDaPasta(c.ref)].filter((f, i, a) => f && a.indexOf(f) === i);
+    return c;
+  })
+  .filter(c => {
+    if (c.fotos.length || c.exemplo) return true;
+    avisos.push(`Carro ${c.ref} (${c.marca} ${c.modelo}) fora do site: ainda sem fotos`);
+    return false;
+  })
   .map(c => {
     c.titulo = `${c.marca} ${c.modelo} ${c.versao}`.trim();
     c.ano = `${c.ano_fabricacao}/${c.ano_modelo}`;
     c.slug = slugify(`${c.marca} ${c.modelo} ${c.versao} ${c.ano_modelo} rio preto ${c.ref}`);
     c.url = `/carros/${c.slug}/`;
-    c.fotos = (c.fotos || []).filter(Boolean);
     c.capa = c.fotos[0] || '/assets/carro-placeholder.svg';
     c.vendido = c.status === 'vendido';
     c.curadoria = (c.curadoria || []).filter(Boolean);
@@ -109,7 +145,7 @@ function analytics() {
 const migalhasLd = itens => ({ '@context': 'https://schema.org', '@type': 'BreadcrumbList', itemListElement: itens.map(([nome, url], i) => ({ '@type': 'ListItem', position: i + 1, name: nome, item: abs(url) })) });
 const migalhasHtml = itens => `<nav class="trilha" aria-label="Você está em">${itens.map(([n, u], i) => i < itens.length - 1 ? `<a href="${u}">${esc(n)}</a><span>/</span>` : `<span>${esc(n)}</span>`).join('')}</nav>`;
 
-function page({ title, desc, path: p, body, og, jsonld = [], ativo = '', noindex = false }) {
+function page({ title, desc, path: p, body, og, jsonld = [], ativo = '', noindex = false, barra = '' }) {
   if (!noindex) sitemap.push(p);
   const nav = [['/carros/', 'Carros'], ['/carros/premium/', 'Premium'], ['/car-hunter/', 'Car Hunter'], ['/vender-meu-carro/', 'Vender meu carro'], ['/#como-funciona', 'Como funciona'], ['/#avaliacoes', 'Avaliações']];
   return `<!doctype html>
@@ -142,7 +178,7 @@ ${site.bing_verificacao ? `<meta name="msvalidate.01" content="${esc(site.bing_v
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 ${analytics()}
 </head>
-<body>
+<body${barra ? ' class="com-barra"' : ''}>
 ${temExemplo && !INDEXAR ? '<div class="aviso-prototipo">Protótipo para aprovação. Os carros e as entregas exibidos são exemplos.</div>' : ''}
 <header class="topo">
   <div class="wrap topo-in">
@@ -190,7 +226,7 @@ ${body}
     <p>© ${HOJE.getFullYear()} ${esc(site.identificacao)}${site.cnpj ? ' · CNPJ ' + esc(site.cnpj) : ''}. Textos, fotos e marca protegidos pela Lei 9.610/98. Reprodução proibida sem autorização.</p>
   </div>
 </footer>
-<a class="wa-flutuante" href="${wa(MSG.geral)}" data-wa="flutuante" aria-label="Conversar no WhatsApp">${ico.wa}</a>
+${barra || `<a class="wa-flutuante" href="${wa(MSG.geral)}" data-wa="flutuante" aria-label="Conversar no WhatsApp">${ico.wa}</a>`}
 <script src="/assets/site.js" defer></script>
 </body>
 </html>`;
@@ -229,7 +265,7 @@ function cardCarro(c) {
 </article>`;
 }
 
-const chipsMarcas = (atual = '') => `<nav class="chips" aria-label="Marcas">${marcas.map(m => `<a href="/carros/${m.slug}/"${m.slug === atual ? ' aria-current="page"' : ''}>${esc(m.nome)} <span>${m.n}</span></a>`).join('')}</nav>`;
+const chipsMarcas = (atual = '') => `<nav class="chips" aria-label="Marcas">${premium.length ? `<a class="chip-premium" href="/carros/premium/">Premium <span>${premium.length}</span></a>` : ''}${marcas.map(m => `<a href="/carros/${m.slug}/"${m.slug === atual ? ' aria-current="page"' : ''}>${esc(m.nome)} <span>${m.n}</span></a>`).join('')}</nav>`;
 
 const ctaFinal = (titulo, texto, msg, rotulo, origem) => `<section class="cta-final">
   <div class="wrap cta-in">
@@ -272,7 +308,7 @@ const avaliacoes = () => `<section class="secao secao-clara" id="avaliacoes">
       <div><p class="sobretitulo">Avaliações no Google</p><h2>O que dizem os clientes</h2></div>
       <div class="nota-resumo"><strong>${esc(site.google_nota)}</strong><span class="estrelas">${ico.estrela.repeat(5)}</span><span>${site.google_avaliacoes} avaliações no Google</span></div>
     </div>
-    ${reviews.length ? `<div class="grade-reviews">${reviews.slice(0, 6).map(r => `<figure class="review">
+    ${reviews.length ? `<div class="grade-reviews carrossel">${reviews.slice(0, 6).map(r => `<figure class="review">
       <span class="estrelas" aria-label="${Number(r.nota)} de 5 estrelas">${ico.estrela.repeat(Math.round(Number(r.nota)))}</span>
       <blockquote>${esc(r.texto.length > 320 ? r.texto.slice(0, 317).replace(/\s+\S*$/, '') + '...' : r.texto)}</blockquote>
       <figcaption><b>${esc(r.autor)}</b>${r.data ? `<span>${mesAno(r.data)}</span>` : ''}</figcaption>
@@ -288,7 +324,7 @@ function secaoEntregas() {
   return `<section class="secao" id="entregas">
   <div class="wrap">
     <div class="cab-secao"><p class="sobretitulo">Entregas</p><h2>Clientes que já estão de carro novo</h2><p class="lead">Alguns dos clientes que compraram com o meu atendimento.</p></div>
-    <div class="grade-entregas">${itens}</div>
+    <div class="grade-entregas carrossel">${itens}</div>
   </div>
 </section>`;
 }
@@ -308,16 +344,22 @@ function filtrosHtml(lista) {
   const cambios = [...new Set(lista.map(c => c.cambio))].sort();
   const etqs = ETIQUETAS.filter(e => lista.some(c => c.etiquetas.includes(e)));
   return `<form class="filtros" id="filtros" role="search" onsubmit="return false">
-      <div class="campo-busca">${ico.lupa}<label for="fq" class="sr">Marca ou modelo</label><input id="fq" name="q" placeholder="Marca ou modelo"></div>
-      <label class="sr" for="fcat">Categoria</label><select id="fcat"><option value="">Categoria</option>${cats.map(c => `<option>${esc(c)}</option>`).join('')}</select>
-      <label class="sr" for="fcambio">Câmbio</label><select id="fcambio"><option value="">Câmbio</option>${cambios.map(c => `<option>${esc(c)}</option>`).join('')}</select>
-      <label class="sr" for="fpreco">Preço máximo</label><select id="fpreco"><option value="">Preço</option>${[50000, 70000, 90000, 120000, 150000, 200000].map(v => `<option value="${v}">Até ${brl(v)}</option>`).join('')}</select>
-      ${etqs.length ? `<label class="sr" for="fetiq">Etiqueta</label><select id="fetiq"><option value="">Etiqueta</option>${etqs.map(e => `<option>${esc(e)}</option>`).join('')}</select>` : ''}
-      <label class="sr" for="fano">Ano mínimo</label><select id="fano"><option value="">Ano</option>${[2024, 2022, 2020, 2018, 2015].map(v => `<option value="${v}">${v} ou mais novo</option>`).join('')}</select>
+      <div class="campo-busca">${ico.lupa}<label for="fq" class="sr">Marca ou modelo</label><input id="fq" name="q" placeholder="Buscar marca ou modelo" enterkeyhint="search"></div>
+      <details class="filtros-mais" id="filtros-mais">
+        <summary><span>Filtros</span><b class="filtros-n" id="filtros-n"></b></summary>
+        <div class="filtros-campos">
+          <label><span>Categoria</span><select id="fcat"><option value="">Todas</option>${cats.map(c => `<option>${esc(c)}</option>`).join('')}</select></label>
+          <label><span>Câmbio</span><select id="fcambio"><option value="">Todos</option>${cambios.map(c => `<option>${esc(c)}</option>`).join('')}</select></label>
+          <label><span>Preço até</span><select id="fpreco"><option value="">Qualquer</option>${[50000, 70000, 90000, 120000, 150000, 200000].map(v => `<option value="${v}">${brl(v)}</option>`).join('')}</select></label>
+          ${etqs.length ? `<label><span>Etiqueta</span><select id="fetiq"><option value="">Todas</option>${etqs.map(e => `<option>${esc(e)}</option>`).join('')}</select></label>` : ''}
+          <label><span>Ano a partir de</span><select id="fano"><option value="">Qualquer</option>${[2024, 2022, 2020, 2018, 2015].map(v => `<option value="${v}">${v}</option>`).join('')}</select></label>
+          <button type="button" class="btn btn-linha btn-sm filtros-limpar" id="filtros-limpar">Limpar filtros</button>
+        </div>
+      </details>
     </form>
     <div class="barra-lista">
       <p class="contagem" id="contagem" aria-live="polite"></p>
-      <label class="ordenar"><span>Ordenar:</span><select id="fordem"><option value="">Mais recentes</option><option value="preco-asc">Menor preço</option><option value="preco-desc">Maior preço</option><option value="km-asc">Menor km</option><option value="ano-desc">Mais novo</option></select></label>
+      <label class="ordenar"><span>Ordenar</span><select id="fordem"><option value="">Mais recentes</option><option value="preco-asc">Menor preço</option><option value="preco-desc">Maior preço</option><option value="km-asc">Menor km</option><option value="ano-desc">Mais novo</option></select></label>
     </div>`;
 }
 
@@ -327,7 +369,7 @@ function paginaLista({ p, title, desc, h1, sobretitulo, intro, lista, crumbs, ch
     title, desc, path: p, ativo: '/carros/',
     jsonld: [listaLd(disp), migalhasLd(crumbs)],
     body: `
-<section class="cab-pagina">
+<section class="cab-pagina cab-compacta">
   <div class="wrap">
     ${migalhasHtml(crumbs)}
     <p class="sobretitulo">${sobretitulo}</p>
@@ -455,7 +497,7 @@ ${premium.length ? `<section class="secao secao-premium" id="premium">
       <div><p class="sobretitulo">${ico.premium}Seleção Premium</p><h2>Os carros que se destacam no catálogo</h2><p class="lead">Cada carro desta seleção tem pelo menos um diferencial comprovado: laudo cautelar, laudo 100%, baixa quilometragem, único dono ou preço abaixo da FIPE. As etiquetas de cada anúncio mostram quais ele tem.</p></div>
       <a class="link-seta" href="/carros/premium/">Ver toda a Seleção Premium ${ico.seta}</a>
     </div>
-    <div class="grade-carros">${premium.slice(0, 3).map(cardCarro).join('')}</div>
+    <div class="grade-carros carrossel">${premium.slice(0, 3).map(cardCarro).join('')}</div>
   </div>
 </section>` : ''}
 
@@ -466,7 +508,7 @@ ${premium.length ? `<section class="secao secao-premium" id="premium">
       <a class="link-seta" href="/carros/">Ver todos os carros ${ico.seta}</a>
     </div>
     ${chipsMarcas()}
-    <div class="grade-carros">${destaques.map(cardCarro).join('')}</div>
+    <div class="grade-carros carrossel">${destaques.map(cardCarro).join('')}</div>
     <div class="atalhos">
       ${premium.length ? `<a href="/carros/premium/" class="atalho-premium"><b>Seleção Premium</b><span>${plural(premium.length, 'carro', 'carros')}</span></a>` : ''}
       ${categorias.map(c => `<a href="/carros/${c.slug}/"><b>${esc(c.plural)}</b><span>${plural(c.n, 'carro', 'carros')}</span></a>`).join('')}
@@ -552,7 +594,7 @@ write('carros/index.html', page({
   path: '/carros/', ativo: '/carros/',
   jsonld: [negocioLd, listaLd(disponiveis), migalhasLd([['Início', '/'], ['Carros', '/carros/']])],
   body: `
-<section class="cab-pagina">
+<section class="cab-pagina cab-compacta">
   <div class="wrap">
     <p class="sobretitulo">Catálogo</p>
     <h1>Seminovos e usados em São José do Rio Preto e região</h1>
@@ -681,14 +723,22 @@ for (const c of carros) {
       ? `${c.titulo} ${c.ano_modelo} já foi vendido. Procura um parecido em ${site.cidade}? O Thyago procura nas lojas parceiras para você.`
       : `${c.titulo} ${c.ano}, ${km(c.km)}, ${c.cambio.toLowerCase()}, por ${brl(c.preco)} em ${site.cidade}.${c.etiquetas.length ? ' ' + c.etiquetas.join(', ') + '.' : ''} Simulação de financiamento e avaliação da troca com consultor.`,
     path: c.url, og: c.capa.endsWith('.svg') ? null : c.capa, ativo: '/carros/', jsonld: [carLd, migalhasLd(crumbs)],
+    barra: `<div class="barra-carro"><div class="barra-info"><span>${esc(c.modelo)} ${c.ano_modelo}</span><strong>${c.vendido ? 'Vendido' : brl(c.preco)}</strong></div><a class="btn btn-wa" href="${wa(c.vendido ? MSG.parecido(c) : MSG.carro(c))}" data-wa="barra" data-ref="${esc(c.ref)}">${ico.wa}<span>${c.vendido ? 'Quero um parecido' : 'Quero este carro'}</span></a></div>`,
     body: `
 <section class="carro">
   <div class="wrap">
     ${migalhasHtml(crumbs)}
     <div class="carro-grid">
-      <div class="galeria">
-        <div class="galeria-principal"><img id="foto-principal" src="${esc(fotos[0])}" alt="${esc(c.titulo)} ${c.ano_modelo} ${esc(c.cor)} à venda em ${esc(site.cidade)}, foto 1" width="1200" height="820">${selos(c)}</div>
-        ${fotos.length > 1 ? `<div class="galeria-miniaturas">${fotos.map((f, i) => `<button data-foto="${esc(f)}" aria-label="Ver foto ${i + 1}"><img src="${esc(f)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
+      <div class="galeria" data-galeria>
+        <div class="g-palco">
+          <div class="g-trilho" tabindex="0" aria-label="Fotos do ${esc(c.titulo)}">${fotos.map((f, i) => `<img src="${esc(f)}" alt="${esc(c.titulo)} ${c.ano_modelo} ${esc(c.cor)} à venda em ${esc(site.cidade)}, foto ${i + 1}" width="1600" height="1067" data-i="${i}"${i ? ' loading="lazy"' : ' fetchpriority="high"'}>`).join('')}</div>
+          ${selos(c)}
+          ${fotos.length > 1 ? `<span class="g-contador"><b>1</b> / ${fotos.length}</span>
+          <button class="g-seta g-ant" type="button" aria-label="Foto anterior">${ico.seta}</button>
+          <button class="g-seta g-prox" type="button" aria-label="Próxima foto">${ico.seta}</button>` : ''}
+          ${!c.capa.endsWith('.svg') ? `<button class="g-ampliar" type="button">${ico.lupa}<span>Ver ${fotos.length > 1 ? `as ${fotos.length} fotos` : 'foto'} em tela cheia</span></button>` : ''}
+        </div>
+        ${fotos.length > 1 ? `<div class="g-miniaturas">${fotos.map((f, i) => `<button type="button" data-i="${i}" aria-label="Ver foto ${i + 1}"${i ? '' : ' aria-current="true"'}><img src="${esc(f)}" alt="" loading="lazy"></button>`).join('')}</div>` : ''}
         ${yt ? `<div class="video"><iframe src="https://www.youtube-nocookie.com/embed/${yt}" title="Vídeo do ${esc(c.titulo)}" loading="lazy" allowfullscreen></iframe></div>` : c.video ? `<a class="btn btn-linha btn-video" href="${esc(c.video)}" target="_blank" rel="noopener">${ico.play}<span>Assistir vídeo do carro</span></a>` : ''}
       </div>
       <div class="carro-info">
@@ -732,7 +782,7 @@ for (const c of carros) {
     ${avisoCarro}
   </div>
 </section>
-${outros.length ? `<section class="secao secao-clara"><div class="wrap"><div class="cab-secao cab-linha"><div><h2>Outras opções</h2></div><a class="link-seta" href="/carros/">Ver todos os carros ${ico.seta}</a></div><div class="grade-carros">${outros.map(cardCarro).join('')}</div></div></section>` : ''}
+${outros.length ? `<section class="secao secao-clara"><div class="wrap"><div class="cab-secao cab-linha"><div><h2>Outras opções</h2></div><a class="link-seta" href="/carros/">Ver todos os carros ${ico.seta}</a></div><div class="grade-carros carrossel">${outros.map(cardCarro).join('')}</div></div></section>` : ''}
 `,
   }));
 }
@@ -907,5 +957,6 @@ write('robots.txt', INDEXAR
 
 // ---------- proteção: compactação e marca d'água ----------
 require('./src/pos-build.js')(OUT).then(r => {
+  avisos.forEach(a => console.warn('AVISO: ' + a));
   console.log(`OK: ${carros.length} carros, ${sitemap.length} páginas no sitemap, ${premium.length} premium, indexação ${INDEXAR ? 'LIBERADA' : 'bloqueada'}. ${r}`);
 }).catch(e => { console.error(e); process.exit(1); });
