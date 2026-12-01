@@ -57,6 +57,8 @@ const disponiveis = carros.filter(c => !c.vendido);
 const premium = disponiveis.filter(c => c.premium);
 const entregas = lerPasta('content/entregas').sort((a, b) => String(b.data || '').localeCompare(String(a.data || '')));
 const temExemplo = carros.some(c => c.exemplo);
+const avaliacoesArq = path.join(ROOT, 'content/avaliacoes.json');
+const reviews = fs.existsSync(avaliacoesArq) ? JSON.parse(fs.readFileSync(avaliacoesArq, 'utf8')).filter(r => r.texto && Number(r.nota) >= 4).sort((a, b) => String(b.data || '').localeCompare(String(a.data || ''))) : [];
 
 const MSG = {
   geral: 'Olá, Thyago! Vim pelo site e quero ajuda para encontrar um carro.',
@@ -141,7 +143,7 @@ ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</scri
 ${analytics()}
 </head>
 <body>
-${temExemplo && !INDEXAR ? '<div class="aviso-prototipo">Protótipo para aprovação. Os carros, as entregas e o espaço das avaliações são exemplos.</div>' : ''}
+${temExemplo && !INDEXAR ? '<div class="aviso-prototipo">Protótipo para aprovação. Os carros e as entregas exibidos são exemplos.</div>' : ''}
 <header class="topo">
   <div class="wrap topo-in">
     ${logo()}
@@ -251,6 +253,7 @@ const negocioLd = {
   address: { '@type': 'PostalAddress', addressLocality: site.cidade, addressRegion: site.estado, addressCountry: 'BR' },
   areaServed: site.regiao.map(c => ({ '@type': 'City', name: c })),
   sameAs: [site.instagram, site.facebook, site.google_perfil].filter(Boolean),
+  founder: { '@type': 'Person', name: 'Thyago', jobTitle: 'Consultor automotivo e car hunter', image: abs('/assets/thyago.jpg') },
   aggregateRating: site.google_avaliacoes ? { '@type': 'AggregateRating', ratingValue: String(site.google_nota).replace(',', '.'), reviewCount: site.google_avaliacoes, bestRating: '5' } : undefined,
   openingHoursSpecification: { '@type': 'OpeningHoursSpecification', dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'], opens: '08:00', closes: '23:00' },
   makesOffer: [
@@ -262,14 +265,19 @@ const negocioLd = {
 
 const numeros = () => `<ul class="numeros">${site.numeros.map(n => `<li><strong>${esc(n.valor)}</strong><span>${esc(n.rotulo)}</span></li>`).join('')}</ul>`;
 
+const mesAno = d => { const x = new Date(String(d).slice(0, 10) + 'T12:00:00'); return isNaN(x) ? '' : x.toLocaleDateString('pt-BR', { month: 'long', year: 'numeric' }); };
 const avaliacoes = () => `<section class="secao secao-clara" id="avaliacoes">
   <div class="wrap">
-    <div class="cab-secao"><p class="sobretitulo">Avaliações no Google</p><h2>O que dizem os clientes</h2></div>
-    <div class="avaliacoes-widget" data-widget="avaliacoes-google">
-      <div class="nota-google"><strong>${esc(site.google_nota)}</strong><span class="estrelas">${ico.estrela.repeat(5)}</span><span>${site.google_avaliacoes} avaliações no Google</span></div>
-      <div class="widget-placeholder"><p><b>Espaço do widget de avaliações.</b> As avaliações reais do Perfil da Empresa no Google aparecem aqui, atualizadas automaticamente.</p></div>
+    <div class="cab-secao cab-linha">
+      <div><p class="sobretitulo">Avaliações no Google</p><h2>O que dizem os clientes</h2></div>
+      <div class="nota-resumo"><strong>${esc(site.google_nota)}</strong><span class="estrelas">${ico.estrela.repeat(5)}</span><span>${site.google_avaliacoes} avaliações no Google</span></div>
     </div>
-    <p class="centro"><a class="link-seta" href="${esc(site.google_perfil)}" target="_blank" rel="noopener">Ver todas as avaliações no Google ${ico.seta}</a></p>
+    ${reviews.length ? `<div class="grade-reviews">${reviews.slice(0, 6).map(r => `<figure class="review">
+      <span class="estrelas" aria-label="${Number(r.nota)} de 5 estrelas">${ico.estrela.repeat(Math.round(Number(r.nota)))}</span>
+      <blockquote>${esc(r.texto.length > 320 ? r.texto.slice(0, 317).replace(/\s+\S*$/, '') + '...' : r.texto)}</blockquote>
+      <figcaption><b>${esc(r.autor)}</b>${r.data ? `<span>${mesAno(r.data)}</span>` : ''}</figcaption>
+    </figure>`).join('')}</div>` : ''}
+    <p class="centro"><a class="btn btn-linha" href="${esc(site.google_perfil)}" target="_blank" rel="noopener">Ver todas as ${site.google_avaliacoes} avaliações no Google ${ico.seta}</a></p>
   </div>
 </section>`;
 
@@ -507,7 +515,7 @@ ${premium.length ? `<section class="secao secao-premium" id="premium">
 
 <section class="secao secao-escura" id="sobre">
   <div class="wrap sobre">
-    <div class="sobre-foto"><div class="foto-placeholder">Foto do Thyago</div></div>
+    <div class="sobre-foto"><img src="/assets/thyago.jpg" alt="Thyago, consultor automotivo e car hunter da ${esc(site.nome)} em ${esc(site.cidade)}" width="900" height="900" loading="lazy"></div>
     <div class="sobre-txt">
       <p class="sobretitulo">Quem cuida da sua compra</p>
       <h2>Prazer, eu sou o Thyago.</h2>
