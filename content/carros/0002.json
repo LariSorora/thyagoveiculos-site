@@ -1,22 +1,35 @@
 {
+  "destaque": true,
+  "km": 47000,
+  "data_entrada": "2026-12-02",
+  "ano_modelo": 2023,
+  "cor": "Prata",
+  "modelo": "Voyage",
+  "descricao": "Veículo em excelente estado de conservação, com pneus novos, revisões em dia, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60 vezes, sujeito à análise de crédito, e cartão em até 18 vezes, mediante consulta de taxas e condições.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Voyage para quem busca um sedã versátil para o trabalho e viagens em família. Com apenas 47.000 km, revisões em dia, pneus novos e porta-malas de 480 litros, oferece praticidade, conforto e espaço para a rotina.",
+  "preco": 58900,
+  "fotos": [
+    "/assets/carros/28a4a8d7-e0de-40fa-9f7a-cc31940a45ab.jpg",
+    "/assets/carros/f13415d4-5db2-4dee-af1a-34abf7256585.jpg",
+    "/assets/carros/f5a71c1a-fdbf-4bda-bf65-ffc053c6768f.jpg",
+    "/assets/carros/33019667-8a36-4b0d-8ef4-791b3b9ed3bd.jpg",
+    "/assets/carros/3d2e700a-9888-4b38-a11f-fb04d3f454b2.jpg",
+    "/assets/carros/e65d1278-c3df-4732-be4c-099f9402b560.jpg",
+    "/assets/carros/b53270b7-3ff4-438d-a894-aeb94e6c2e92.jpg",
+    "/assets/carros/c31144a3-d683-477b-b47e-ab8904ffc4bd.jpg",
+    "/assets/carros/2b12d8fe-4969-401d-8358-d70a04224e10.jpg",
+    "/assets/carros/5e26a0de-4ff8-41be-890e-86f3ff371bb8.jpg",
+    "/assets/carros/2c81578b-5019-4b9f-affe-c03ae873087c.jpg"
+  ],
+  "ano_fabricacao": 2022,
   "status": "disponivel",
   "ref": "0002",
-  "marca": "Volkswagen",
-  "modelo": "Voyage",
-  "versao": "1.0 MPI 12V",
-  "ano_fabricacao": 2022,
-  "ano_modelo": 2023,
-  "km": 47000,
-  "preco": 58900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-02",
-  "etiquetas": [
-    "Baixa quilometragem"
-  ],
+  "cambio": "Manual",
+  "marca": "Volkswagen",
+  "versao": "1.0 MPI 12V",
   "curadoria": [
     "Revisões em dia",
     "Manual e chave reserva",
@@ -24,7 +37,9 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Voyage para quem busca um sedã versátil para o trabalho e viagens em família. Com apenas 47.000 km, revisões em dia, pneus novos e porta-malas de 480 litros, oferece praticidade, conforto e espaço para a rotina.",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Ar-condicionado",
     "Direção hidráulica",
@@ -34,7 +49,5 @@
     "Banco do motorista com regulagem de altura",
     "Freios ABS com EBD",
     "Airbags frontais"
-  ],
-  "descricao": "Veículo em excelente estado de conservação, com pneus novos, revisões em dia, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60 vezes, sujeito à análise de crédito, e cartão em até 18 vezes, mediante consulta de taxas e condições.",
-  "destaque": true
+  ]
 }
