@@ -1,0 +1,35 @@
+{
+  "status": "disponivel",
+  "ref": "0001",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.0",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 105475,
+  "preco": 45900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-02",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Manual e chave reserva"
+  ],
+  "parecer": "Indico este Onix LT para quem busca um hatch compacto e funcional para o dia a dia. Com 105.475 km, revisões em dia e central multimídia, reúne características interessantes para quem procura praticidade e conforto nos deslocamentos urbanos.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Central multimídia",
+    "Freios ABS"
+  ],
+  "descricao": "Veículo com revisões em dia, acompanhado de manual e chave reserva. Aceita veículo na troca e possui possibilidade de financiamento, sujeito à análise de crédito.",
+  "destaque": false
+}
