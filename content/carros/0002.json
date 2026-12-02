@@ -1,0 +1,40 @@
+{
+  "status": "disponivel",
+  "ref": "0002",
+  "marca": "Volkswagen",
+  "modelo": "Voyage",
+  "versao": "1.0 MPI 12V",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2023,
+  "km": 47000,
+  "preco": 58900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-02",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Voyage para quem busca um sedã versátil para o trabalho e viagens em família. Com apenas 47.000 km, revisões em dia, pneus novos e porta-malas de 480 litros, oferece praticidade, conforto e espaço para a rotina.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Computador de bordo",
+    "Banco do motorista com regulagem de altura",
+    "Freios ABS com EBD",
+    "Airbags frontais"
+  ],
+  "descricao": "Veículo em excelente estado de conservação, com pneus novos, revisões em dia, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60 vezes, sujeito à análise de crédito, e cartão em até 18 vezes, mediante consulta de taxas e condições.",
+  "destaque": true
+}
