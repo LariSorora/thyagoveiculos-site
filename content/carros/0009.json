@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0009",
+  "marca": "Fiat",
+  "modelo": "Strada",
+  "versao": "Hard Working 1.4 Flex Cabine Estendida",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 203000,
+  "preco": 54900,
+  "fipe": 56695,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Pneus novos",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Sem detalhes de funilaria",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "Recomendo esta Strada Hard Working para quem busca uma picape robusta, funcional e com manutenção acessível. O laudo cautelar aprovado, os pneus novos e as revisões em dia reforçam seus diferenciais para profissionais que precisam de versatilidade no trabalho e no uso particular.",
+  "itens": [
+    "Motor 1.4 Fire EVO Flex até 88 cv",
+    "Câmbio manual de 5 marchas",
+    "Cabine estendida",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Computador de bordo"
+  ],
+  "descricao": "Fiat Strada 1.4 Fire EVO Flex 2017/2018, com cabine estendida e câmbio manual de cinco marchas. Picape robusta e econômica, equipada com pneus novos, ideal para atividades profissionais e uso particular.",
+  "destaque": false
+}
