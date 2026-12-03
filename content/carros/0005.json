@@ -1,0 +1,38 @@
+{
+  "status": "disponivel",
+  "ref": "0005",
+  "marca": "Hyundai",
+  "modelo": "Creta",
+  "versao": "Attitude 1.6 16V",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 113251,
+  "preco": 81900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [],
+  "curadoria": [
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Creta Attitude para quem procura um SUV automático, confortável e espaçoso, ideal para o dia a dia e viagens em família. Os bancos em couro, a central multimídia com câmera de ré, as revisões em dia e os pneus novos são diferenciais interessantes nesta faixa de preço.",
+  "itens": [
+    "Câmbio automático de 6 marchas",
+    "Bancos revestidos em couro",
+    "Central multimídia com câmera de ré",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Volante multifuncional",
+    "Vidros, travas e retrovisores elétricos",
+    "Freios ABS e fixação ISOFIX"
+  ],
+  "descricao": "Veículo em excelente estado de conservação, com pneus novos, revisões em dia, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x e cartão de crédito em até 18x, sujeitos às respectivas condições.",
+  "destaque": false
+}
