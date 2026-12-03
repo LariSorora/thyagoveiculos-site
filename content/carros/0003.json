@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0003",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Vision 1.0 12V",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 69243,
+  "preco": 64900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este HB20 Vision para quem busca um hatch econômico e confortável para o trabalho e uso diário. Com apenas 69.243 km, laudo cautelar aprovado, revisões em dia e pneus novos, reúne características que proporcionam praticidade e maior tranquilidade na compra.",
+  "itens": [
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Central multimídia com Bluetooth e USB",
+    "Volante multifuncional",
+    "Retrovisores elétricos",
+    "Vidros elétricos dianteiros",
+    "Freios ABS com EBD",
+    "Airbags frontais e laterais"
+  ],
+  "descricao": "Veículo com laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
