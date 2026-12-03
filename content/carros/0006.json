@@ -1,23 +1,34 @@
 {
+  "destaque": false,
+  "km": 70471,
+  "data_entrada": "2026-12-03",
+  "ano_modelo": 2020,
+  "cor": "Branco",
+  "modelo": "Onix Plus",
+  "descricao": "Sedã completo com porta-malas de 469 litros, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x e cartão de crédito em até 18x, sujeitos às respectivas condições.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Onix Plus Premier para quem busca um sedã automático completo, econômico e seguro por menos de R$ 70 mil. O motor turbo, os seis airbags, o acabamento premium e a baixa quilometragem, aliados às revisões em dia e ao laudo cautelar aprovado, são diferenciais importantes.",
+  "preco": 69900,
+  "fotos": [
+    "/assets/carros/0006/912d46d9-7b2f-4834-92fc-9bc06b5456bc.jpg",
+    "/assets/carros/0006/7b180a19-d8b4-4024-8afd-09d7a7f2c7a5.jpg",
+    "/assets/carros/0006/3154b2e2-00f4-4aef-8cc3-a28432eb3bc3.jpg",
+    "/assets/carros/0006/55708643-7fb7-485d-9c21-f98ac8687b7d.jpg",
+    "/assets/carros/0006/8d2806ea-a7b1-4e78-a98f-d9f54c962e7a.jpg",
+    "/assets/carros/0006/a24dc255-e4a1-4771-b524-bcd20a7b2c30.jpg",
+    "/assets/carros/0006/b1b1bfc4-7505-4a3c-bb30-2d4d74b814ce.jpg",
+    "/assets/carros/0006/6fe8e272-d5c9-41b4-ad3c-6796487e6737.jpg",
+    "/assets/carros/0006/1683075e-6e6f-4c09-8556-a7345941213c.jpg",
+    "/assets/carros/0006/b9e47e39-d970-45c5-8790-a08bb4c49880.jpg"
+  ],
+  "ano_fabricacao": 2019,
   "status": "disponivel",
   "ref": "0006",
-  "marca": "Chevrolet",
-  "modelo": "Onix Plus",
-  "versao": "Premier 1.0 Turbo 12V",
-  "ano_fabricacao": 2019,
-  "ano_modelo": 2020,
-  "km": 70471,
-  "preco": 69900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-03",
-  "etiquetas": [
-    "Baixa quilometragem",
-    "Laudo cautelar aprovado"
-  ],
+  "cambio": "Automático",
+  "marca": "Chevrolet",
+  "versao": "Premier 1.0 Turbo 12V",
   "curadoria": [
     "Documentação conferida",
     "Laudo cautelar aprovado",
@@ -26,7 +37,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Onix Plus Premier para quem busca um sedã automático completo, econômico e seguro por menos de R$ 70 mil. O motor turbo, os seis airbags, o acabamento premium e a baixa quilometragem, aliados às revisões em dia e ao laudo cautelar aprovado, são diferenciais importantes.",
+  "etiquetas": [
+    "Baixa quilometragem",
+    "Laudo cautelar aprovado"
+  ],
   "itens": [
     "Motor 1.0 Turbo de 116 cv e câmbio automático de 6 marchas",
     "Direção elétrica e piloto automático",
@@ -36,19 +50,5 @@
     "Chave presencial e partida por botão",
     "Rodas de liga leve aro 16 e luzes diurnas em LED",
     "6 airbags, controle de estabilidade e tração"
-  ],
-  "descricao": "Sedã completo com porta-malas de 469 litros, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x e cartão de crédito em até 18x, sujeitos às respectivas condições.",
-  "destaque": false,
-  "fotos": [
-    "/assets/carros/0006/1683075e-6e6f-4c09-8556-a7345941213c.jpg",
-    "/assets/carros/0006/3154b2e2-00f4-4aef-8cc3-a28432eb3bc3.jpg",
-    "/assets/carros/0006/55708643-7fb7-485d-9c21-f98ac8687b7d.jpg",
-    "/assets/carros/0006/6fe8e272-d5c9-41b4-ad3c-6796487e6737.jpg",
-    "/assets/carros/0006/7b180a19-d8b4-4024-8afd-09d7a7f2c7a5.jpg",
-    "/assets/carros/0006/8d2806ea-a7b1-4e78-a98f-d9f54c962e7a.jpg",
-    "/assets/carros/0006/912d46d9-7b2f-4834-92fc-9bc06b5456bc.jpg",
-    "/assets/carros/0006/a24dc255-e4a1-4771-b524-bcd20a7b2c30.jpg",
-    "/assets/carros/0006/b1b1bfc4-7505-4a3c-bb30-2d4d74b814ce.jpg",
-    "/assets/carros/0006/b9e47e39-d970-45c5-8790-a08bb4c49880.jpg"
   ]
 }
