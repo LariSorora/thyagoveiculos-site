@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0011",
+  "marca": "Hyundai",
+  "modelo": "ix35",
+  "versao": "GL 2.0 16V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 104700,
+  "preco": 85900,
+  "fipe": 82991,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "A Hyundai ix35 GL 2.0 combina robustez, conforto, bom desempenho e a praticidade do câmbio automático. Com posição elevada de dirigir e amplo espaço interno, é uma excelente opção para o dia a dia e viagens em família.",
+  "itens": [
+    "Motor 2.0 16V Flex de até 167 cv",
+    "Câmbio automático de 6 marchas",
+    "Direção elétrica e ar-condicionado",
+    "Volante multifuncional e piloto automático",
+    "Central multimídia",
+    "Rodas de liga leve aro 17",
+    "Partida por botão e sensores de estacionamento traseiros",
+    "Saídas de ventilação traseiras"
+  ],
+  "descricao": "A Hyundai ix35 GL 2.0 combina robustez, conforto e a praticidade do câmbio automático. Com amplo espaço interno, é uma excelente opção para o dia a dia e viagens em família.",
+  "destaque": false
+}
