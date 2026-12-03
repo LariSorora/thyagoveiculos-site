@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0004",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Comfort 1.6 16V",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 108000,
+  "preco": 45900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este HB20 para quem procura um hatch com bom desempenho e conforto, na faixa de R$ 46 mil. Seu motor 1.6 de até 128 cv e câmbio manual oferecem versatilidade para os deslocamentos urbanos e viagens.",
+  "itens": [
+    "Direção hidráulica",
+    "Ar-condicionado",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Sistema de som",
+    "Faróis de neblina",
+    "Airbags frontais",
+    "Freios ABS com EBD"
+  ],
+  "descricao": "Veículo com laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão em até 18x, consulte taxas e condições.",
+  "destaque": false
+}
