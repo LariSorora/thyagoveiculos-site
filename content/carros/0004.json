@@ -1,46 +1,18 @@
 {
-  "status": "disponivel",
-  "ref": "0004",
-  "marca": "Hyundai",
-  "modelo": "HB20",
-  "versao": "Comfort 1.6 16V",
-  "ano_fabricacao": 2013,
-  "ano_modelo": 2013,
-  "km": 108000,
-  "preco": 45900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
-  "categoria": "Hatch",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-03",
-  "etiquetas": [
-    "Laudo cautelar aprovado"
-  ],
-  "curadoria": [
-    "Laudo cautelar aprovado",
-    "Documentação conferida",
-    "Revisões em dia",
-    "Manual e chave reserva",
-    "Pneus novos",
-    "Sem detalhes de funilaria"
-  ],
-  "parecer": "Indico este HB20 para quem procura um hatch com bom desempenho e conforto, na faixa de R$ 46 mil. Seu motor 1.6 de até 128 cv e câmbio manual oferecem versatilidade para os deslocamentos urbanos e viagens.",
-  "itens": [
-    "Direção hidráulica",
-    "Ar-condicionado",
-    "Vidros elétricos dianteiros",
-    "Travas elétricas",
-    "Sistema de som",
-    "Faróis de neblina",
-    "Airbags frontais",
-    "Freios ABS com EBD"
-  ],
-  "descricao": "Veículo com laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão em até 18x, consulte taxas e condições.",
   "destaque": false,
+  "km": 108000,
+  "data_entrada": "2026-12-03",
+  "ano_modelo": 2013,
+  "cor": "Branco",
+  "modelo": "HB20",
+  "descricao": "Veículo com laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão em até 18x, consulte taxas e condições.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este HB20 para quem procura um hatch com bom desempenho e conforto, na faixa de R$ 46 mil. Seu motor 1.6 de até 128 cv e câmbio manual oferecem versatilidade para os deslocamentos urbanos e viagens.",
+  "preco": 45900,
   "fotos": [
-    "/assets/carros/0004/0da80999-0f33-49a0-9c48-77d379b470e4.jpg",
     "/assets/carros/0004/dac223ec-31c5-4e7d-a899-df0b00aabd2c.jpg",
+    "/assets/carros/0004/0da80999-0f33-49a0-9c48-77d379b470e4.jpg",
     "/assets/carros/0004/5d9a6ab8-9415-46a1-8067-c5b91f293542.jpg",
     "/assets/carros/0004/66d9a5c4-d1b4-442d-9de4-bfc65321bc09.jpg",
     "/assets/carros/0004/372ecffa-9c67-4871-a2a2-2edbc89690ae.jpg",
@@ -52,5 +24,33 @@
     "/assets/carros/0004/38d61e98-84c4-4bb0-83dc-e1de464aafb4.jpg",
     "/assets/carros/0004/db28f6be-52d9-4546-a9d7-9f7e3a9bed.jpg",
     "/assets/carros/0004/2b00652d-6beb-41d6-a67f-8316cc35ffcb.jpg"
+  ],
+  "ano_fabricacao": 2013,
+  "status": "disponivel",
+  "ref": "0004",
+  "categoria": "Hatch",
+  "cambio": "Manual",
+  "marca": "Hyundai",
+  "versao": "Comfort 1.6 16V",
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "itens": [
+    "Direção hidráulica",
+    "Ar-condicionado",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Sistema de som",
+    "Faróis de neblina",
+    "Airbags frontais",
+    "Freios ABS com EBD"
   ]
 }
