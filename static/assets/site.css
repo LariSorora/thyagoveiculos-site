@@ -18,7 +18,7 @@
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--branco);color:var(--tinta);font:16px/1.65 var(--fonte);-webkit-font-smoothing:antialiased}
-img{max-width:100%;display:block}
+img{max-width:100%;height:auto;display:block}
 a{color:inherit}
 h1,h2,h3{font-family:var(--fonte-tit);font-stretch:105%;line-height:1.15;letter-spacing:-.01em;margin:0 0 .5em;font-weight:600;text-wrap:balance}
 h1{font-size:clamp(2rem,4.6vw,3.4rem)}
@@ -449,7 +449,7 @@ p{margin:0 0 1em}
 .logo-v{font-weight:400;margin-left:.45em}
 @media (max-width:640px){.logo-nome{font-size:1rem;letter-spacing:.14em}.logo-sub{letter-spacing:.18em}}
 /* v5: foto e avaliações */
-.sobre-foto img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:20px;border:1px solid rgba(184,149,90,.4)}
+.sobre-foto img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:50% 30%;border-radius:20px;border:1px solid rgba(184,149,90,.4)}
 .nota-resumo{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
 .nota-resumo strong{font-family:var(--fonte-tit);font-size:2.2rem;line-height:1;color:var(--marinho)}
 .nota-resumo span:last-child{color:var(--cinza);font-size:.92rem}

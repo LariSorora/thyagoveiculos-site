@@ -14,6 +14,10 @@ if (process.env.URL && INDEXAR) site.url = process.env.URL;
 const sitemap = [];
 const ETIQUETAS = ['Laudo cautelar 100%', 'Laudo cautelar aprovado', 'Baixa quilometragem', 'Único dono', 'Abaixo da FIPE'];
 const CH = site.car_hunter_valor;
+// Versão dos arquivos CSS/JS: muda sempre que o conteúdo muda, para o celular não usar versão antiga guardada em cache
+const versao = f => require('crypto').createHash('md5').update(fs.readFileSync(path.join(ROOT, 'static/assets', f))).digest('hex').slice(0, 8);
+const V_CSS = versao('site.css');
+const V_JS = versao('site.js');
 
 // ---------- utilidades ----------
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -170,11 +174,12 @@ ${site.bing_verificacao ? `<meta name="msvalidate.01" content="${esc(site.bing_v
 <meta property="og:image" content="${abs(og || '/assets/og-padrao.png')}">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#0f1f33">
+<meta name="color-scheme" content="light only">
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" type="application/json" href="/carros.json" title="Catálogo de carros">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/site.css?v=${V_CSS}">
 ${jsonld.map(j => `<script type="application/ld+json">${JSON.stringify(j)}</script>`).join('\n')}
 ${analytics()}
 </head>
@@ -227,7 +232,7 @@ ${body}
   </div>
 </footer>
 ${barra || `<a class="wa-flutuante" href="${wa(MSG.geral)}" data-wa="flutuante" aria-label="Conversar no WhatsApp">${ico.wa}</a>`}
-<script src="/assets/site.js" defer></script>
+<script src="/assets/site.js?v=${V_JS}" defer></script>
 </body>
 </html>`;
 }
