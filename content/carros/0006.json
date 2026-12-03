@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0006",
+  "marca": "Chevrolet",
+  "modelo": "Onix Plus",
+  "versao": "Premier 1.0 Turbo 12V",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 70471,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Baixa quilometragem",
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Documentação conferida",
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Onix Plus Premier para quem busca um sedã automático completo, econômico e seguro por menos de R$ 70 mil. O motor turbo, os seis airbags, o acabamento premium e a baixa quilometragem, aliados às revisões em dia e ao laudo cautelar aprovado, são diferenciais importantes.",
+  "itens": [
+    "Motor 1.0 Turbo de 116 cv e câmbio automático de 6 marchas",
+    "Direção elétrica e piloto automático",
+    "Bancos com revestimento premium",
+    "Central MyLink com Android Auto e Apple CarPlay",
+    "Câmera de ré e sensores de estacionamento",
+    "Chave presencial e partida por botão",
+    "Rodas de liga leve aro 16 e luzes diurnas em LED",
+    "6 airbags, controle de estabilidade e tração"
+  ],
+  "descricao": "Sedã completo com porta-malas de 469 litros, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x e cartão de crédito em até 18x, sujeitos às respectivas condições.",
+  "destaque": false
+}
