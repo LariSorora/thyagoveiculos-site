@@ -35,5 +35,20 @@
     "Freios ABS com EBD e airbags frontais"
   ],
   "descricao": "O Volkswagen Move Up! TSI se destaca pelo excelente desempenho do motor turbo, baixo consumo de combustível e facilidade de condução. Ideal para quem procura um hatch compacto, ágil e econômico, tanto na cidade quanto na estrada.",
-  "destaque": false
+  "destaque": false,
+  "fotos": [
+    "/assets/carros/0010/5fa6f56f-b5ac-4e71-8277-16142d33c7b0.jpg",
+    "/assets/carros/0010/64cad2d1-3649-40a7-a71b-6d667f12b91c.jpg",
+    "/assets/carros/0010/a1951132-ecf4-441f-b3c4-f39babb15a6d.jpg",
+    "/assets/carros/0010/beaa3920-7947-45f5-981f-dedb6acc660d.jpg",
+    "/assets/carros/0010/72766be5-4f8d-46a3-9758-3ed8abd3d83f.jpg",
+    "/assets/carros/0010/0c3a1909-0e5a-4c2d-925b-0859b9ab0aff.jpg",
+    "/assets/carros/0010/dcee78b9-8ee1-447c-b766-72700bf26694.jpg",
+    "/assets/carros/0010/e1734b2f-606e-4abb-858f-f66b7cbd760e.jpg",
+    "/assets/carros/0010/0a361683-24e2-439b-9f97-955e20570730.jpg",
+    "/assets/carros/0010/190071c9-dd85-4902-aa2a-98eab1bb5ec5.jpg",
+    "/assets/carros/0010/63978650-743d-4e99-bfe7-42963ba1cf70.jpg",
+    "/assets/carros/0010/a7df6673-3364-47a9-b991-02d5d739869b.jpg",
+    "/assets/carros/0010/618d7afa-b967-4225-9c45-17934a3184c9.jpg"
+  ]
 }
