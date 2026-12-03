@@ -1,0 +1,40 @@
+{
+  "status": "disponivel",
+  "ref": "0007",
+  "marca": "Chevrolet",
+  "modelo": "Prisma",
+  "versao": "LT 1.0 8V",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 83091,
+  "preco": 44990,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Prisma LT para quem busca um sedã econômico, com manutenção acessível e excelente capacidade de porta-malas. A quilometragem de apenas 83.091 km é um diferencial importante para o ano, tornando-o uma opção interessante para uso diário e familiar por menos de R$ 45 mil.",
+  "itens": [
+    "Direção hidráulica",
+    "Ar-condicionado",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Sistema de som Pioneer",
+    "Banco do motorista com regulagem de altura",
+    "Freios ABS com EBD",
+    "Airbags frontais"
+  ],
+  "descricao": "Chevrolet Prisma LT 1.0 Flex 2013, com câmbio manual de cinco marchas e apenas 83.091 km. Oferece economia, conforto e praticidade, além de um amplo porta-malas de 500 litros. Excelente opção para quem procura um sedã versátil com baixo custo de manutenção.",
+  "destaque": false
+}
