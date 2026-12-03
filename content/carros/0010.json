@@ -1,0 +1,39 @@
+{
+  "status": "disponivel",
+  "ref": "0010",
+  "marca": "Volkswagen",
+  "modelo": "Up!",
+  "versao": "Move 1.0 TSI Turbo 12V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 131257,
+  "preco": 52800,
+  "fipe": 48998,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-03",
+  "etiquetas": [],
+  "curadoria": [
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Move Up! TSI para quem procura economia de combustível sem abrir mão do desempenho. Seu motor turbo de até 105 cv, aliado ao câmbio manual e às dimensões compactas, proporciona agilidade no trânsito urbano e bom desempenho nas viagens.",
+  "itens": [
+    "Motor 1.0 TSI Turbo Flex até 105 cv",
+    "Injeção direta",
+    "Câmbio manual de cinco marchas",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Vidros e travas elétricas",
+    "Computador de bordo",
+    "Freios ABS com EBD e airbags frontais"
+  ],
+  "descricao": "O Volkswagen Move Up! TSI se destaca pelo excelente desempenho do motor turbo, baixo consumo de combustível e facilidade de condução. Ideal para quem procura um hatch compacto, ágil e econômico, tanto na cidade quanto na estrada.",
+  "destaque": false
+}
