@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0016",
+  "marca": "Fiat",
+  "modelo": "Strada",
+  "versao": "Hard Working 1.4 Flex Cabine Simples",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 111741,
+  "preco": 61900,
+  "fipe": 55793,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo esta Strada Hard Working para quem procura uma picape resistente, econômica e versátil para o trabalho. A motorização 1.4 Fire EVO, o laudo cautelar aprovado, as revisões em dia e os pneus novos são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 1.4 Fire EVO Flex de até 88 cv",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros e travas elétricas",
+    "Computador de bordo",
+    "Protetor de caçamba",
+    "Grade de proteção do vidro traseiro",
+    "Freios ABS e airbags frontais"
+  ],
+  "descricao": "Fiat Strada Hard Working 1.4 Flex, cabine simples, equipada com câmbio manual de cinco marchas. Uma picape que combina robustez, economia e manutenção acessível, ideal para profissionais, comerciantes e uso particular. Conta com equipamentos de conforto e praticidade para a rotina de trabalho.",
+  "destaque": false
+}
