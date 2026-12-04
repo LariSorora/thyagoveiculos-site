@@ -37,5 +37,19 @@
     "7 airbags"
   ],
   "descricao": "O Toyota Corolla XEi 2.0 combina conforto, desempenho e confiabilidade mecânica. Com câmbio automático CVT e acabamento sofisticado, é uma opção versátil para o dia a dia e viagens.",
-  "destaque": false
+  "destaque": false,
+  "fotos": [
+    "/assets/carros/0012/283941e7-b3bc-424b-8d6e-b8374f180b81.jpg",
+    "/assets/carros/0012/40c9427b-68cc-4ff8-a5c1-3309d1694624.jpg",
+    "/assets/carros/0012/e7b6ca44-902e-41f2-aaef-09f79b180769.jpg",
+    "/assets/carros/0012/6e3087e9-0cad-4e98-acb2-a0b300bec7a8.jpg",
+    "/assets/carros/0012/71e12916-79cf-41d5-b60a-501c74d041f5.jpg",
+    "/assets/carros/0012/ab009003-5ff6-4e3c-aad8-ff81f9a2af8d.jpg",
+    "/assets/carros/0012/637c8383-867b-4ef8-b641-bd2f602a15e3.jpg",
+    "/assets/carros/0012/66dbbc9c-5e8c-4897-9780-4b1c990e07ba.jpg",
+    "/assets/carros/0012/ba09ef2a-12e3-40de-b251-6cfcbd27f813.jpg",
+    "/assets/carros/0012/cac798cd-fe3e-4901-9b2e-3e8ca270536a.jpg",
+    "/assets/carros/0012/c4f0c048-4221-4056-83a0-4f88f577dccf.jpg",
+    "/assets/carros/0012/ed0e5986-4d41-4323-ac3f-32341e6e7231.jpg"
+  ]
 }
