@@ -1,23 +1,40 @@
 {
+  "destaque": false,
+  "km": 103000,
+  "data_entrada": "2026-12-04",
+  "ano_modelo": 2020,
+  "cor": "Prata",
+  "modelo": "C4 Cactus",
+  "descricao": "Citroën C4 Cactus Feel 1.6 Flex 2020/2020, equipado com câmbio automático de seis marchas, design moderno e excelente nível de conforto. Possui central multimídia, recursos de segurança, pneus novos e laudo cautelar aprovado. Uma excelente opção para quem procura um SUV automático por menos de R$ 70 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este C4 Cactus Feel para quem busca um SUV automático com bom custo-benefício, conforto e praticidade. O conjunto mecânico 1.6, os equipamentos de segurança, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 69900,
+  "fotos": [
+    "/assets/carros/d95e48df-06fc-4104-be86-7e257fc23caa.jpg",
+    "/assets/carros/a1fd8e09-09eb-4397-85d3-37993d627f9f.jpg",
+    "/assets/carros/a4dbdeca-9c1c-4117-a9a5-5a86325e34ee.jpg",
+    "/assets/carros/20341a53-df5d-4908-b821-a3df51847562.jpg",
+    "/assets/carros/8be439dd-9632-4ada-9f1c-13a6706d1bb3.jpg",
+    "/assets/carros/7c38afdf-2ec0-480b-8c82-e726c8f75f59.jpg",
+    "/assets/carros/d7d47181-9488-4f13-b901-c7ec2ba7c77e.jpg",
+    "/assets/carros/678540b1-82ac-4c0e-82ac-321536f1b115.jpg",
+    "/assets/carros/4dd759bd-4f0a-490b-971f-061d29332664.jpg",
+    "/assets/carros/c20c68e2-01d3-4650-9740-3a48ad9b84ea.jpg",
+    "/assets/carros/4a45e031-dd51-427c-a85b-dd9f43fc4b7f.jpg",
+    "/assets/carros/2e156548-793f-4dbb-8d6e-b3302995c8f0.jpg",
+    "/assets/carros/838ce323-2e0d-4f2f-8e21-854359548fd9.jpg",
+    "/assets/carros/f4eff939-884a-4a84-9601-6d8dd37f599d.jpg",
+    "/assets/carros/76bebe8d-670b-42a3-b0df-296836c9c839.jpg",
+    "/assets/carros/460f154d-d4b5-420e-8a49-b060e178fbec.jpg"
+  ],
+  "ano_fabricacao": 2020,
   "status": "disponivel",
   "ref": "0026",
-  "marca": "Citroën",
-  "modelo": "C4 Cactus",
-  "versao": "Feel 1.6 16V Flex",
-  "ano_fabricacao": 2020,
-  "ano_modelo": 2020,
-  "km": 103000,
-  "preco": 69900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "SUV",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-04",
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Citroën",
+  "versao": "Feel 1.6 16V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -25,7 +42,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Recomendo este C4 Cactus Feel para quem busca um SUV automático com bom custo-benefício, conforto e praticidade. O conjunto mecânico 1.6, os equipamentos de segurança, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Motor 1.6 16V Flex de até 118 cv",
     "Câmbio automático de seis marchas",
@@ -35,7 +55,5 @@
     "Rodas de liga leve",
     "Vidros, travas e retrovisores elétricos",
     "Controle de estabilidade, tração e assistente de partida em rampa"
-  ],
-  "descricao": "Citroën C4 Cactus Feel 1.6 Flex 2020/2020, equipado com câmbio automático de seis marchas, design moderno e excelente nível de conforto. Possui central multimídia, recursos de segurança, pneus novos e laudo cautelar aprovado. Uma excelente opção para quem procura um SUV automático por menos de R$ 70 mil.",
-  "destaque": false
+  ]
 }
