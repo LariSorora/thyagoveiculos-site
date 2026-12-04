@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0018",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Comfort 1.0 TGDI Turbo Flex Automático",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2024,
+  "km": 68222,
+  "preco": 79900,
+  "fipe": 79440,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Único dono",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este HB20 Comfort Turbo para quem busca desempenho, tecnologia e segurança. Além do motor de 120 cv e do câmbio automático de seis marchas, esta unidade se destaca por ser de único dono, possuir pneus novos, revisões em dia e laudo cautelar 100%.",
+  "itens": [
+    "Motor 1.0 TGDI Turbo Flex de 120 cv",
+    "Câmbio automático de 6 marchas",
+    "Central multimídia de 8” com Android Auto e Apple CarPlay",
+    "Rodas de liga leve diamantadas aro 16",
+    "Volante multifuncional com piloto automático",
+    "6 airbags",
+    "Controle de estabilidade e tração",
+    "Assistente de partida em rampa"
+  ],
+  "descricao": "Hyundai HB20 Comfort 1.0 Turbo Flex 2023/2024, equipado com câmbio automático de seis marchas, motor de 120 cv e central multimídia. Combina desempenho, tecnologia, segurança e praticidade para o dia a dia. Veículo de único dono, com pneus novos, revisões em dia e laudo cautelar 100%.",
+  "destaque": false
+}
