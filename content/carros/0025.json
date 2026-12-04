@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0025",
+  "marca": "Chevrolet",
+  "modelo": "S10",
+  "versao": "Executive 2.4 8V Flex 4x2 Cabine Dupla",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 218747,
+  "preco": 66700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Preta",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo esta S10 Executive para quem procura uma picape cabine dupla robusta, confortável e com mecânica de manutenção conhecida. A quilometragem abaixo da referência para o ano, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 2.4 MPFI 8V Flex de até 147 cv",
+    "Câmbio manual de cinco marchas e tração 4x2",
+    "Cabine dupla com capacidade para cinco ocupantes",
+    "Bancos revestidos em couro",
+    "Ar-condicionado e direção hidráulica",
+    "Vidros, travas e retrovisores elétricos",
+    "Rodas de liga leve e faróis de neblina",
+    "Estribos laterais e ampla caçamba"
+  ],
+  "descricao": "Chevrolet S10 Executive 2.4 Flex 4x2 2011/2011, cabine dupla, com câmbio manual de cinco marchas e bancos revestidos em couro. Oferece robustez, conforto e versatilidade para trabalho e lazer. Possui quilometragem abaixo da média de referência para o ano, pneus novos, revisões em dia e laudo cautelar aprovado.",
+  "destaque": false
+}
