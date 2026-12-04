@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0021",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Unique 1.0 12V Flex Manual",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 122950,
+  "preco": 53900,
+  "fipe": 52382,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Único dono",
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Único dono"
+  ],
+  "parecer": "Recomendo este HB20 Unique para quem procura um hatch econômico, versátil e de boa liquidez comercial. O histórico de único dono, os pneus novos, o laudo cautelar aprovado e o preço próximo à FIPE são os principais diferenciais desta unidade.",
+  "itens": [
+    "Motor 1.0 12V Flex de até 80 cv",
+    "Câmbio manual de 5 marchas",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Sistema de som integrado",
+    "Volante multifuncional",
+    "Vidros elétricos dianteiros e travas elétricas",
+    "Freios ABS e airbags frontais"
+  ],
+  "descricao": "Hyundai HB20 Unique 1.0 12V Flex 2019/2019, com câmbio manual, volante multifuncional e sistema de som integrado. Uma excelente opção para quem busca economia, praticidade e boa aceitação no mercado de revenda. Veículo de único dono, com pneus novos, manual, chave reserva e laudo cautelar aprovado.",
+  "destaque": false
+}
