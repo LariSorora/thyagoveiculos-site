@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0023",
+  "marca": "Jeep",
+  "modelo": "Renegade",
+  "versao": "Sport 1.3 T270 Turbo Flex",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 106957,
+  "preco": 84700,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar 100%"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Renegade Sport T270 para quem procura um SUV robusto, moderno e com excelente desempenho. O histórico de revisões em concessionária, os pneus novos e o laudo cautelar 100% são diferenciais importantes desta unidade, que apresenta uma interessante relação entre preço e equipamentos.",
+  "itens": [
+    "Motor 1.3 T270 Turbo Flex de até 185 cv",
+    "Câmbio automático de seis marchas",
+    "Central multimídia com Android Auto e Apple CarPlay",
+    "Volante multifuncional e piloto automático",
+    "Rodas de liga leve aro 17",
+    "Faróis e lanternas em LED",
+    "Freio de estacionamento eletrônico",
+    "Frenagem automática de emergência e assistente de permanência em faixa"
+  ],
+  "descricao": "Jeep Renegade Sport 1.3 T270 Turbo Flex 2022/2022, equipado com motor de até 185 cv e câmbio automático de seis marchas. Combina robustez, tecnologia, conforto e segurança, sendo uma excelente opção de SUV automático por menos de R$ 85 mil. Possui pneus novos, revisões em concessionária e laudo cautelar 100%.",
+  "destaque": false
+}
