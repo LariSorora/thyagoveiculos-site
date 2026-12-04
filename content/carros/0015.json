@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0015",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LT 1.8 16V Ecotec Flex Automático",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2012,
+  "km": 116951,
+  "preco": 54900,
+  "fipe": 51367,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Cruze LT automático para quem procura conforto, desempenho e espaço interno por menos de R$ 55 mil. A baixa quilometragem para o ano, o laudo cautelar aprovado, as revisões em dia e os pneus novos são importantes diferenciais desta unidade.",
+  "itens": [
+    "Câmbio automático de seis marchas",
+    "Ar-condicionado digital",
+    "Direção elétrica",
+    "Piloto automático",
+    "Volante multifuncional",
+    "Rodas de liga leve aro 17",
+    "Controle de estabilidade e tração",
+    "Airbags frontais e laterais"
+  ],
+  "descricao": "Chevrolet Cruze LT 1.8 16V Ecotec Flex 2011/2012, branco, com câmbio automático e 116.951 km. Sedã espaçoso e confortável, equipado para o dia a dia e viagens em família. Possui laudo cautelar aprovado, revisões em dia e pneus novos, conforme informações fornecidas.",
+  "destaque": false
+}
