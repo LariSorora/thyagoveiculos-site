@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "combustivel": "Flex",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "destaque": false,
+  "ref": "0028",
+  "marca": "Fiat",
+  "modelo": "Argo",
+  "versao": "Drive 1.0 Firefly Flex",
+  "ano_fabricacao": 2025,
+  "ano_modelo": 2025,
+  "km": 40000,
+  "preco": 70900,
+  "cambio": "Manual",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "itens": [
+    "Motor 1.0 Firefly Flex de até 75 cv",
+    "Câmbio manual de cinco marchas",
+    "Direção elétrica e ar-condicionado",
+    "Central multimídia com Android Auto e Apple CarPlay",
+    "Volante multifuncional e computador de bordo",
+    "Vidros e travas elétricas",
+    "Controle de estabilidade e tração",
+    "Assistente de partida em rampa e monitoramento da pressão dos pneus"
+  ],
+  "descricao": "Fiat Argo Drive 1.0 Firefly Flex 2025/2025, equipado com câmbio manual de cinco marchas, direção elétrica e central multimídia. Combina economia de combustível, conforto e praticidade para o dia a dia. Possui pneus novos, revisões em dia, manual do proprietário, chave reserva e laudo cautelar aprovado.",
+  "parecer": "Recomendo este Fiat Argo Drive para quem procura um hatch seminovo, econômico e com manutenção acessível. O ano modelo 2025, os recursos de conectividade e segurança, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+}
