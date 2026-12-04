@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0017",
+  "marca": "Mitsubishi",
+  "modelo": "Pajero TR4",
+  "versao": "2.0 16V Flex 4x2 Automática",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 126580,
+  "preco": 55900,
+  "fipe": 56761,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo esta Pajero TR4 para quem busca um SUV robusto, com posição elevada de dirigir e conforto do câmbio automático. A baixa quilometragem para o ano, os pneus novos, as revisões em dia e o laudo cautelar aprovado valorizam esta unidade.",
+  "itens": [
+    "Câmbio automático de 4 marchas",
+    "Motor 2.0 16V Flex",
+    "Direção hidráulica",
+    "Ar-condicionado",
+    "Rodas de liga leve aro 17",
+    "Vidros, travas e retrovisores elétricos",
+    "Faróis de neblina",
+    "Freios ABS e airbags frontais"
+  ],
+  "descricao": "Mitsubishi Pajero TR4 2.0 16V Flex 4x2, ano 2012/2013, equipada com câmbio automático de quatro marchas. Combina robustez, posição elevada de dirigir e praticidade para o uso urbano e viagens. Conta com pneus novos, revisões em dia e laudo cautelar aprovado.",
+  "destaque": false
+}
