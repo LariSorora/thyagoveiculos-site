@@ -1,24 +1,35 @@
 {
-  "status": "disponivel",
-  "combustivel": "Flex",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-04",
   "destaque": false,
-  "ref": "0029",
-  "marca": "Honda",
-  "modelo": "HR-V",
-  "versao": "Touring 1.5 VTEC Turbo Flex",
-  "ano_fabricacao": 2024,
-  "ano_modelo": 2024,
   "km": 73000,
-  "preco": 138990,
-  "cambio": "Automático",
-  "categoria": "SUV",
+  "data_entrada": "2026-12-04",
+  "ano_modelo": 2024,
   "cor": "Vermelha",
-  "etiquetas": [
-    "Laudo cautelar 100%",
-    "Único dono"
+  "modelo": "HR-V",
+  "descricao": "Honda HR-V Touring 1.5 VTEC Turbo Flex 2024/2024, versão topo de linha, equipado com motor de 177 cv, câmbio automático CVT e pacote Honda Sensing. Destaca-se pelo acabamento sofisticado, conforto e tecnologia. Veículo de único dono, com revisões em concessionária, pneus novos, garantia de fábrica e laudo cautelar 100%.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Honda HR-V Touring para quem busca desempenho, sofisticação e segurança. A versão topo de linha, o histórico de único dono, as revisões em concessionária, os pneus novos, a garantia de fábrica e o laudo cautelar 100% são diferenciais importantes desta unidade.",
+  "preco": 138990,
+  "fotos": [
+    "/assets/carros/c761e622-9d8c-4b0f-98fc-5baf48943e4a.jpg",
+    "/assets/carros/809f53e7-ffe8-4dca-b718-287ed712b925.jpg",
+    "/assets/carros/7848e875-94f4-41c2-98e9-a591bcfcf65e.jpg",
+    "/assets/carros/914ab92f-38e8-47d9-8749-fdae57824483.jpg",
+    "/assets/carros/de5720e9-c9b7-476d-b951-b3117b1ce7e7.jpg",
+    "/assets/carros/dd612ee5-91e6-44ce-9f6d-92113d318ecf.jpg",
+    "/assets/carros/08502733-13d0-4d9c-af0c-81e2860ce67d.jpg",
+    "/assets/carros/7fc0e17b-544a-46ba-9ab2-9dcb607e1ac1.jpg",
+    "/assets/carros/2ded042a-da0f-4a03-80d2-213c21c82356.jpg",
+    "/assets/carros/7e68a1be-7b4b-4d71-8667-ab594c124707.jpg",
+    "/assets/carros/56268f1f-e92e-4b6b-b13d-af8f102759b3.jpg"
   ],
+  "ano_fabricacao": 2024,
+  "status": "disponivel",
+  "ref": "0029",
+  "categoria": "SUV",
+  "cambio": "Automático",
+  "marca": "Honda",
+  "versao": "Touring 1.5 VTEC Turbo Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -30,6 +41,10 @@
     "Único dono",
     "Garantia de fábrica"
   ],
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono"
+  ],
   "itens": [
     "Motor 1.5 VTEC Turbo Flex de 177 cv e câmbio CVT",
     "Honda Sensing com piloto automático adaptativo e frenagem automática de emergência",
@@ -39,7 +54,5 @@
     "Porta-malas com abertura e fechamento elétricos",
     "Honda LaneWatch e sistema de bancos Magic Seat",
     "Faróis e lanternas em LED e rodas de liga leve aro 17"
-  ],
-  "descricao": "Honda HR-V Touring 1.5 VTEC Turbo Flex 2024/2024, versão topo de linha, equipado com motor de 177 cv, câmbio automático CVT e pacote Honda Sensing. Destaca-se pelo acabamento sofisticado, conforto e tecnologia. Veículo de único dono, com revisões em concessionária, pneus novos, garantia de fábrica e laudo cautelar 100%.",
-  "parecer": "Recomendo este Honda HR-V Touring para quem busca desempenho, sofisticação e segurança. A versão topo de linha, o histórico de único dono, as revisões em concessionária, os pneus novos, a garantia de fábrica e o laudo cautelar 100% são diferenciais importantes desta unidade."
+  ]
 }
