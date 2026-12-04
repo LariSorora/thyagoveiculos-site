@@ -1,24 +1,35 @@
 {
+  "destaque": false,
+  "km": 77000,
+  "data_entrada": "2026-12-04",
+  "ano_modelo": 2021,
+  "cor": "Branco pérola",
+  "modelo": "Corolla",
+  "descricao": "Toyota Corolla XEi 2.0 Dynamic Force Flex 2020/2021, na cor branco pérola, equipado com câmbio automático CVT, bancos revestidos em couro e amplo conjunto de equipamentos de conforto e segurança. Com apenas 77.000 km, pneus Michelin novos, revisões em concessionária e garantia de fábrica. Possui laudo cautelar aprovado e excelente estado de conservação.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Toyota Corolla XEi para quem procura um sedã confortável, confiável e com boa valorização no mercado. A baixa quilometragem, os pneus Michelin novos, as revisões em concessionária, a garantia de fábrica e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 115900,
+  "fotos": [
+    "/assets/carros/9eef5d1e-86b0-4310-8154-991917ee3bdf.jpg",
+    "/assets/carros/246121be-94f0-489a-a1fb-c2654d4ae16e.jpg",
+    "/assets/carros/cec36ee0-b83b-478d-949f-be7662b82920.jpg",
+    "/assets/carros/506be04b-66fe-4d89-bb01-ac855e77ad46.jpg",
+    "/assets/carros/2b47e650-880d-437b-bb23-985a8657dbd8.jpg",
+    "/assets/carros/31492a52-e8d9-40c0-bf51-680e67e60505.jpg",
+    "/assets/carros/8d81b450-60ad-414f-b8dd-645ba2b03ee0.jpg",
+    "/assets/carros/2df93f76-6f5a-411d-a0ec-b043f92659d0.jpg",
+    "/assets/carros/9307fc3a-57c5-4d77-9ec3-6ca83a1bb859.jpg",
+    "/assets/carros/4eff8481-6fe4-49a7-b68b-42db8db89536.jpg",
+    "/assets/carros/e79f9a17-5eb3-4e5d-8c1e-58da4253ae12.jpg"
+  ],
+  "ano_fabricacao": 2020,
   "status": "disponivel",
   "ref": "0030",
-  "marca": "Toyota",
-  "modelo": "Corolla",
-  "versao": "XEi 2.0 Dynamic Force Flex",
-  "ano_fabricacao": 2020,
-  "ano_modelo": 2021,
-  "km": 77000,
-  "preco": 115900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Branco pérola",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-04",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Toyota",
+  "versao": "XEi 2.0 Dynamic Force Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -29,6 +40,10 @@
     "Sem detalhes de funilaria",
     "Garantia de fábrica"
   ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Motor 2.0 Dynamic Force Flex de até 177 cv",
     "Câmbio automático CVT com 10 marchas simuladas e Paddle Shift",
@@ -38,7 +53,5 @@
     "Piloto automático e volante multifuncional",
     "Rodas de liga leve aro 17 e iluminação em LED",
     "Sete airbags, controle de estabilidade e tração e assistente de partida em rampa"
-  ],
-  "descricao": "Toyota Corolla XEi 2.0 Dynamic Force Flex 2020/2021, na cor branco pérola, equipado com câmbio automático CVT, bancos revestidos em couro e amplo conjunto de equipamentos de conforto e segurança. Com apenas 77.000 km, pneus Michelin novos, revisões em concessionária e garantia de fábrica. Possui laudo cautelar aprovado e excelente estado de conservação.",
-  "parecer": "Recomendo este Toyota Corolla XEi para quem procura um sedã confortável, confiável e com boa valorização no mercado. A baixa quilometragem, os pneus Michelin novos, as revisões em concessionária, a garantia de fábrica e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+  ]
 }
