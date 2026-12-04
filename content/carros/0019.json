@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0019",
+  "marca": "Renault",
+  "modelo": "Sandero",
+  "versao": "GT Line 1.6 16V Flex Manual",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 96481,
+  "preco": 50900,
+  "fipe": 46665,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Baixa quilometragem",
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "Recomendo este Sandero GT Line para quem procura um hatch com personalidade esportiva, bom desempenho e manutenção acessível. A baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Central multimídia Media Nav",
+    "Ar-condicionado",
+    "Câmbio manual de cinco marchas",
+    "Rodas de liga leve esportivas",
+    "Kit esportivo GT Line",
+    "Bancos com acabamento esportivo",
+    "Sensor de estacionamento traseiro",
+    "Faróis de neblina"
+  ],
+  "descricao": "Renault Sandero GT Line 1.6 16V Flex 2017, com câmbio manual e 96.481 km. Combina visual esportivo, bom desempenho, conforto e amplo espaço interno. Esta unidade conta com pneus novos, revisões em dia, manual, chave reserva e laudo cautelar aprovado.",
+  "destaque": false
+}
