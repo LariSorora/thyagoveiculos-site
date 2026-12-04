@@ -1,0 +1,46 @@
+{
+  "status": "disponivel",
+  "ref": "0024",
+  "marca": "Honda",
+  "modelo": "City Hatch",
+  "versao": "Touring 1.5 i-VTEC Flex",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 50093,
+  "preco": 98700,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Baixa quilometragem",
+    "Único dono"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Único dono",
+    "Garantia de fábrica"
+  ],
+  "parecer": "Recomendo este Honda City Hatch Touring pela excelente combinação de tecnologia, economia e segurança. A baixa quilometragem, o histórico de único dono, as revisões em concessionária, a garantia de fábrica e o laudo cautelar 100% tornam esta unidade especialmente atrativa.",
+  "itens": [
+    "Motor 1.5 i-VTEC Flex de 126 cv e câmbio CVT",
+    "Honda Sensing — pacote de assistência à condução",
+    "Piloto automático adaptativo (ACC)",
+    "Bancos revestidos em couro e sistema Magic Seat",
+    "Central multimídia de 8 polegadas com Android Auto e Apple CarPlay",
+    "Honda LaneWatch — câmera lateral",
+    "Chave presencial e partida remota",
+    "Faróis em LED e rodas de liga leve aro 16"
+  ],
+  "descricao": "Honda City Hatch Touring 1.5 i-VTEC Flex 2022/2022, versão topo de linha, com câmbio automático CVT e apenas 50.093 km. Equipado com Honda Sensing, bancos revestidos em couro e sistema Magic Seat. Veículo de único dono, com revisões em concessionária, pneus novos, garantia de fábrica e laudo cautelar 100%.",
+  "destaque": false
+}
