@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0020",
+  "marca": "Fiat",
+  "modelo": "Grand Siena",
+  "versao": "Attractive 1.4 EVO 8V Flex Manual",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2014,
+  "km": 196793,
+  "preco": 39900,
+  "fipe": 38245,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Grand Siena para quem busca um sedã espaçoso e acessível por menos de R$ 40 mil. Apesar da quilometragem, os pneus novos, as revisões em dia, a documentação conferida e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 1.4 Fire EVO Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Faróis de neblina",
+    "Rádio automotivo",
+    "Porta-malas de 520 litros"
+  ],
+  "descricao": "Fiat Grand Siena Attractive 1.4 EVO Flex 2013/2014, com câmbio manual de cinco marchas, amplo espaço interno e porta-malas de 520 litros. Excelente opção para uso familiar ou profissional, com manutenção acessível. Esta unidade possui pneus novos, revisões em dia, manual, chave reserva e laudo cautelar aprovado.",
+  "destaque": false
+}
