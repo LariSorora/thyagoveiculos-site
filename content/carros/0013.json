@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0013",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Comfort 1.0 12V Flex",
+  "ano_fabricacao": 2025,
+  "ano_modelo": 2025,
+  "km": 50000,
+  "preco": 71900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Documentação conferida",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "Recomendo este HB20 Comfort para quem busca economia, tecnologia e praticidade no dia a dia. O conjunto de segurança, o laudo cautelar aprovado, as revisões em dia e os pneus novos são diferenciais importantes para quem procura um seminovo moderno.",
+  "itens": [
+    "Central multimídia de 8” com Android Auto e Apple CarPlay",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Volante multifuncional",
+    "Vidros, travas e retrovisores elétricos",
+    "6 airbags",
+    "Controle de estabilidade e tração",
+    "Assistente de partida em rampa"
+  ],
+  "descricao": "Hyundai HB20 1.0 12V Flex 2025, na cor prata, com câmbio manual e 50.000 km. Combina economia, tecnologia, conforto e segurança. Possui laudo cautelar aprovado, revisões em dia e pneus novos, conforme informações fornecidas.",
+  "destaque": false
+}
