@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0027",
+  "marca": "Chevrolet",
+  "modelo": "Vectra",
+  "versao": "Elegance 2.0 8V Flex",
+  "ano_fabricacao": 2007,
+  "ano_modelo": 2007,
+  "km": 175000,
+  "preco": 40900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Vectra Elegance para quem procura um sedã espaçoso, confortável e com mecânica de manutenção conhecida. O bom nível de equipamentos, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 2.0 8V FlexPower",
+    "Câmbio manual de cinco marchas",
+    "Ar-condicionado e direção hidráulica",
+    "Rodas de liga leve e faróis de neblina",
+    "Vidros, travas e retrovisores elétricos",
+    "Computador de bordo",
+    "Volante com regulagem de altura e profundidade",
+    "Amplo porta-malas de 526 litros"
+  ],
+  "descricao": "Chevrolet Vectra Elegance 2.0 Flex 2007/2007, equipado com câmbio manual de cinco marchas, amplo espaço interno e excelente nível de conforto. Possui pneus novos, revisões em dia e laudo cautelar aprovado. Uma excelente opção para quem procura um sedã confortável, com mecânica conhecida e bom custo-benefício.",
+  "destaque": false
+}
