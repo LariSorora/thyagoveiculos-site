@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0012",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "XEi 2.0 16V Flex CVT",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 114245,
+  "preco": 97900,
+  "fipe": 96096,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Documentação conferida",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "Recomendo este Corolla XEi para quem busca conforto, confiabilidade e praticidade no dia a dia. O motor 2.0 e o câmbio CVT oferecem uma condução agradável, enquanto o laudo cautelar aprovado, as revisões em dia e os pneus novos são diferenciais importantes.",
+  "itens": [
+    "Bancos em couro claro",
+    "Central multimídia",
+    "Câmera de ré",
+    "Ar-condicionado digital",
+    "Chave presencial e partida por botão",
+    "Rodas de liga leve aro 17",
+    "Controle de estabilidade e tração",
+    "7 airbags"
+  ],
+  "descricao": "O Toyota Corolla XEi 2.0 combina conforto, desempenho e confiabilidade mecânica. Com câmbio automático CVT e acabamento sofisticado, é uma opção versátil para o dia a dia e viagens.",
+  "destaque": false
+}
