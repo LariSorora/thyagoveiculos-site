@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0014",
+  "marca": "Chevrolet",
+  "modelo": "Spin",
+  "versao": "LTZ 1.8 Flex Automática 7 lugares",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 96390,
+  "preco": 59900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Minivan",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Documentação conferida",
+    "Laudo cautelar aprovado"
+  ],
+  "parecer": "Recomendo esta Spin LTZ para famílias que precisam de sete lugares, conforto e praticidade. A baixa quilometragem para o ano, o câmbio automático, o laudo cautelar aprovado e as revisões em dia são diferenciais importantes desta unidade.",
+  "itens": [
+    "Capacidade para 7 ocupantes",
+    "Câmbio automático de 6 marchas",
+    "Central multimídia MyLink",
+    "Piloto automático",
+    "Volante multifuncional",
+    "Sensor de estacionamento traseiro",
+    "Rodas de liga leve aro 15",
+    "Ar-condicionado"
+  ],
+  "descricao": "Chevrolet Spin LTZ 1.8 Flex 2014, prata, com câmbio automático de seis marchas e 96.390 km. Oferece sete lugares, terceira fileira rebatível e central multimídia MyLink. Possui laudo cautelar aprovado, revisões em dia e pneus novos, conforme informações fornecidas.",
+  "destaque": false
+}
