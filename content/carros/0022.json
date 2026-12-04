@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0022",
+  "marca": "Audi",
+  "modelo": "A3 Sedan",
+  "versao": "1.4 TFSI 122 cv S tronic",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 117091,
+  "preco": 74900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-04",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Audi A3 Sedan para quem busca sofisticação, desempenho e personalidade esportiva por menos de R$ 75 mil. Seus 117.091 km, abaixo da nossa referência para o ano, aliados aos pneus novos, às revisões em dia e ao laudo cautelar aprovado, valorizam esta unidade.",
+  "itens": [
+    "Motor 1.4 TFSI Turbo de 122 cv",
+    "Câmbio automático S tronic",
+    "Central multimídia Audi MMI",
+    "Bancos com revestimento em couro",
+    "Rodas de liga leve esportivas aro 20, com acabamento preto",
+    "Escapamento com saída dupla",
+    "Sensor de estacionamento traseiro",
+    "Freio de estacionamento eletrônico"
+  ],
+  "descricao": "Audi A3 Sedan 1.4 TFSI 2015, equipado com motor turbo de 122 cv e câmbio automático S tronic. Combina sofisticação, conforto e esportividade, com rodas esportivas aro 20 na cor preta, bancos revestidos em couro e central multimídia Audi MMI. Pneus novos, revisões em dia e laudo cautelar aprovado.",
+  "destaque": false
+}
