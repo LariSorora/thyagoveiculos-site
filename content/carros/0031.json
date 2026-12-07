@@ -1,24 +1,36 @@
 {
+  "destaque": false,
+  "km": 71037,
+  "data_entrada": "2026-12-06",
+  "ano_modelo": 2024,
+  "cor": "Branca",
+  "modelo": "Ranger",
+  "descricao": "Ford Ranger Limited+ 3.0 V6 Turbo Diesel 2024/2024, equipada com motor de 250 cv, câmbio automático de 10 marchas e tração 4x4. Combina força, sofisticação e tecnologia, com acabamento premium e sistemas avançados de assistência à condução. Veículo de único dono, com revisões em concessionária, pneus novos, laudo cautelar aprovado e excelente estado de conservação.",
+  "origem": "Loja parceira",
+  "combustivel": "Diesel",
+  "parecer": "Recomendo esta Ford Ranger Limited+ para quem busca uma picape de alto padrão, com força, conforto e tecnologia. O motor V6 de 250 cv, o histórico de único dono, as revisões em concessionária, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 269700,
+  "fotos": [
+    "/assets/carros/4.jpg",
+    "/assets/carros/3.jpg",
+    "/assets/carros/1.jpg",
+    "/assets/carros/2.jpg",
+    "/assets/carros/5.jpg",
+    "/assets/carros/2.jpg",
+    "/assets/carros/7.jpg",
+    "/assets/carros/9.jpg",
+    "/assets/carros/10.jpg",
+    "/assets/carros/8.jpg",
+    "/assets/carros/12.jpg",
+    "/assets/carros/11.jpg"
+  ],
+  "ano_fabricacao": 2024,
   "status": "disponivel",
   "ref": "0031",
-  "marca": "Ford",
-  "modelo": "Ranger",
-  "versao": "Limited+ 3.0 V6 4x4 Turbo Diesel",
-  "ano_fabricacao": 2024,
-  "ano_modelo": 2024,
-  "km": 71037,
-  "preco": 269700,
-  "cambio": "Automático",
-  "combustivel": "Diesel",
   "categoria": "Picape",
-  "cor": "Branca",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-06",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Único dono"
-  ],
+  "cambio": "Automático",
+  "marca": "Ford",
+  "versao": "Limited+ 3.0 V6 4x4 Turbo Diesel",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -27,6 +39,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria",
+    "Único dono"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
     "Único dono"
   ],
   "itens": [
@@ -38,7 +54,5 @@
     "Piloto automático adaptativo, frenagem autônoma e monitoramento de ponto cego",
     "Assistente de permanência e centralização em faixa e alerta de tráfego cruzado",
     "Rodas de liga leve aro 20, Santo Antônio esportivo, estribos e protetor de caçamba"
-  ],
-  "descricao": "Ford Ranger Limited+ 3.0 V6 Turbo Diesel 2024/2024, equipada com motor de 250 cv, câmbio automático de 10 marchas e tração 4x4. Combina força, sofisticação e tecnologia, com acabamento premium e sistemas avançados de assistência à condução. Veículo de único dono, com revisões em concessionária, pneus novos, laudo cautelar aprovado e excelente estado de conservação.",
-  "parecer": "Recomendo esta Ford Ranger Limited+ para quem busca uma picape de alto padrão, com força, conforto e tecnologia. O motor V6 de 250 cv, o histórico de único dono, as revisões em concessionária, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+  ]
 }
