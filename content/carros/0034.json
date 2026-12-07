@@ -1,24 +1,38 @@
 {
+  "destaque": false,
+  "km": 134000,
+  "data_entrada": "2026-12-06",
+  "ano_modelo": 2016,
+  "cor": "Cinza",
+  "modelo": "Civic",
+  "descricao": "Honda Civic EXR 2.0 16V Flex 2016/2016, versão topo de linha, equipada com teto solar elétrico, bancos em couro e câmbio automático com trocas de marchas no volante. Oferece excelente dirigibilidade, desempenho, conforto e um amplo conjunto de equipamentos de segurança. Com 134.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de sedã sofisticado por menos de R$ 90 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Honda Civic EXR para quem valoriza conforto, desempenho e qualidade de acabamento. A versão topo de linha, o teto solar, a baixa quilometragem considerando o ano, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 86900,
+  "fotos": [
+    "/assets/carros/9a56aae5-3237-4578-8b9a-697c486ad907.jpg",
+    "/assets/carros/111e94d7-dac7-4e4f-9196-fff2ab4e75ed.jpg",
+    "/assets/carros/ee494433-fd91-4c7f-b696-4072966b3532-1-.jpg",
+    "/assets/carros/00567e37-ef02-4126-b473-7c472c9fac28.jpg",
+    "/assets/carros/1b3f5004-86b4-4db5-ac05-5672d1f38d75.jpg",
+    "/assets/carros/7040213c-f3ba-4d08-bc0f-980dc50d8bce.jpg",
+    "/assets/carros/df6a28c1-dde4-436e-aac2-3453c65542f0.jpg",
+    "/assets/carros/19ca429f-8cc8-40ad-a10a-dae0ce0941f5.jpg",
+    "/assets/carros/50713c68-af77-4647-b8d2-74c595ced5f0.jpg",
+    "/assets/carros/ab6eb429-72ee-4d74-9c5a-503bd7dc03b5.jpg",
+    "/assets/carros/99c39f15-5a9e-4938-a8ae-ccd81ff9db39.jpg",
+    "/assets/carros/d8d22f35-7977-4db6-ad44-6fb30a73faad.jpg",
+    "/assets/carros/13d7bf22-f6aa-4916-b42e-2031b2e3ae5b.jpg",
+    "/assets/carros/7d5eca52-2f93-4248-ae37-b583b2a4aeda.jpg"
+  ],
+  "ano_fabricacao": 2016,
   "status": "disponivel",
   "ref": "0034",
-  "marca": "Honda",
-  "modelo": "Civic",
-  "versao": "EXR 2.0 16V Flex",
-  "ano_fabricacao": 2016,
-  "ano_modelo": 2016,
-  "km": 134000,
-  "preco": 86900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Cinza",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-06",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Honda",
+  "versao": "EXR 2.0 16V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -26,6 +40,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
   ],
   "itens": [
     "Motor 2.0 16V i-VTEC Flex de até 155 cv",
@@ -36,7 +54,5 @@
     "Piloto automático e sistema ECON de economia de combustível",
     "Rodas de liga leve aro 17 e faróis de neblina",
     "Controle de estabilidade e tração, assistente de partida em rampa, freios ABS com EBD e airbags frontais, laterais e de cortina"
-  ],
-  "descricao": "Honda Civic EXR 2.0 16V Flex 2016/2016, versão topo de linha, equipada com teto solar elétrico, bancos em couro e câmbio automático com trocas de marchas no volante. Oferece excelente dirigibilidade, desempenho, conforto e um amplo conjunto de equipamentos de segurança. Com 134.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de sedã sofisticado por menos de R$ 90 mil.",
-  "parecer": "Recomendo este Honda Civic EXR para quem valoriza conforto, desempenho e qualidade de acabamento. A versão topo de linha, o teto solar, a baixa quilometragem considerando o ano, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+  ]
 }
