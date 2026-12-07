@@ -1,24 +1,40 @@
 {
+  "destaque": false,
+  "km": 113000,
+  "data_entrada": "2026-12-06",
+  "ano_modelo": 2017,
+  "cor": "Branca",
+  "modelo": "Kicks",
+  "descricao": "Nissan Kicks SL 1.6 16V Flex 2017/2017, versão topo de linha, equipado com câmbio automático Xtronic CVT e sofisticado acabamento interno em couro Terra Cota. Possui câmera 360°, ar-condicionado digital e amplo conjunto de equipamentos de conforto e segurança. Com apenas 113.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de SUV automático por menos de R$ 80 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Nissan Kicks SL para quem procura um SUV automático, econômico e bem equipado por menos de R$ 80 mil. O interior Terra Cota, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 78900,
+  "fotos": [
+    "/assets/carros/628dcab5-eb84-44ed-a175-762439eccc96.jpg",
+    "/assets/carros/14c79e28-583b-40ce-bbfc-310fda73b94e.jpg",
+    "/assets/carros/999704ff-327c-43a6-8d70-03376e0cb4ee.jpg",
+    "/assets/carros/0a713cc1-d07a-4b3a-bd61-fbed45338e00.jpg",
+    "/assets/carros/c7fc6634-ae46-475b-a01a-8a24e1885dde.jpg",
+    "/assets/carros/457c98f5-9064-4378-a08b-c2cbe6d5c586.jpg",
+    "/assets/carros/b75c2920-8d45-4bc2-858f-dd74366547a0.jpg",
+    "/assets/carros/096b9bca-88e3-42b9-86b6-cb60d9997748.jpg",
+    "/assets/carros/c3825eed-019c-4def-bb50-ac737cefe089.jpg",
+    "/assets/carros/f0c1fc9c-027d-47a7-8a62-9e4ec1e8333a.jpg",
+    "/assets/carros/42e63a23-2e09-44c8-9d7f-bfb9492d5acf.jpg",
+    "/assets/carros/bc0ad31c-ce86-4c09-bb8a-46ed80e6c533.jpg",
+    "/assets/carros/2b62a958-b85d-48ec-aa66-73d81298c84f.jpg",
+    "/assets/carros/ae3610d1-295d-45ea-a00f-6d71d898acb6.jpg",
+    "/assets/carros/ae3610d1-295d-45ea-a00f-6d71d898acb6.jpg",
+    "/assets/carros/1c4f0c90-1231-45ed-8dbd-33705dbb4e86.jpg"
+  ],
+  "ano_fabricacao": 2017,
   "status": "disponivel",
   "ref": "0032",
-  "marca": "Nissan",
-  "modelo": "Kicks",
-  "versao": "SL 1.6 16V Flex",
-  "ano_fabricacao": 2017,
-  "ano_modelo": 2017,
-  "km": 113000,
-  "preco": 78900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "SUV",
-  "cor": "Branca",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-06",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Nissan",
+  "versao": "SL 1.6 16V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -26,6 +42,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
   ],
   "itens": [
     "Motor 1.6 16V Flex de 114 cv e câmbio automático Xtronic CVT",
@@ -36,7 +56,5 @@
     "Painel de instrumentos com tela digital e volante multifuncional",
     "Rodas de liga leve aro 17 e faróis de neblina",
     "Seis airbags, controle de estabilidade e tração e assistente de partida em rampa"
-  ],
-  "descricao": "Nissan Kicks SL 1.6 16V Flex 2017/2017, versão topo de linha, equipado com câmbio automático Xtronic CVT e sofisticado acabamento interno em couro Terra Cota. Possui câmera 360°, ar-condicionado digital e amplo conjunto de equipamentos de conforto e segurança. Com apenas 113.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de SUV automático por menos de R$ 80 mil.",
-  "parecer": "Recomendo este Nissan Kicks SL para quem procura um SUV automático, econômico e bem equipado por menos de R$ 80 mil. O interior Terra Cota, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+  ]
 }
