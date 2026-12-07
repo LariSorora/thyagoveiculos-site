@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0033",
+  "marca": "Chevrolet",
+  "modelo": "Cobalt",
+  "versao": "LTZ 1.8 8V Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 143385,
+  "preco": 48900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-06",
+  "destaque": false,
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "itens": [
+    "Motor 1.8 SFI 8V Flex",
+    "Câmbio automático de seis marchas",
+    "Direção hidráulica e ar-condicionado",
+    "Rodas de liga leve aro 15 e faróis de neblina",
+    "Vidros elétricos nas quatro portas, travas e retrovisores elétricos",
+    "Sistema de som com USB, Bluetooth e computador de bordo",
+    "Banco do motorista e volante com regulagem de altura",
+    "Freios ABS com EBD, airbags frontais e porta-malas de 563 litros"
+  ],
+  "descricao": "Chevrolet Cobalt LTZ 1.8 8V Flex 2013/2013, equipado com câmbio automático de seis marchas, direção hidráulica e ar-condicionado. Destaca-se pelo amplo espaço interno, porta-malas de 563 litros e mecânica de manutenção conhecida. Com 143.385 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de sedã automático para toda a família por menos de R$ 50 mil.",
+  "parecer": "Recomendo este Chevrolet Cobalt LTZ para quem procura um sedã automático, espaçoso e com bom custo-benefício. A baixa quilometragem considerando o ano, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+}
