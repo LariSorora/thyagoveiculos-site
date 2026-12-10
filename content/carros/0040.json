@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0040",
+  "marca": "Volkswagen",
+  "modelo": "CrossFox",
+  "versao": "1.6 MSI 16V",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 44955,
+  "preco": 55900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-10",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Único dono",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este CrossFox para quem valoriza procedência, conservação e versatilidade. Com apenas 44.955 km, único dono, revisões em dia e laudo cautelar 100%, reúne diferenciais que proporcionam maior tranquilidade na compra.",
+  "itens": [
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Volante multifuncional",
+    "Sistema de som com Bluetooth e USB",
+    "Rodas de liga leve aro 15",
+    "Vidros elétricos nas quatro portas",
+    "Sensor de estacionamento traseiro",
+    "Banco traseiro corrediço e rebatível"
+  ],
+  "descricao": "Veículo de único dono, com laudo cautelar 100%, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": true
+}
