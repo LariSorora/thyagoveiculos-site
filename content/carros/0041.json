@@ -1,23 +1,35 @@
 {
+  "destaque": false,
+  "km": 137265,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2018,
+  "cor": "Prata",
+  "modelo": "Etios Sedan",
+  "descricao": "Veículo com IPVA pago, laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Etios Sedan para quem busca economia, amplo espaço interno e baixo custo de manutenção. Com motor 1.5 Flex, câmbio manual de seis marchas, revisões em dia e pneus novos, oferece praticidade para o trabalho e viagens em família.",
+  "preco": 59900,
+  "fotos": [
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.20.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.20-1-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.19.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.19-1-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.20-2-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.22.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.22-1-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.24.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.21-1-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.21-2-.jpeg",
+    "/assets/carros/whatsapp-image-2026-11-21-at-08.26.25.jpeg"
+  ],
+  "ano_fabricacao": 2017,
   "status": "disponivel",
   "ref": "0041",
-  "marca": "Toyota",
-  "modelo": "Etios Sedan",
-  "versao": "X 1.5 16V",
-  "ano_fabricacao": 2017,
-  "ano_modelo": 2018,
-  "km": 137265,
-  "preco": 59900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Manual",
+  "marca": "Toyota",
+  "versao": "X 1.5 16V",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Revisões em dia",
@@ -26,7 +38,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Etios Sedan para quem busca economia, amplo espaço interno e baixo custo de manutenção. Com motor 1.5 Flex, câmbio manual de seis marchas, revisões em dia e pneus novos, oferece praticidade para o trabalho e viagens em família.",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Motor 1.5 16V Dual VVT-i Flex de até 107 cv",
     "Câmbio manual de seis marchas",
@@ -36,7 +51,5 @@
     "Vidros elétricos dianteiros",
     "Freios ABS com EBD",
     "Airbags frontais"
-  ],
-  "descricao": "Veículo com IPVA pago, laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
-  "destaque": false
+  ]
 }
