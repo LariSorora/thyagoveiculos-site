@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0035",
+  "marca": "Fiat",
+  "modelo": "Mobi",
+  "versao": "Like 1.0 EVO Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2022,
+  "km": 57000,
+  "preco": 49900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branca",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-10",
+  "destaque": false,
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "itens": [
+    "Motor 1.0 8V Fire EVO Flex de até 75 cv",
+    "Câmbio manual de cinco marchas",
+    "Direção hidráulica e ar-condicionado",
+    "Vidros elétricos dianteiros e travas elétricas",
+    "Computador de bordo e indicador de troca de marchas",
+    "Banco traseiro rebatível e abertura interna do porta-malas",
+    "Monitoramento da pressão dos pneus, limpador e desembaçador traseiro",
+    "Freios ABS com EBD, airbags frontais e fixação ISOFIX"
+  ],
+  "descricao": "Fiat Mobi Like 1.0 EVO Flex 2021/2022, equipado com câmbio manual de cinco marchas, direção hidráulica e ar-condicionado. Destaca-se pela economia de combustível, manutenção acessível e praticidade no trânsito urbano. Com apenas 57.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção para o trabalho ou uso diário por menos de R$ 50 mil.",
+  "parecer": "Recomendo este Fiat Mobi Like para quem busca economia, praticidade e baixo custo de manutenção. A baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado tornam esta unidade uma excelente alternativa para o primeiro carro ou uso diário."
+}
