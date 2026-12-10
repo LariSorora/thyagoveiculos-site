@@ -1,24 +1,36 @@
 {
+  "destaque": false,
+  "km": 107000,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2019,
+  "cor": "Prata",
+  "modelo": "City",
+  "descricao": "Honda City EXL 1.5 16V i-VTEC Flex 2018/2019, versão top de linha, equipado com câmbio automático CVT, bancos em couro, ar-condicionado digital e central multimídia. Destaca-se pela economia de combustível, conforto, tecnologia e amplo porta-malas de 536 litros. Com apenas 107.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de sedã automático por menos de R$ 80 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Honda City EXL para quem procura um sedã automático completo, econômico e confortável. A versão top de linha, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais que valorizam esta unidade.",
+  "preco": 79900,
+  "fotos": [
+    "/assets/carros/c875640b-9415-49cd-b9b7-b0ba2eda46aa.jpg",
+    "/assets/carros/b193b1ef-8535-43f6-ab7c-c47b816c7040.jpg",
+    "/assets/carros/8e328b44-02cd-41db-bd68-419b851e72a6.jpg",
+    "/assets/carros/5d04d565-d8c1-4ab6-9150-7328f149365a.jpg",
+    "/assets/carros/4ca71a2d-6007-42af-9341-acab86ae6233.jpg",
+    "/assets/carros/768d6b5e-2de8-40df-b864-285c6256a162.jpg",
+    "/assets/carros/e6eb548b-ceea-4f5b-a069-d2cb2e43a9c4.jpg",
+    "/assets/carros/010ad0c7-0e52-40b6-852b-f6c743e4575e.jpg",
+    "/assets/carros/a405fca3-1e11-4759-810c-ee86715f397d.jpg",
+    "/assets/carros/af719c0c-386f-4a16-b562-5eaccc34a5ca.jpg",
+    "/assets/carros/9472abde-1401-467d-bfc1-5aaf456b36a7.jpg",
+    "/assets/carros/7d05a747-ab7e-4458-addb-1e4ceb132650.jpg"
+  ],
+  "ano_fabricacao": 2018,
   "status": "disponivel",
   "ref": "0038",
-  "marca": "Honda",
-  "modelo": "City",
-  "versao": "EXL 1.5 16V i-VTEC Flex",
-  "ano_fabricacao": 2018,
-  "ano_modelo": 2019,
-  "km": 107000,
-  "preco": 79900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Honda",
+  "versao": "EXL 1.5 16V i-VTEC Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -26,6 +38,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
   ],
   "itens": [
     "Motor 1.5 16V i-VTEC Flex de até 116 cv",
@@ -36,7 +52,5 @@
     "Rodas de liga leve aro 16 e faróis de neblina",
     "Vidros elétricos nas quatro portas, travas e retrovisores elétricos",
     "Freios ABS com EBD, airbags frontais e laterais e fixação ISOFIX"
-  ],
-  "descricao": "Honda City EXL 1.5 16V i-VTEC Flex 2018/2019, versão top de linha, equipado com câmbio automático CVT, bancos em couro, ar-condicionado digital e central multimídia. Destaca-se pela economia de combustível, conforto, tecnologia e amplo porta-malas de 536 litros. Com apenas 107.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente opção de sedã automático por menos de R$ 80 mil.",
-  "parecer": "Recomendo este Honda City EXL para quem procura um sedã automático completo, econômico e confortável. A versão top de linha, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais que valorizam esta unidade."
+  ]
 }
