@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0042",
+  "marca": "Fiat",
+  "modelo": "Toro",
+  "versao": "Freedom 1.8 16V",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2017,
+  "km": 96000,
+  "preco": 76900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Particular",
+  "data_entrada": "2026-12-10",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta Toro Freedom para quem procura o conforto de um SUV aliado à versatilidade de uma picape. Com 96.000 km, câmbio automático, revisões em dia e pneus novos, oferece praticidade para o trabalho, lazer e viagens em família.",
+  "itens": [
+    "Motor 1.8 16V E.torQ Flex de até 139 cv",
+    "Câmbio automático de seis marchas",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Volante multifuncional",
+    "Piloto automático",
+    "Controle eletrônico de estabilidade e tração",
+    "Assistente de partida em rampas"
+  ],
+  "descricao": "Picape de origem particular, com laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": true
+}
