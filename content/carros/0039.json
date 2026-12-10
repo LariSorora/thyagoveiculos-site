@@ -1,24 +1,38 @@
 {
+  "destaque": false,
+  "km": 132000,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2013,
+  "cor": "Cinza",
+  "modelo": "Civic",
+  "descricao": "Honda Civic EXS 1.8 16V i-VTEC Flex 2013/2013, versão top de linha, equipado com câmbio automático de cinco marchas, teto solar elétrico, bancos em couro e central multimídia com GPS. Destaca-se pelo acabamento sofisticado, excelente dirigibilidade, conforto e reconhecida confiabilidade Honda. Com apenas 132.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente oportunidade por menos de R$ 80 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Honda Civic EXS para quem procura um sedã sofisticado, confortável e com excelente dirigibilidade. O teto solar elétrico, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais que valorizam esta unidade.",
+  "preco": 79900,
+  "fotos": [
+    "/assets/carros/931883073_29813765791581022_660950918197332610_n.jpg",
+    "/assets/carros/931447869_29813765631581038_1285302628291373232_n.jpg",
+    "/assets/carros/931470711_29813765578247710_805718701894821739_n.jpg",
+    "/assets/carros/930382302_29813765968247671_8747383789746355171_n.jpg",
+    "/assets/carros/929893539_29813765858247682_6338116509886280627_n.jpg",
+    "/assets/carros/930500024_29813765801581021_3442217789492844780_n.jpg",
+    "/assets/carros/931934248_29813766141580987_6818336363312920819_n.jpg",
+    "/assets/carros/929418934_29813766158247652_4729833420935166399_n.jpg",
+    "/assets/carros/931014961_29813766064914328_2102141064280086148_n.jpg",
+    "/assets/carros/933915812_29813766214914313_6669541763012452565_n.jpg",
+    "/assets/carros/933915832_29813766548247613_4108848776833776121_n.jpg",
+    "/assets/carros/932769497_29813766661580935_642311938933319569_n.jpg",
+    "/assets/carros/932419147_29813766891580912_6515643659509244077_n.jpg",
+    "/assets/carros/932397260_29813767004914234_3784095077291713734_n.jpg"
+  ],
+  "ano_fabricacao": 2013,
   "status": "disponivel",
   "ref": "0039",
-  "marca": "Honda",
-  "modelo": "Civic",
-  "versao": "EXS 1.8 16V i-VTEC Flex",
-  "ano_fabricacao": 2013,
-  "ano_modelo": 2013,
-  "km": 132000,
-  "preco": 79900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Cinza",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Honda",
+  "versao": "EXS 1.8 16V i-VTEC Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -26,6 +40,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
   ],
   "itens": [
     "Motor 1.8 16V i-VTEC Flex de até 140 cv",
@@ -36,7 +54,5 @@
     "Piloto automático, volante multifuncional e painel digital",
     "Rodas de liga leve aro 16 e faróis de neblina",
     "Controle de estabilidade e tração, freios ABS com EBD e airbags frontais e laterais"
-  ],
-  "descricao": "Honda Civic EXS 1.8 16V i-VTEC Flex 2013/2013, versão top de linha, equipado com câmbio automático de cinco marchas, teto solar elétrico, bancos em couro e central multimídia com GPS. Destaca-se pelo acabamento sofisticado, excelente dirigibilidade, conforto e reconhecida confiabilidade Honda. Com apenas 132.000 km, pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente oportunidade por menos de R$ 80 mil.",
-  "parecer": "Recomendo este Honda Civic EXS para quem procura um sedã sofisticado, confortável e com excelente dirigibilidade. O teto solar elétrico, a baixa quilometragem, os pneus novos, as revisões em dia e o laudo cautelar aprovado são diferenciais que valorizam esta unidade."
+  ]
 }
