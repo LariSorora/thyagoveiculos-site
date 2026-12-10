@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0043",
+  "marca": "Ford",
+  "modelo": "Ranger",
+  "versao": "Storm 3.2 4x4 CD",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 91000,
+  "preco": 155700,
+  "cambio": "Automático",
+  "combustivel": "Diesel",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-10",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta Ranger Storm para quem procura uma picape robusta, confortável e com personalidade exclusiva. Com motor 3.2 Turbo Diesel de 200 cv, tração 4x4, revisões em dia e pneus novos, oferece versatilidade para o trabalho, viagens e atividades fora de estrada.",
+  "itens": [
+    "Motor 3.2 Turbo Diesel de 200 cv",
+    "Câmbio automático de seis marchas e tração 4x4",
+    "Central multimídia SYNC 3 de 8 polegadas com Apple CarPlay e Android Auto",
+    "Rodas de liga leve aro 17 com pneus de uso misto",
+    "Santo Antônio exclusivo Storm e estribos laterais",
+    "Piloto automático",
+    "Sete airbags",
+    "Controle eletrônico de estabilidade, tração e descidas"
+  ],
+  "descricao": "Picape com acabamento exclusivo Storm, laudo cautelar aprovado, revisões em dia, pneus novos, manual e chave reserva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
