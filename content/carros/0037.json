@@ -1,23 +1,36 @@
 {
+  "destaque": false,
+  "km": 262242,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2014,
+  "cor": "Cinza",
+  "modelo": "Corolla",
+  "descricao": "Toyota Corolla GLi 1.8 16V Flex 2013/2014, equipado com câmbio automático de quatro marchas, direção elétrica e ar-condicionado. Destaca-se pelo conforto, amplo espaço interno e pela reconhecida robustez mecânica do modelo. Com pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente alternativa para quem procura um sedã automático e confortável por menos de R$ 63 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo considerar este Toyota Corolla GLi pela reconhecida robustez mecânica do modelo, conforto e custo-benefício. As revisões em dia, os pneus novos, o laudo cautelar aprovado e a presença do manual e da chave reserva são diferenciais relevantes, especialmente considerando sua quilometragem.",
+  "preco": 62900,
+  "fotos": [
+    "/assets/carros/57f20e56-907f-4bd8-b486-928c4c2bce3c.jpg",
+    "/assets/carros/2b5aa648-1f70-43ce-b273-e5b786290b27.jpg",
+    "/assets/carros/6d4e3be2-a743-4f9e-9126-6e901475c7b8.jpg",
+    "/assets/carros/e2ce09bc-ce18-4b4d-8189-40f71f175d7e.jpg",
+    "/assets/carros/b952b4b2-fb2c-4ff3-91dd-0548e75f7fe9.jpg",
+    "/assets/carros/67413429-4b73-4f8a-a14b-0d2fe97f129a.jpg",
+    "/assets/carros/90b4b0a1-ab93-43a7-8585-4f3c0932d0eb.jpg",
+    "/assets/carros/0e954ee4-1410-4449-9430-2c8e23433d21.jpg",
+    "/assets/carros/bea371ad-9e24-4735-983a-c23c9b2817bf.jpg",
+    "/assets/carros/1bc965e0-e35a-4e7d-be16-7353d29578fe.jpg",
+    "/assets/carros/dd43c740-faf3-4eac-a1d8-7a28ac07e74c.jpg",
+    "/assets/carros/b43b3b98-32e1-4720-940a-3cf1dddfc5ae.jpg"
+  ],
+  "ano_fabricacao": 2013,
   "status": "disponivel",
   "ref": "0037",
-  "marca": "Toyota",
-  "modelo": "Corolla",
-  "versao": "GLi 1.8 16V Flex",
-  "ano_fabricacao": 2013,
-  "ano_modelo": 2014,
-  "km": 262242,
-  "preco": 62900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Cinza",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado"
-  ],
+  "cambio": "Automático",
+  "marca": "Toyota",
+  "versao": "GLi 1.8 16V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -25,6 +38,9 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado"
   ],
   "itens": [
     "Motor 1.8 16V Dual VVT-i Flex de até 144 cv",
@@ -35,7 +51,5 @@
     "Banco do motorista com regulagem de altura e volante com regulagem de altura e profundidade",
     "Banco traseiro rebatível e porta-malas de 470 litros",
     "Freios ABS com EBD e airbags frontais"
-  ],
-  "descricao": "Toyota Corolla GLi 1.8 16V Flex 2013/2014, equipado com câmbio automático de quatro marchas, direção elétrica e ar-condicionado. Destaca-se pelo conforto, amplo espaço interno e pela reconhecida robustez mecânica do modelo. Com pneus novos, revisões em dia e laudo cautelar aprovado, é uma excelente alternativa para quem procura um sedã automático e confortável por menos de R$ 63 mil.",
-  "parecer": "Recomendo considerar este Toyota Corolla GLi pela reconhecida robustez mecânica do modelo, conforto e custo-benefício. As revisões em dia, os pneus novos, o laudo cautelar aprovado e a presença do manual e da chave reserva são diferenciais relevantes, especialmente considerando sua quilometragem."
+  ]
 }
