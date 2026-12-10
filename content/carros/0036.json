@@ -1,24 +1,38 @@
 {
+  "destaque": false,
+  "km": 68803,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2021,
+  "cor": "Branca",
+  "modelo": "Argo",
+  "descricao": "Fiat Argo Drive 1.0 Firefly Flex 2020/2021, equipado com câmbio manual de cinco marchas, direção elétrica e ar-condicionado. Destaca-se pela economia de combustível, manutenção acessível, design moderno e bom espaço interno. Com apenas 68.803 km, pneus novos, revisões em concessionária e laudo cautelar aprovado, é uma excelente opção de hatch econômico e confortável por menos de R$ 58 mil.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Recomendo este Fiat Argo Drive para quem procura um hatch econômico, confortável e com manutenção acessível. A baixa quilometragem, as revisões em concessionária, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "preco": 57900,
+  "fotos": [
+    "/assets/carros/8_054200.jpg",
+    "/assets/carros/1_054200.jpg",
+    "/assets/carros/2_054200.jpg",
+    "/assets/carros/11_054200.jpg",
+    "/assets/carros/3_054200.jpg",
+    "/assets/carros/12_054200.jpg",
+    "/assets/carros/10_054200.jpg",
+    "/assets/carros/9_054200.jpg",
+    "/assets/carros/6_054200.jpg",
+    "/assets/carros/5_054200.jpg",
+    "/assets/carros/13_054200.jpg",
+    "/assets/carros/7_054200.jpg",
+    "/assets/carros/14_054200.jpg",
+    "/assets/carros/4_054200.jpg"
+  ],
+  "ano_fabricacao": 2020,
   "status": "disponivel",
   "ref": "0036",
-  "marca": "Fiat",
-  "modelo": "Argo",
-  "versao": "Drive 1.0 Firefly Flex",
-  "ano_fabricacao": 2020,
-  "ano_modelo": 2021,
-  "km": 68803,
-  "preco": 57900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
   "categoria": "Hatch",
-  "cor": "Branca",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "destaque": false,
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Manual",
+  "marca": "Fiat",
+  "versao": "Drive 1.0 Firefly Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Documentação conferida",
@@ -26,6 +40,10 @@
     "Manual e chave reserva",
     "Pneus novos",
     "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
   ],
   "itens": [
     "Motor 1.0 6V Firefly Flex de até 77 cv",
@@ -36,7 +54,5 @@
     "Banco do motorista e volante com regulagem de altura",
     "Banco traseiro rebatível e porta-malas de 300 litros",
     "Freios ABS com EBD, airbags frontais, monitoramento da pressão dos pneus e fixação ISOFIX"
-  ],
-  "descricao": "Fiat Argo Drive 1.0 Firefly Flex 2020/2021, equipado com câmbio manual de cinco marchas, direção elétrica e ar-condicionado. Destaca-se pela economia de combustível, manutenção acessível, design moderno e bom espaço interno. Com apenas 68.803 km, pneus novos, revisões em concessionária e laudo cautelar aprovado, é uma excelente opção de hatch econômico e confortável por menos de R$ 58 mil.",
-  "parecer": "Recomendo este Fiat Argo Drive para quem procura um hatch econômico, confortável e com manutenção acessível. A baixa quilometragem, as revisões em concessionária, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade."
+  ]
 }
