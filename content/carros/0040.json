@@ -1,24 +1,34 @@
 {
+  "destaque": true,
+  "km": 44955,
+  "data_entrada": "2026-12-10",
+  "ano_modelo": 2015,
+  "cor": "Branco",
+  "modelo": "CrossFox",
+  "descricao": "Veículo de único dono, com laudo cautelar 100%, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este CrossFox para quem valoriza procedência, conservação e versatilidade. Com apenas 44.955 km, único dono, revisões em dia e laudo cautelar 100%, reúne diferenciais que proporcionam maior tranquilidade na compra.",
+  "preco": 55900,
+  "fotos": [
+    "/assets/carros/1a66ddfb-09b7-4da5-bc6b-b40b99648a39.jpg",
+    "/assets/carros/9b869ae6-b19f-4a0f-b530-83eba3d9ab39.jpg",
+    "/assets/carros/af199e17-cbcc-4a0d-8b4b-1b93f269d0b1.jpg",
+    "/assets/carros/ffbe5b58-3d8c-4ff9-8d1b-705ae7f41e4d.jpg",
+    "/assets/carros/5ac957cc-43f9-45d6-ba22-97442f1d7b1b.jpg",
+    "/assets/carros/1614812b-eb12-4724-a913-023e0fcc9066.jpg",
+    "/assets/carros/364a6ba8-c0df-49e2-a30e-3058162baf76.jpg",
+    "/assets/carros/ee44b86a-b57f-427f-a214-61e681ed8b19.jpg",
+    "/assets/carros/6d9ce777-fdb8-42e8-a3a2-8929c556626e.jpg",
+    "/assets/carros/47a2d86d-524d-4b78-a457-bd47cadb1889.jpg"
+  ],
+  "ano_fabricacao": 2015,
   "status": "disponivel",
   "ref": "0040",
-  "marca": "Volkswagen",
-  "modelo": "CrossFox",
-  "versao": "1.6 MSI 16V",
-  "ano_fabricacao": 2015,
-  "ano_modelo": 2015,
-  "km": 44955,
-  "preco": 55900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
   "categoria": "Hatch",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-10",
-  "etiquetas": [
-    "Laudo cautelar 100%",
-    "Único dono",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Manual",
+  "marca": "Volkswagen",
+  "versao": "1.6 MSI 16V",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Único dono",
@@ -28,7 +38,11 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este CrossFox para quem valoriza procedência, conservação e versatilidade. Com apenas 44.955 km, único dono, revisões em dia e laudo cautelar 100%, reúne diferenciais que proporcionam maior tranquilidade na compra.",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Direção elétrica",
     "Ar-condicionado",
@@ -38,7 +52,5 @@
     "Vidros elétricos nas quatro portas",
     "Sensor de estacionamento traseiro",
     "Banco traseiro corrediço e rebatível"
-  ],
-  "descricao": "Veículo de único dono, com laudo cautelar 100%, revisões em dia, pneus novos, manual e chave reserva, sem detalhes de funilaria. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
-  "destaque": true
+  ]
 }
