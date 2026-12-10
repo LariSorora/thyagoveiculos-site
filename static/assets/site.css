@@ -317,6 +317,7 @@ p{margin:0 0 1em}
 .grade-entregas{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
 .entrega{margin:0;background:var(--papel);border-radius:var(--raio);overflow:hidden}
 .entrega img,.entrega-vazia>div{aspect-ratio:4/3;width:100%;object-fit:cover}
+.entrega img{object-fit:contain;object-position:center;background:var(--papel)}
 .entrega-vazia>div{display:grid;place-items:center;background:linear-gradient(160deg,#e9edf2,#dde3ea);color:#7b8899;font-weight:600;letter-spacing:.12em;text-transform:uppercase;font-size:.8rem}
 .entrega figcaption{padding:16px 18px;display:flex;flex-direction:column;gap:2px}
 .entrega figcaption span{color:var(--cinza);font-size:.9rem}
