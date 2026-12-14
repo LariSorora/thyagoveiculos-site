@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0044",
+  "marca": "Renault",
+  "modelo": "Sandero",
+  "versao": "Expression 1.6 8V",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 128641,
+  "preco": 37700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-14",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Sandero Expression para quem procura um carro acessível, espaçoso e versátil. Com motor 1.6 Flex, central multimídia, revisões em dia e pneus novos, é uma opção interessante para o uso diário e viagens em família, com investimento abaixo de R$ 40 mil.",
+  "itens": [
+    "Motor 1.6 8V Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Central multimídia",
+    "Vidros e travas elétricas",
+    "Alarme",
+    "Freios ABS",
+    "Airbags frontais para motorista e passageiro"
+  ],
+  "descricao": "Hatch com motor 1.6 Flex, câmbio manual, central multimídia, laudo cautelar aprovado, revisões em dia e pneus novos. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
