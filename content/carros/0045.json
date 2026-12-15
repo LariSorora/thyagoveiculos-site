@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0045",
+  "marca": "Nissan",
+  "modelo": "Sentra",
+  "versao": "S 2.0 16V FlexStart",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 139000,
+  "preco": 78900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos"
+  ],
+  "parecer": "Indico este Nissan Sentra para quem procura conforto, espaço interno e desempenho. Com motor 2.0 FlexStart, câmbio CVT, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma opção interessante para famílias e profissionais que realizam viagens frequentes.",
+  "itens": [
+    "Motor 2.0 16V FlexStart de 140 cv",
+    "Câmbio automático XTRONIC CVT",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Volante multifuncional",
+    "Rodas de liga leve aro 16",
+    "Vidros, travas e retrovisores elétricos",
+    "Freios ABS com EBD e airbags frontais"
+  ],
+  "descricao": "Sedã com motor 2.0 FlexStart, câmbio automático CVT, amplo espaço interno, laudo cautelar aprovado e revisões em concessionária. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
