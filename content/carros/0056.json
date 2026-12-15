@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0056",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LTZ 1.4 Turbo 16V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2017,
+  "km": 126680,
+  "preco": 81900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Chevrolet Cruze LTZ para quem procura um sedã sofisticado, confortável e com bom desempenho na faixa de até R$ 85 mil. O motor 1.4 Turbo, o câmbio automático, a baixa quilometragem em relação ao ano, as revisões em dia e o laudo cautelar aprovado são importantes diferenciais.",
+  "itens": [
+    "Motor 1.4 Turbo 16V Flex de até 153 cv com injeção direta",
+    "Câmbio automático de seis marchas e sistema Start/Stop",
+    "Bancos revestidos em couro e ar-condicionado digital",
+    "Central multimídia MyLink com Android Auto e Apple CarPlay",
+    "Câmera de ré e sensor de estacionamento",
+    "Chave presencial e partida do motor por botão",
+    "Direção elétrica, piloto automático e volante multifuncional",
+    "Rodas de liga leve aro 17 e luzes diurnas em LED"
+  ],
+  "descricao": "Sedã versão LTZ, equipado também com computador de bordo, vidros, travas e retrovisores elétricos, regulagem de altura e profundidade do volante e porta-malas de 440 litros. Conta com controle eletrônico de estabilidade e tração, assistente de partida em rampa, freios ABS com EBD e airbags frontais, laterais e de cortina. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
