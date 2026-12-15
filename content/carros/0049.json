@@ -1,23 +1,25 @@
 {
+  "destaque": false,
+  "km": 135000,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2014,
+  "cor": "Prata",
+  "modelo": "Duster",
+  "descricao": "SUV com amplo espaço interno, posição elevada de dirigir, motor 1.6 Flex, câmbio manual, central multimídia, baixa quilometragem em relação ao ano e laudo cautelar aprovado. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico esta Duster Tech Road para quem procura um SUV robusto, espaçoso e com bom custo-benefício. Com motor 1.6 Flex, baixa quilometragem em relação ao ano, laudo cautelar aprovado, revisões em dia e pneus novos, é uma opção interessante na faixa de até R$ 55 mil.",
+  "preco": 53900,
+  "fotos": [
+    "/assets/carros/whatsapp-image-2026-12-15-at-12.35.36.jpeg"
+  ],
+  "ano_fabricacao": 2013,
   "status": "disponivel",
   "ref": "0049",
-  "marca": "Renault",
-  "modelo": "Duster",
-  "versao": "Dynamique Tech Road 1.6 16V Flex",
-  "ano_fabricacao": 2013,
-  "ano_modelo": 2014,
-  "km": 135000,
-  "preco": 53900,
-  "cambio": "Manual",
-  "combustivel": "Flex",
   "categoria": "SUV",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-15",
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Manual",
+  "marca": "Renault",
+  "versao": "Dynamique Tech Road 1.6 16V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Revisões em dia",
@@ -26,7 +28,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico esta Duster Tech Road para quem procura um SUV robusto, espaçoso e com bom custo-benefício. Com motor 1.6 Flex, baixa quilometragem em relação ao ano, laudo cautelar aprovado, revisões em dia e pneus novos, é uma opção interessante na faixa de até R$ 55 mil.",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Motor 1.6 16V Flex de até 115 cv",
     "Câmbio manual de cinco marchas",
@@ -36,7 +41,5 @@
     "Rodas de liga leve",
     "Vidros, travas e retrovisores elétricos",
     "Freios ABS e airbags frontais"
-  ],
-  "descricao": "SUV com amplo espaço interno, posição elevada de dirigir, motor 1.6 Flex, câmbio manual, central multimídia, baixa quilometragem em relação ao ano e laudo cautelar aprovado. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
-  "destaque": false
+  ]
 }
