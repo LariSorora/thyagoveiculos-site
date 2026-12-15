@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0054",
+  "marca": "Honda",
+  "modelo": "HR-V",
+  "versao": "EXL 1.8 16V i-VTEC Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 142000,
+  "preco": 86900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Honda HR-V EXL para quem procura um SUV confortável, versátil e bem equipado na faixa de até R$ 87 mil. A versão topo de linha, com acabamento em couro, câmbio CVT, baixa quilometragem em relação ao ano, revisões em concessionária e laudo cautelar aprovado, apresenta importantes diferenciais.",
+  "itens": [
+    "Motor 1.8 16V i-VTEC Flex de até 140 cv",
+    "Câmbio automático CVT com paddle shifts",
+    "Bancos revestidos em couro e ar-condicionado digital automático",
+    "Central multimídia de 7 polegadas com GPS e câmera de ré",
+    "Direção elétrica, piloto automático e volante multifuncional",
+    "Rodas de liga leve aro 17 e faróis de neblina",
+    "Freio de estacionamento eletrônico e Auto Hold",
+    "Controle de estabilidade e tração, assistente de partida em rampa e freios ABS com EBD"
+  ],
+  "descricao": "SUV versão EXL, topo de linha 2016, equipado também com Bluetooth, entrada USB, computador de bordo, vidros elétricos nas quatro portas, travas e retrovisores elétricos com rebatimento, regulagem de altura do banco do motorista e volante com regulagem de altura e profundidade. Conta com sistema de bancos Magic Seat, porta-malas de 437 litros, airbags frontais e laterais, fixação ISOFIX, limpador e desembaçador traseiro. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
