@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0046",
+  "marca": "Volkswagen",
+  "modelo": "Jetta",
+  "versao": "Comfortline 250 TSI 1.4 Flex Tiptronic",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 155000,
+  "preco": 91900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Jetta Comfortline para quem valoriza conforto, sofisticação e desempenho. Com motor turbo TSI, bancos em couro, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma opção interessante para o uso diário e viagens.",
+  "itens": [
+    "Motor 1.4 TSI Flex de 150 cv",
+    "Câmbio automático Tiptronic de 6 marchas",
+    "Central multimídia com Android Auto e Apple CarPlay",
+    "Ar-condicionado digital de duas zonas",
+    "Bancos revestidos em couro",
+    "Chave presencial e partida por botão",
+    "Câmera de ré e sensores de estacionamento",
+    "Seis airbags, controle de estabilidade e tração"
+  ],
+  "descricao": "Sedã equipado com direção elétrica, volante multifuncional, piloto automático, rodas de liga leve aro 17, faróis em LED, freio de estacionamento eletrônico, Auto Hold, sensor de chuva, acendimento automático dos faróis, retrovisores elétricos e computador de bordo. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
