@@ -1,23 +1,25 @@
 {
+  "destaque": true,
+  "km": 70000,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2022,
+  "cor": "Cinza",
+  "modelo": "Nivus",
+  "descricao": "SUV versão Highline, topo de linha, equipado também com direção elétrica, Android Auto, Apple CarPlay, Bluetooth, entrada USB, computador de bordo, acendimento automático dos faróis, sensor de chuva, retrovisor interno eletrocrômico, vidros elétricos nas quatro portas, travas e retrovisores elétricos. Conta com controle eletrônico de estabilidade e tração, assistente de partida em rampa, monitoramento da pressão dos pneus, freios ABS com EBD, seis airbags, fixação ISOFIX e porta-malas de 415 litros. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Nivus Highline para quem procura um SUV moderno, econômico e tecnológico na faixa de até R$ 105 mil. O motor 200 TSI, o piloto automático adaptativo, a baixa quilometragem em relação ao ano, as revisões em concessionária e o laudo cautelar aprovado são importantes diferenciais.",
+  "preco": 103900,
+  "fotos": [
+    "/assets/carros/4_055457.jpg"
+  ],
+  "ano_fabricacao": 2022,
   "status": "disponivel",
   "ref": "0055",
-  "marca": "Volkswagen",
-  "modelo": "Nivus",
-  "versao": "Highline 200 TSI 1.0 Turbo Flex",
-  "ano_fabricacao": 2022,
-  "ano_modelo": 2022,
-  "km": 70000,
-  "preco": 103900,
-  "cambio": "Automático",
-  "combustivel": "Flex",
   "categoria": "SUV",
-  "cor": "Cinza",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-15",
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Baixa quilometragem"
-  ],
+  "cambio": "Automático",
+  "marca": "Volkswagen",
+  "versao": "Highline 200 TSI 1.0 Turbo Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Revisões em dia",
@@ -27,7 +29,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Nivus Highline para quem procura um SUV moderno, econômico e tecnológico na faixa de até R$ 105 mil. O motor 200 TSI, o piloto automático adaptativo, a baixa quilometragem em relação ao ano, as revisões em concessionária e o laudo cautelar aprovado são importantes diferenciais.",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
   "itens": [
     "Motor 1.0 12V Turbo TSI Flex de até 128 cv e torque de 20,4 kgfm",
     "Câmbio automático de seis marchas com paddle shifts",
@@ -37,7 +42,5 @@
     "Câmera de ré e sensores de estacionamento dianteiros e traseiros",
     "Chave presencial, partida por botão e volante multifuncional",
     "Rodas de liga leve aro 17 e faróis e lanternas em LED"
-  ],
-  "descricao": "SUV versão Highline, topo de linha, equipado também com direção elétrica, Android Auto, Apple CarPlay, Bluetooth, entrada USB, computador de bordo, acendimento automático dos faróis, sensor de chuva, retrovisor interno eletrocrômico, vidros elétricos nas quatro portas, travas e retrovisores elétricos. Conta com controle eletrônico de estabilidade e tração, assistente de partida em rampa, monitoramento da pressão dos pneus, freios ABS com EBD, seis airbags, fixação ISOFIX e porta-malas de 415 litros. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
-  "destaque": true
+  ]
 }
