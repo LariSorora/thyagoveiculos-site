@@ -1,0 +1,41 @@
+{
+  "status": "disponivel",
+  "ref": "0051",
+  "marca": "Mercedes-Benz",
+  "modelo": "C180",
+  "versao": "CGI Classic 1.8 16V Turbo",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2012,
+  "km": 158000,
+  "preco": 55900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta Mercedes-Benz C180 CGI para quem procura um sedã de luxo na faixa de até R$ 60 mil. O motor 1.8 turbo, o câmbio automático, o laudo cautelar aprovado, as revisões em dia e os pneus novos são diferenciais importantes para quem valoriza conforto e sofisticação.",
+  "itens": [
+    "Motor 1.8 CGI Turbo com injeção direta de 156 cv",
+    "Câmbio automático e tração traseira",
+    "Bancos revestidos em couro ou material sintético",
+    "Ar-condicionado digital",
+    "Volante multifuncional e piloto automático",
+    "Rodas de liga leve",
+    "Controles eletrônicos de estabilidade e tração",
+    "Airbags frontais, laterais e de cortina"
+  ],
+  "descricao": "Sedã de luxo equipado com direção hidráulica, computador de bordo, sistema de som original Mercedes-Benz, vidros, travas e retrovisores elétricos, freios ABS com assistência de frenagem, faróis de neblina e sensor de chuva. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
