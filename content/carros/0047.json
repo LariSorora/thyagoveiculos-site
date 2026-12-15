@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0047",
+  "marca": "Chevrolet",
+  "modelo": "Astra",
+  "versao": "Advantage 2.0 8V Flex",
+  "ano_fabricacao": 2010,
+  "ano_modelo": 2010,
+  "km": 125000,
+  "preco": 42900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Astra Advantage para quem procura um sedã espaçoso, confortável e com bom desempenho. Com motor 2.0 Flex, baixa quilometragem em relação ao ano, laudo cautelar aprovado, revisões em dia e pneus novos, é uma opção interessante na faixa de até R$ 45 mil.",
+  "itens": [
+    "Motor 2.0 8V Flex de até 140 cv",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Retrovisores elétricos",
+    "Rodas de liga leve",
+    "Alarme"
+  ],
+  "descricao": "Sedã com motor 2.0 Flex, câmbio manual, amplo espaço interno, baixa quilometragem, laudo cautelar aprovado e pneus novos. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
