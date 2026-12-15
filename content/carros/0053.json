@@ -1,0 +1,45 @@
+{
+  "status": "disponivel",
+  "ref": "0053",
+  "marca": "BYD",
+  "modelo": "Seal",
+  "versao": "AWD 82,5 kWh",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2024,
+  "km": 37587,
+  "preco": 220000,
+  "cambio": "Automático",
+  "combustivel": "Elétrico",
+  "categoria": "Sedã",
+  "cor": "Azul",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-15",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Único dono"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Único dono",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Documentação conferida",
+    "Sem detalhes de funilaria",
+    "Garantia de fábrica"
+  ],
+  "parecer": "Indico este BYD Seal AWD para quem busca um sedã elétrico de alto desempenho, tecnologia e sofisticação. A versão topo de linha, com 531 cv, tração integral, único dono, revisões em concessionária, garantia de fábrica e laudo cautelar 100%, reúne excelentes diferenciais.",
+  "itens": [
+    "Dois motores elétricos com 531 cv e tração integral AWD",
+    "Bateria Blade LFP de 82,5 kWh",
+    "Central multimídia giratória de 15,6 polegadas e painel digital",
+    "Sistema de som premium Dynaudio com 12 alto-falantes",
+    "Teto panorâmico de vidro e head-up display",
+    "Bancos dianteiros elétricos com aquecimento e ventilação",
+    "Piloto automático adaptativo e sistemas avançados de assistência à condução",
+    "Câmera 360° e sensores de estacionamento dianteiros e traseiros"
+  ],
+  "descricao": "Sedã elétrico topo de linha com frenagem regenerativa, modos de condução, controle inteligente de torque iTAC, memória no banco do motorista, ar-condicionado digital de duas zonas, carregamento por indução, chave presencial com NFC, volante multifuncional, rodas de liga leve de 19 polegadas, iluminação em LED e tecnologia V2L. Conta ainda com frenagem autônoma de emergência, alerta de colisão frontal, assistente de permanência em faixa, monitoramento de ponto cego, alerta de tráfego cruzado traseiro, controles de estabilidade e tração, monitoramento da pressão dos pneus e sistema de múltiplos airbags. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
