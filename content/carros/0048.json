@@ -1,22 +1,25 @@
 {
+  "destaque": true,
+  "km": 79301,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2022,
+  "cor": "Branco",
+  "modelo": "Corolla Cross",
+  "descricao": "SUV equipado com direção elétrica, piloto automático, volante multifuncional com regulagem de altura, paddle shifts, computador de bordo, retrovisor interno fotocrômico, câmera de ré, sensores de estacionamento e chuva, acendimento automático dos faróis, faróis de neblina, freios ABS, ISOFIX, vidros, travas e retrovisores elétricos com rebatimento. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Corolla Cross XRE para quem procura um SUV familiar com conforto, segurança e bom desempenho. Com motor 2.0 Flex, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma excelente opção para o dia a dia e viagens.",
+  "preco": 124700,
+  "fotos": [
+    "/assets/carros/12_025323.jpg"
+  ],
+  "ano_fabricacao": 2021,
   "status": "disponivel",
   "ref": "0048",
-  "marca": "Toyota",
-  "modelo": "Corolla Cross",
-  "versao": "XRE 2.0 VVT-iE Flex Direct Shift",
-  "ano_fabricacao": 2021,
-  "ano_modelo": 2022,
-  "km": 79301,
-  "preco": 124700,
-  "cambio": "CVT",
-  "combustivel": "Flex",
   "categoria": "SUV",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-15",
-  "etiquetas": [
-    "Laudo cautelar aprovado"
-  ],
+  "cambio": "CVT",
+  "marca": "Toyota",
+  "versao": "XRE 2.0 VVT-iE Flex Direct Shift",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Revisões em dia",
@@ -26,7 +29,9 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Corolla Cross XRE para quem procura um SUV familiar com conforto, segurança e bom desempenho. Com motor 2.0 Flex, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma excelente opção para o dia a dia e viagens.",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
   "itens": [
     "Motor 2.0 VVT-iE Flex de até 177 cv",
     "Câmbio CVT Direct Shift com 10 marchas simuladas",
@@ -36,7 +41,5 @@
     "Chave presencial e partida por botão",
     "Rodas de liga leve aro 18 e faróis em LED",
     "Sete airbags, controles de estabilidade e tração"
-  ],
-  "descricao": "SUV equipado com direção elétrica, piloto automático, volante multifuncional com regulagem de altura, paddle shifts, computador de bordo, retrovisor interno fotocrômico, câmera de ré, sensores de estacionamento e chuva, acendimento automático dos faróis, faróis de neblina, freios ABS, ISOFIX, vidros, travas e retrovisores elétricos com rebatimento. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
-  "destaque": true
+  ]
 }
