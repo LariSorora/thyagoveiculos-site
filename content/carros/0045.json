@@ -1,22 +1,42 @@
 {
+  "destaque": false,
+  "km": 139000,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2020,
+  "cor": "Prata",
+  "modelo": "Sentra",
+  "descricao": "Sedã com motor 2.0 FlexStart, câmbio automático CVT, amplo espaço interno, laudo cautelar aprovado e revisões em concessionária. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Nissan Sentra para quem procura conforto, espaço interno e desempenho. Com motor 2.0 FlexStart, câmbio CVT, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma opção interessante para famílias e profissionais que realizam viagens frequentes.",
+  "preco": 78900,
+  "fotos": [
+    "/assets/carros/01.jpg",
+    "/assets/carros/02.jpg",
+    "/assets/carros/03.jpg",
+    "/assets/carros/04.jpg",
+    "/assets/carros/05.jpg",
+    "/assets/carros/06.jpg",
+    "/assets/carros/07.jpg",
+    "/assets/carros/08.jpg",
+    "/assets/carros/09.jpg",
+    "/assets/carros/10.jpg",
+    "/assets/carros/11.jpg",
+    "/assets/carros/12.jpg",
+    "/assets/carros/13.jpg",
+    "/assets/carros/13.jpg",
+    "/assets/carros/14.jpg",
+    "/assets/carros/15.jpg",
+    "/assets/carros/16.jpg",
+    "/assets/carros/17.jpg"
+  ],
+  "ano_fabricacao": 2020,
   "status": "disponivel",
   "ref": "0045",
-  "marca": "Nissan",
-  "modelo": "Sentra",
-  "versao": "S 2.0 16V FlexStart",
-  "ano_fabricacao": 2020,
-  "ano_modelo": 2020,
-  "km": 139000,
-  "preco": 78900,
-  "cambio": "CVT",
-  "combustivel": "Flex",
   "categoria": "Sedã",
-  "cor": "Prata",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-15",
-  "etiquetas": [
-    "Laudo cautelar aprovado"
-  ],
+  "cambio": "CVT",
+  "marca": "Nissan",
+  "versao": "S 2.0 16V FlexStart",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Revisões em dia",
@@ -25,7 +45,9 @@
     "Documentação conferida",
     "Pneus novos"
   ],
-  "parecer": "Indico este Nissan Sentra para quem procura conforto, espaço interno e desempenho. Com motor 2.0 FlexStart, câmbio CVT, laudo cautelar aprovado, revisões em concessionária e pneus novos, é uma opção interessante para famílias e profissionais que realizam viagens frequentes.",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
   "itens": [
     "Motor 2.0 16V FlexStart de 140 cv",
     "Câmbio automático XTRONIC CVT",
@@ -35,7 +57,5 @@
     "Rodas de liga leve aro 16",
     "Vidros, travas e retrovisores elétricos",
     "Freios ABS com EBD e airbags frontais"
-  ],
-  "descricao": "Sedã com motor 2.0 FlexStart, câmbio automático CVT, amplo espaço interno, laudo cautelar aprovado e revisões em concessionária. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
-  "destaque": false
+  ]
 }
