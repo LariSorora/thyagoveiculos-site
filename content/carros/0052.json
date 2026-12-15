@@ -1,24 +1,26 @@
 {
+  "destaque": true,
+  "km": 114748,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2025,
+  "cor": "Branco",
+  "modelo": "Onix",
+  "descricao": "Hatch 2024/2025 de único dono, com IPVA pago, revisões em concessionária e preço R$ 8 mil abaixo da FIPE informada. Equipado também com vidros elétricos dianteiros, travas elétricas, computador de bordo, banco do motorista com regulagem de altura e alarme antifurto. Possibilidade de financiamento de até 100% do valor do veículo em até 60x, sujeito à análise e aprovação de crédito. Cartão de crédito em até 18x, mediante consulta de taxas e condições, e aceitamos veículos na troca mediante avaliação. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Onix para quem procura um hatch de ano recente, econômico e com preço competitivo. Mesmo com quilometragem elevada para o ano, apresenta diferenciais importantes: único dono, revisões em concessionária, laudo cautelar aprovado e preço R$ 8 mil abaixo da FIPE informada.",
+  "preco": 59900,
+  "fotos": [
+    "/assets/carros/6e642694-8751-45ed-a87c-5ab2898d3997.jpg"
+  ],
+  "ano_fabricacao": 2024,
   "status": "disponivel",
   "ref": "0052",
-  "marca": "Chevrolet",
-  "modelo": "Onix",
-  "versao": "Hatch 1.0 12V Flex",
-  "ano_fabricacao": 2024,
-  "ano_modelo": 2025,
-  "km": 114748,
-  "preco": 59900,
+  "categoria": "Hatch",
   "fipe": 67900,
   "cambio": "Manual",
-  "combustivel": "Flex",
-  "categoria": "Hatch",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-15",
-  "etiquetas": [
-    "Laudo cautelar aprovado",
-    "Único dono"
-  ],
+  "marca": "Chevrolet",
+  "versao": "Hatch 1.0 12V Flex",
   "curadoria": [
     "Laudo cautelar aprovado",
     "Único dono",
@@ -29,7 +31,10 @@
     "Pneus novos",
     "Sem detalhes de funilaria"
   ],
-  "parecer": "Indico este Onix para quem procura um hatch de ano recente, econômico e com preço competitivo. Mesmo com quilometragem elevada para o ano, apresenta diferenciais importantes: único dono, revisões em concessionária, laudo cautelar aprovado e preço R$ 8 mil abaixo da FIPE informada.",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Único dono"
+  ],
   "itens": [
     "Motor 1.0 12V Flex de três cilindros, até 82 cv",
     "Câmbio manual de seis marchas",
@@ -39,7 +44,5 @@
     "Assistente de partida em rampas",
     "Freios ABS com distribuição eletrônica de frenagem",
     "Monitoramento da pressão dos pneus e sistema ISOFIX"
-  ],
-  "descricao": "Hatch 2024/2025 de único dono, com IPVA pago, revisões em concessionária e preço R$ 8 mil abaixo da FIPE informada. Equipado também com vidros elétricos dianteiros, travas elétricas, computador de bordo, banco do motorista com regulagem de altura e alarme antifurto. Possibilidade de financiamento de até 100% do valor do veículo em até 60x, sujeito à análise e aprovação de crédito. Cartão de crédito em até 18x, mediante consulta de taxas e condições, e aceitamos veículos na troca mediante avaliação. Pagamento à vista via PIX ou transferência.",
-  "destaque": true
+  ]
 }
