@@ -38,5 +38,15 @@
     "Rodas aro 18, pneus BFGoodrich All-Terrain novos, capota marítima e protetor de caçamba"
   ],
   "descricao": "Picape cabine dupla equipada com estribos laterais, rack de teto, engate para reboque, partida remota do motor, volante multifuncional, computador de bordo, vidros e travas elétricas, retrovisores elétricos com rebatimento, faróis de neblina, luzes diurnas em LED, sensor de chuva e acendimento automático dos faróis. Conta também com controle eletrônico de estabilidade e tração, assistente de partida em rampa, controle automático de descida, monitoramento da pressão dos pneus, seis airbags, freios ABS e alarme. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
-  "destaque": true
+  "destaque": true,
+  "fotos": [
+    "/assets/carros/0060/01.jpg",
+    "/assets/carros/0060/02.jpg",
+    "/assets/carros/0060/03.jpg",
+    "/assets/carros/0060/07.jpg",
+    "/assets/carros/0060/05.jpg",
+    "/assets/carros/0060/04.jpg",
+    "/assets/carros/0060/06.jpg",
+    "/assets/carros/0060/08.jpg"
+  ]
 }
