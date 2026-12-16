@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0060",
+  "marca": "Chevrolet",
+  "modelo": "S10",
+  "versao": "LTZ 2.8 Turbo Diesel 4x4 CD",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 132305,
+  "preco": 167900,
+  "cambio": "Automático",
+  "combustivel": "Diesel",
+  "categoria": "Picape",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-16",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta S10 LTZ para quem procura uma picape diesel 4x4 que combine robustez, conforto e versatilidade para trabalho e lazer. Os pneus BFGoodrich All-Terrain novos, as revisões em concessionária, o laudo cautelar aprovado e os acessórios instalados são importantes diferenciais.",
+  "itens": [
+    "Motor 2.8 Turbo Diesel de 200 cv e torque de 51 kgfm",
+    "Câmbio automático de seis marchas e tração 4x4 com reduzida",
+    "Bancos em couro cinza e banco do motorista com ajustes elétricos",
+    "Central MyLink de 8 polegadas, Android Auto, Apple CarPlay, OnStar e Wi-Fi",
+    "Ar-condicionado digital automático, direção elétrica e piloto automático",
+    "Câmera de ré e sensores de estacionamento dianteiros e traseiros",
+    "Alerta de colisão frontal, alerta de saída de faixa e frenagem automática de emergência",
+    "Rodas aro 18, pneus BFGoodrich All-Terrain novos, capota marítima e protetor de caçamba"
+  ],
+  "descricao": "Picape cabine dupla equipada com estribos laterais, rack de teto, engate para reboque, partida remota do motor, volante multifuncional, computador de bordo, vidros e travas elétricas, retrovisores elétricos com rebatimento, faróis de neblina, luzes diurnas em LED, sensor de chuva e acendimento automático dos faróis. Conta também com controle eletrônico de estabilidade e tração, assistente de partida em rampa, controle automático de descida, monitoramento da pressão dos pneus, seis airbags, freios ABS e alarme. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
