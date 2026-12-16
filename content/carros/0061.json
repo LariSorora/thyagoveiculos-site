@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0061",
+  "marca": "Ford",
+  "modelo": "Fusion",
+  "versao": "2.5 16V i-VCT Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 190000,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-16",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Fusion para quem procura um sedã sofisticado, espaçoso e confortável na faixa de até R$ 70 mil. O motor 2.5 aspirado Flex, o interior em couro caramelo, a quilometragem anual abaixo da referência adotada e o laudo cautelar aprovado são diferenciais desta unidade.",
+  "itens": [
+    "Motor 2.5 16V i-VCT Flex de até 175 cv",
+    "Câmbio automático SelectShift de seis marchas e direção elétrica",
+    "Bancos em couro caramelo, ajustes elétricos dianteiros e memória do motorista",
+    "Central multimídia SYNC de 8 polegadas, Bluetooth e comando de voz",
+    "Ar-condicionado digital de duas zonas e saídas de ar traseiras",
+    "Câmera de ré, sensores de estacionamento traseiros e piloto automático",
+    "Chave presencial, partida por botão e freio de estacionamento eletrônico",
+    "Oito airbags, controle de estabilidade, controle de tração e rodas de liga leve aro 17"
+  ],
+  "descricao": "Sedã equipado com volante multifuncional, computador de bordo, painel com displays digitais, vidros e travas elétricas, retrovisores elétricos com indicadores de direção, faróis de neblina, acendimento automático dos faróis, sensor de chuva e retrovisor interno eletrocrômico. Possui também assistente de partida em rampa, monitoramento da pressão dos pneus, freios ABS, alarme antifurto, banco traseiro bipartido e rebatível, apoio de braço central dianteiro e traseiro. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
