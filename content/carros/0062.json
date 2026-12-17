@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0062",
+  "marca": "Volkswagen",
+  "modelo": "Up!",
+  "versao": "Move 1.0 TSI Turbo 12V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 130400,
+  "preco": 59900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Azul",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-17",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Manual e chave reserva",
+    "Revisões em dia",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Up! Move TSI para quem busca economia de combustível sem abrir mão do desempenho. O motor turbo com injeção direta, a quilometragem anual abaixo da referência adotada, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 1.0 TSI 12V Turbo Flex de até 105 cv e torque de 16,8 kgfm",
+    "Injeção direta de combustível e câmbio manual de cinco marchas",
+    "Direção elétrica e ar-condicionado",
+    "Rodas de liga leve aro 14 e faróis de neblina",
+    "Vidros, travas e retrovisores elétricos",
+    "Sensor de estacionamento traseiro e computador de bordo",
+    "Sistema de som com Bluetooth, USB, entrada auxiliar e suporte para smartphone",
+    "Airbags frontais, freios ABS com EBD, controle de tração e ISOFIX"
+  ],
+  "descricao": "Hatch compacto equipado com indicador de troca de marchas, banco do motorista com regulagem de altura, volante com ajuste de altura, limpador e desembaçador traseiro, banco traseiro rebatível e abertura interna do porta-malas. Conta também com ajuste de altura dos faróis, alarme, repetidores de direção nos retrovisores, retrovisores e maçanetas na cor do veículo. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
