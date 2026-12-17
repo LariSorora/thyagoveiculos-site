@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0063",
+  "marca": "Fiat",
+  "modelo": "Cronos",
+  "versao": "Drive 1.3 Firefly 8V Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 98000,
+  "preco": 62900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-17",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Cronos Drive para quem procura economia, conforto e espaço para a família. O motor 1.3 Firefly, o porta-malas de 525 litros, a central multimídia, os pneus novos e o laudo cautelar aprovado são diferenciais importantes desta unidade.",
+  "itens": [
+    "Motor 1.3 Firefly 8V Flex de até 109 cv e torque de 14,2 kgfm",
+    "Câmbio manual de cinco marchas e direção elétrica",
+    "Central multimídia Uconnect de 7 polegadas, Android Auto e Apple CarPlay",
+    "Ar-condicionado, volante multifuncional e computador de bordo",
+    "Câmera de ré e sensor de estacionamento traseiro",
+    "Vidros elétricos nas quatro portas, travas e retrovisores elétricos",
+    "Rodas de liga leve, faróis de neblina, película solar e calhas de chuva",
+    "Airbags frontais, freios ABS com EBD e sistema ISOFIX"
+  ],
+  "descricao": "Sedã equipado com central multimídia com Bluetooth e USB, painel com display digital, chave canivete com telecomando, alarme antifurto, regulagem de altura do volante e do banco do motorista e indicador de troca de marchas. Conta também com porta-malas de 525 litros, abertura elétrica do porta-malas, banco traseiro rebatível, desembaçador traseiro, retrovisores e maçanetas na cor do veículo. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
