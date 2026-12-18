@@ -1,45 +1,17 @@
 {
-  "status": "disponivel",
-  "ref": "0066",
-  "marca": "Volkswagen",
-  "modelo": "Passat",
-  "versao": "Highline 2.0 TSI 16V Turbo DSG",
-  "ano_fabricacao": 2018,
-  "ano_modelo": 2018,
-  "km": 147000,
-  "preco": 137900,
-  "cambio": "Automático",
-  "combustivel": "Gasolina",
-  "categoria": "Sedã",
-  "cor": "Branco",
-  "origem": "Loja parceira",
-  "data_entrada": "2026-12-18",
-  "etiquetas": [
-    "Laudo cautelar 100%"
-  ],
-  "curadoria": [
-    "Laudo cautelar aprovado",
-    "Revisões em dia",
-    "Revisões em concessionária",
-    "Manual e chave reserva",
-    "Documentação conferida",
-    "Pneus novos",
-    "Sem detalhes de funilaria"
-  ],
-  "parecer": "Recomendo este Passat Highline para quem busca desempenho, sofisticação e tecnologia em um sedã executivo. O motor 2.0 TSI de 220 cv, os sistemas avançados de assistência à condução, as revisões em concessionária e o laudo cautelar 100% são importantes diferenciais desta unidade.",
-  "itens": [
-    "Motor 2.0 TSI 16V Turbo de 220 cv e torque de 35,7 kgfm, câmbio DSG de seis marchas e paddle shifts",
-    "Painel digital Active Info Display, multimídia Discover Pro de 9,2 polegadas com controle por gestos, GPS e som Dynaudio",
-    "Piloto automático adaptativo ACC, Front Assist, frenagem automática de emergência, Lane Assist e monitoramento de ponto cego",
-    "Suspensão adaptativa DCC, modos de condução e direção elétrica",
-    "Bancos em couro com ajustes elétricos, aquecimento, memória e massagem no banco do motorista",
-    "Teto solar panorâmico, ar-condicionado digital de três zonas e iluminação ambiente",
-    "Faróis Full LED direcionais, assistente de farol alto e rodas de liga leve aro 18",
-    "Park Assist, câmera de ré, visão de 360 graus, sensores dianteiros e traseiros e alerta de tráfego cruzado"
-  ],
-  "descricao": "Sedã executivo equipado com Android Auto, Apple CarPlay, Bluetooth, USB, volante multifuncional revestido em couro, ajuste lombar elétrico, chave presencial Keyless, partida por botão, sistema Start-Stop, freio de estacionamento eletrônico e Auto Hold. Possui detector de fadiga, sensor de chuva, acendimento automático dos faróis, luzes diurnas e lanternas traseiras em LED, retrovisores elétricos com rebatimento, retrovisor interno eletrocrômico e vidros elétricos nas quatro portas. Conta também com airbags frontais, laterais e de cortina, freios ABS com EBD, controles de estabilidade e tração, assistente de partida em rampa, monitoramento da pressão dos pneus, ISOFIX, banco traseiro rebatível e porta-malas de 586 litros com abertura por sensor de movimento. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
   "destaque": true,
+  "km": 147000,
+  "data_entrada": "2026-12-18",
+  "ano_modelo": 2018,
+  "cor": "Branco",
+  "modelo": "Passat",
+  "descricao": "Sedã executivo equipado com Android Auto, Apple CarPlay, Bluetooth, USB, volante multifuncional revestido em couro, ajuste lombar elétrico, chave presencial Keyless, partida por botão, sistema Start-Stop, freio de estacionamento eletrônico e Auto Hold. Possui detector de fadiga, sensor de chuva, acendimento automático dos faróis, luzes diurnas e lanternas traseiras em LED, retrovisores elétricos com rebatimento, retrovisor interno eletrocrômico e vidros elétricos nas quatro portas. Conta também com airbags frontais, laterais e de cortina, freios ABS com EBD, controles de estabilidade e tração, assistente de partida em rampa, monitoramento da pressão dos pneus, ISOFIX, banco traseiro rebatível e porta-malas de 586 litros com abertura por sensor de movimento. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Gasolina",
+  "parecer": "Recomendo este Passat Highline para quem busca desempenho, sofisticação e tecnologia em um sedã executivo. O motor 2.0 TSI de 220 cv, os sistemas avançados de assistência à condução, as revisões em concessionária e o laudo cautelar 100% são importantes diferenciais desta unidade.",
+  "preco": 137900,
   "fotos": [
+    "/assets/carros/0066/Volkswagen%20Passat%20Branco%20ao%20Sol.png",
     "/assets/carros/0066/2_093918.jpg",
     "/assets/carros/0066/3_093918.jpg",
     "/assets/carros/0066/12_093918.jpg",
@@ -50,7 +22,35 @@
     "/assets/carros/0066/6_093918.jpg",
     "/assets/carros/0066/9_093918.jpg",
     "/assets/carros/0066/10_093918.jpg",
-    "/assets/carros/0066/11_093918.jpg",
-    "/assets/carros/0066/Volkswagen%20Passat%20Branco%20ao%20Sol.png"
+    "/assets/carros/0066/11_093918.jpg"
+  ],
+  "ano_fabricacao": 2018,
+  "status": "disponivel",
+  "ref": "0066",
+  "categoria": "Sedã",
+  "cambio": "Automático",
+  "marca": "Volkswagen",
+  "versao": "Highline 2.0 TSI 16V Turbo DSG",
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar 100%"
+  ],
+  "itens": [
+    "Motor 2.0 TSI 16V Turbo de 220 cv e torque de 35,7 kgfm, câmbio DSG de seis marchas e paddle shifts",
+    "Painel digital Active Info Display, multimídia Discover Pro de 9,2 polegadas com controle por gestos, GPS e som Dynaudio",
+    "Piloto automático adaptativo ACC, Front Assist, frenagem automática de emergência, Lane Assist e monitoramento de ponto cego",
+    "Suspensão adaptativa DCC, modos de condução e direção elétrica",
+    "Bancos em couro com ajustes elétricos, aquecimento, memória e massagem no banco do motorista",
+    "Teto solar panorâmico, ar-condicionado digital de três zonas e iluminação ambiente",
+    "Faróis Full LED direcionais, assistente de farol alto e rodas de liga leve aro 18",
+    "Park Assist, câmera de ré, visão de 360 graus, sensores dianteiros e traseiros e alerta de tráfego cruzado"
   ]
 }
