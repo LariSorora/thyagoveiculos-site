@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0064",
+  "marca": "Ford",
+  "modelo": "Ka+ Sedan",
+  "versao": "SE 1.5 Ti-VCT Dragon 12V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 97215,
+  "preco": 49900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-18",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Manual e chave reserva",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Ka+ SE para quem procura um sedã econômico, espaçoso e com bom desempenho por menos de R$ 50 mil. A motorização 1.5 Dragon, as revisões em concessionária, os pneus novos, a baixa quilometragem relativa ao ano e o laudo cautelar aprovado são importantes diferenciais.",
+  "itens": [
+    "Motor 1.5 Ti-VCT Dragon 12V Flex de até 136 cv e torque de 16,1 kgfm",
+    "Câmbio manual de cinco marchas e direção elétrica",
+    "Central multimídia de 6,5 polegadas, Android Auto, Apple CarPlay e comando de voz",
+    "Ar-condicionado, volante multifuncional e computador de bordo",
+    "Câmera de ré e sensor de estacionamento traseiro",
+    "Vidros elétricos nas quatro portas, travas e retrovisores elétricos",
+    "Rodas aro 15, faróis de neblina e chave canivete com telecomando",
+    "Airbags frontais, freios ABS com EBD e sistema ISOFIX"
+  ],
+  "descricao": "Sedã equipado com central multimídia com Bluetooth e USB, alarme antifurto, regulagem de altura do volante e do banco do motorista, indicador de troca de marchas, retrovisores e maçanetas na cor do veículo. Conta também com porta-malas de 445 litros, abertura elétrica do porta-malas, banco traseiro rebatível e desembaçador traseiro. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": true
+}
