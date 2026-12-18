@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0067",
+  "marca": "Honda",
+  "modelo": "Civic",
+  "versao": "Touring 1.5 Turbo 16V",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 107000,
+  "preco": 122700,
+  "cambio": "CVT",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-18",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Civic Touring para quem busca desempenho, conforto e tecnologia em um sedã de categoria superior. Com 107.000 km, revisões em concessionária, pneus novos e laudo cautelar aprovado, reúne características que valorizo na escolha de um seminovo para o dia a dia e viagens.",
+  "itens": [
+    "Motor 1.5 Turbo de 173 cv",
+    "Câmbio CVT com sete marchas simuladas",
+    "Teto solar elétrico",
+    "Central multimídia com Android Auto e Apple CarPlay",
+    "Bancos revestidos em couro",
+    "Faróis full LED",
+    "Sistema Honda LaneWatch",
+    "Ar-condicionado digital de duas zonas"
+  ],
+  "descricao": "Honda Civic Touring com revisões em dia, histórico de revisões em concessionária, pneus novos, manual e chave reserva. Veículo com laudo cautelar aprovado, documentação conferida e sem detalhes de funilaria. Aceita veículo na troca, mediante avaliação, e financiamento em até 60 vezes, sujeito à análise de crédito. Possibilidade de pagamento no cartão em até 18 vezes, mediante consulta de taxas e condições, PIX ou transferência.",
+  "destaque": true
+}
