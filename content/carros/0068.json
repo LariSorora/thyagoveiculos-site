@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0068",
+  "marca": "BMW",
+  "modelo": "320i",
+  "versao": "M Sport 2.0 Turbo Flex",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2022,
+  "km": 89000,
+  "preco": 208900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Azul",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta BMW 320i M Sport para quem busca um sedã premium com desempenho, acabamento esportivo e tecnologia. A motorização 2.0 Turbo, o teto solar e os bancos de couro com ajustes elétricos proporcionam uma experiência diferenciada de conforto e dirigibilidade.",
+  "itens": [
+    "Motor 2.0 Turbo Flex",
+    "Câmbio automático",
+    "Teto solar",
+    "Bancos de couro com ajustes elétricos e aquecimento",
+    "Multimídia com Apple CarPlay e Android Auto",
+    "Park Assist, câmera de ré e sensores de estacionamento",
+    "Painel digital",
+    "Faróis de LED com acendimento automático e DRL"
+  ],
+  "descricao": "BMW 320i M Sport na cor azul, com acabamento esportivo, interior em couro preto e amplo pacote de tecnologia e segurança. Equipada com teto solar, bancos dianteiros elétricos com aquecimento e assistente de estacionamento. Aceitamos veículos na troca, mediante avaliação, financiamento em até 60 vezes e cartão em até 18 vezes, sujeitos às respectivas condições.",
+  "destaque": true
+}
