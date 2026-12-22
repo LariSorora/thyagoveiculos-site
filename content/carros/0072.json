@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0072",
+  "marca": "Renault",
+  "modelo": "Duster",
+  "versao": "Dynamique 1.6 16V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 86128,
+  "preco": 62900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Renault Duster Dynamique para quem procura um SUV robusto, espaçoso e versátil. Com apenas 86.128 km, apresenta baixa quilometragem para o ano. A posição elevada de dirigir, o amplo espaço interno e a motorização 1.6 Flex fazem deste veículo uma ótima opção para o uso diário e viagens.",
+  "itens": [
+    "Motor 1.6 16V Flex",
+    "Câmbio manual",
+    "Central multimídia",
+    "Ar-condicionado",
+    "Vidros e travas elétricas",
+    "Rodas de liga leve",
+    "Rack de teto",
+    "Faróis de neblina"
+  ],
+  "descricao": "Renault Duster Dynamique 1.6 Flex 2016, com apenas 86.128 km. Equipado com central multimídia, ar-condicionado, rodas de liga leve e rack de teto. Veículo com baixa quilometragem, revisões em dia, pneus novos, manual e chave reserva, documentação conferida e laudo cautelar aprovado. Sem detalhes de funilaria. SUV robusto, espaçoso e versátil. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": true
+}
