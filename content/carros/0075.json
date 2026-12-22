@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0075",
+  "marca": "Honda",
+  "modelo": "Civic",
+  "versao": "EX 2.0 16V FlexOne",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 116916,
+  "preco": 102900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Garantia"
+  ],
+  "parecer": "Indico este Honda Civic EX para quem procura um sedã sofisticado, confortável e com a reconhecida confiabilidade Honda. O motor 2.0 FlexOne aliado ao câmbio automático CVT proporciona uma condução agradável, enquanto o acabamento interno e os equipamentos de segurança tornam este veículo uma excelente opção para o dia a dia e viagens.",
+  "itens": [
+    "Motor 2.0 16V FlexOne",
+    "Câmbio automático CVT",
+    "Bancos de couro",
+    "Central multimídia",
+    "Ar-condicionado digital",
+    "Câmera de ré",
+    "Freio de estacionamento eletrônico com Auto Hold",
+    "Controle de estabilidade e tração"
+  ],
+  "descricao": "Honda Civic EX 2.0 FlexOne 2018/2018, preto, com 116.916 km e câmbio automático CVT. Equipado com bancos de couro, central multimídia, ar-condicionado digital, câmera de ré e freio de estacionamento eletrônico com Auto Hold. Sedã com baixa quilometragem para o ano, excelente conjunto de conforto, segurança e dirigibilidade. Veículo com revisões em dia e realizadas em concessionária, manual e chave reserva, documentação conferida, pneus novos, garantia e laudo cautelar aprovado. Sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": false
+}
