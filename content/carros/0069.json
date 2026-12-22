@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0069",
+  "marca": "BMW",
+  "modelo": "118i",
+  "versao": "Full 1.6 Turbo",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 141984,
+  "preco": 67900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico esta BMW 118i para quem deseja entrar no segmento premium com um investimento mais acessível. O motor 1.6 Turbo aliado ao câmbio automático proporciona uma experiência de condução que combina desempenho, conforto e esportividade.",
+  "itens": [
+    "Motor 1.6 Turbo gasolina",
+    "Câmbio automático",
+    "Chave presencial e partida Start/Stop",
+    "Câmera de ré",
+    "Piloto automático e limitador de velocidade",
+    "Computador de bordo",
+    "Conectividade Bluetooth",
+    "Rodas de liga leve"
+  ],
+  "descricao": "BMW 118i Full Turbo, hatch premium com câmbio automático, excelente proposta de dirigibilidade e conforto. Uma oportunidade para quem busca a experiência de dirigir uma BMW com investimento mais acessível. Facilitamos sua compra com financiamento, cartão de crédito e possibilidade de troca mediante avaliação.",
+  "destaque": false
+}
