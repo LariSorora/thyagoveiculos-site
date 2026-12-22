@@ -1,0 +1,42 @@
+{
+  "status": "disponivel",
+  "ref": "0077",
+  "marca": "Chevrolet",
+  "modelo": "Cobalt",
+  "versao": "LT 1.4 MPFI 8V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 152648,
+  "preco": 44900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Chevrolet Cobalt LT para quem busca um sedã espaçoso, econômico e com excelente custo-benefício. O motor 1.4 Flex, o amplo espaço interno e o porta-malas de 563 litros fazem deste veículo uma ótima opção para famílias e profissionais que precisam de conforto, praticidade e manutenção acessível.",
+  "itens": [
+    "Motor 1.4 MPFI 8V Flex",
+    "Câmbio manual",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros e travas elétricas",
+    "Airbags frontais",
+    "Sensor de estacionamento traseiro",
+    "Central multimídia com Bluetooth e USB"
+  ],
+  "descricao": "Chevrolet Cobalt LT 1.4 Flex 2014/2015, prata, com 152.648 km e câmbio manual. Equipado com ar-condicionado, direção hidráulica, vidros e travas elétricas, central multimídia e sensor de estacionamento traseiro. Sedã com baixa quilometragem para o ano, amplo espaço interno e porta-malas de 563 litros. Excelente opção para uso familiar e profissional. Veículo com revisões em dia, manual e chave reserva, documentação conferida, pneus novos e laudo cautelar aprovado. Sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": false
+}
