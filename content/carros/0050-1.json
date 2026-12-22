@@ -1,0 +1,45 @@
+{
+  "destaque": false,
+  "km": 77500,
+  "data_entrada": "2026-12-15",
+  "ano_modelo": 2013,
+  "cor": "Cinza",
+  "modelo": "Prisma",
+  "descricao": "Sedã na versão LTZ, equipado com motor 1.4 Flex, câmbio manual, central multimídia MyLink, amplo porta-malas, baixa quilometragem em relação ao ano e laudo cautelar aprovado. Aceita veículos na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "origem": "Loja parceira",
+  "combustivel": "Flex",
+  "parecer": "Indico este Prisma LTZ para quem procura um sedã econômico, confortável e com bom espaço interno. Com apenas 77.500 km, laudo cautelar aprovado, revisões em dia e pneus novos, considero uma excelente opção para quem busca um veículo na faixa de até R$ 55 mil.",
+  "preco": 53900,
+  "fotos": [
+    "/assets/carros/whatsapp-image-2026-12-15-at-12.37.11-3-.jpeg"
+  ],
+  "ano_fabricacao": 2013,
+  "status": "disponivel",
+  "ref": "0050",
+  "categoria": "Sedã",
+  "cambio": "Manual",
+  "marca": "Chevrolet",
+  "versao": "LTZ 1.4 8V Flex",
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "itens": [
+    "Motor 1.4 SPE/4 Flex de até 106 cv",
+    "Câmbio manual de cinco marchas",
+    "Central multimídia Chevrolet MyLink",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Rodas de liga leve aro 15",
+    "Vidros, travas e retrovisores elétricos",
+    "Freios ABS e airbags frontais"
+  ]
+}
