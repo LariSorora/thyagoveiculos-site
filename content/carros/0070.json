@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0070",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "Hatch LT2 1.0 Flex",
+  "ano_fabricacao": 2025,
+  "ano_modelo": 2025,
+  "km": 77028,
+  "preco": 72900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Único dono",
+    "Garantia de fábrica",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Indico este Chevrolet Onix LT2 para quem busca um veículo de ano-modelo recente, econômico e bem equipado. A motorização 1.0 Flex, a direção elétrica e a central multimídia tornam este hatch uma opção interessante para o uso diário, com praticidade e conforto.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Câmbio manual",
+    "Central multimídia",
+    "Bancos de couro",
+    "Câmera de ré e sensor de estacionamento",
+    "Direção elétrica",
+    "Rodas de liga leve",
+    "Vidros, travas e retrovisores elétricos"
+  ],
+  "descricao": "Chevrolet Onix LT2 2025, único dono, com garantia de fábrica, revisões em concessionária, pneus novos e laudo cautelar 100% aprovado. Equipado com central multimídia, bancos de couro, câmera de ré e direção elétrica. Acompanha manual do proprietário e chave reserva. Documentação conferida e sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": false
+}
