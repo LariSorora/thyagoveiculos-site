@@ -1,0 +1,43 @@
+{
+  "status": "disponivel",
+  "ref": "0074",
+  "marca": "Nissan",
+  "modelo": "Versa",
+  "versao": "SL Unique 1.6 16V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2017,
+  "km": 126308,
+  "preco": 58900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Garantia"
+  ],
+  "parecer": "Indico este Nissan Versa Unique para quem busca um sedã espaçoso, econômico e confortável, com excelente custo-benefício. A motorização 1.6 Flex, o câmbio automático CVT, os bancos de couro e o amplo porta-malas fazem deste veículo uma ótima opção para famílias, uso profissional e viagens.",
+  "itens": [
+    "Motor 1.6 16V Flex",
+    "Câmbio automático CVT",
+    "Bancos de couro",
+    "Rodas de liga leve diamantadas",
+    "Faróis de neblina",
+    "Aerofólio traseiro",
+    "Sensores de estacionamento traseiros",
+    "Retrovisores com repetidores de seta"
+  ],
+  "descricao": "Nissan Versa SL Unique 1.6 Flex 2016/2017, cinza, com 126.308 km e câmbio automático CVT. Equipado com bancos de couro, rodas diamantadas, aerofólio traseiro e sensores de estacionamento. Sedã com baixa quilometragem para o ano, amplo espaço interno e excelente porta-malas. Veículo com revisões em dia, manual e chave reserva, documentação conferida, pneus novos, garantia e laudo cautelar aprovado. Sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": true
+}
