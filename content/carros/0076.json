@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0076",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "GLi 1.8 16V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 97246,
+  "preco": 79900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Garantia"
+  ],
+  "parecer": "Indico este Toyota Corolla GLi para quem busca um sedã confortável, confiável e com excelente custo-benefício. A motorização 1.8 Flex, o câmbio automático CVT e a baixa quilometragem para o ano tornam este veículo uma excelente opção para quem procura conforto, praticidade e boa liquidez de revenda.",
+  "itens": [
+    "Motor 1.8 16V Flex",
+    "Câmbio automático CVT",
+    "Bancos revestidos em couro claro",
+    "Central multimídia",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Volante multifuncional",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Toyota Corolla GLi 1.8 Flex 2017/2017, preto, com apenas 97.246 km e câmbio automático CVT. Equipado com bancos de couro claro, central multimídia, direção elétrica, volante multifuncional e rodas de liga leve. Sedã com baixa quilometragem para o ano, amplo espaço interno e a reconhecida confiabilidade Toyota. Veículo com revisões em dia e realizadas em concessionária, manual e chave reserva, documentação conferida, pneus novos, garantia e laudo cautelar aprovado. Sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": true
+}
