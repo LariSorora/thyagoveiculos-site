@@ -1,0 +1,44 @@
+{
+  "status": "disponivel",
+  "ref": "0078",
+  "marca": "Volkswagen",
+  "modelo": "T-Cross",
+  "versao": "Sense 1.0 200 TSI Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 71892,
+  "preco": 86900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-22",
+  "etiquetas": [
+    "Laudo cautelar aprovado",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar aprovado",
+    "Revisões em dia",
+    "Revisões em concessionária",
+    "Manual e chave reserva",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Garantia"
+  ],
+  "parecer": "Indico este Volkswagen T-Cross Sense para quem busca um SUV moderno, econômico e confortável. O motor 200 TSI turbo aliado ao câmbio automático proporciona excelente dirigibilidade, enquanto a baixa quilometragem, os bancos de couro marrom e a central multimídia agregam valor ao conjunto. Uma ótima opção para uso urbano e viagens em família.",
+  "itens": [
+    "Motor 1.0 200 TSI Turbo Flex",
+    "Câmbio automático de 6 marchas",
+    "Bancos revestidos em couro marrom",
+    "Central multimídia com GPS",
+    "Câmera de ré",
+    "Sensor de estacionamento",
+    "Direção elétrica",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Volkswagen T-Cross Sense 200 TSI 2021/2021, prata, com apenas 71.892 km e câmbio automático de 6 marchas. Equipado com bancos de couro marrom, central multimídia com GPS, câmera de ré, sensor de estacionamento e rodas de liga leve. SUV com baixa quilometragem para o ano, excelente espaço interno e motorização turbo que combina desempenho e economia. Veículo com revisões em dia e realizadas em concessionária, manual e chave reserva, documentação conferida, pneus novos, garantia e laudo cautelar aprovado. Sem detalhes de funilaria. Aceitamos veículos na troca, mediante avaliação, e oferecemos condições facilitadas de pagamento.",
+  "destaque": true
+}
