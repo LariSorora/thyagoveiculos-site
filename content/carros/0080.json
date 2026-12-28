@@ -1,0 +1,45 @@
+{
+  "status": "disponivel",
+  "ref": "0080",
+  "marca": "Chery",
+  "modelo": "Tiggo 8 Pro",
+  "versao": "1.6 TGDI DCT",
+  "ano_fabricacao": 2025,
+  "ano_modelo": 2026,
+  "km": 8261,
+  "preco": 169900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "etiquetas": [
+    "Laudo cautelar 100%",
+    "Baixa quilometragem"
+  ],
+  "curadoria": [
+    "Laudo cautelar 100%",
+    "Manual e chave reserva",
+    "Revisões em concessionária",
+    "Revisões em dia",
+    "Documentação conferida",
+    "Pneus novos",
+    "Sem detalhes de funilaria",
+    "Único dono",
+    "Garantia de fábrica"
+  ],
+  "parecer": "Recomendo este Chery Tiggo 8 Pro para quem procura um SUV moderno, espaçoso e muito bem equipado. Com apenas 8.261 km, configuração de sete lugares, teto solar panorâmico e câmera 360°, reúne conforto e tecnologia. O laudo cautelar 100%, as revisões em concessionária e a garantia de fábrica reforçam a procedência e o cuidado com o veículo.",
+  "itens": [
+    "Motor 1.6 TGDI turbo a gasolina",
+    "Transmissão automática DCT",
+    "Configuração de sete lugares",
+    "Teto solar panorâmico",
+    "Bancos revestidos em couro",
+    "Central multimídia",
+    "Câmera com visão 360°",
+    "Manual do proprietário e chave reserva"
+  ],
+  "descricao": "Chery Tiggo 8 Pro 1.6 TGDI DCT 2025/2026, branco, com apenas 8.261 km e configuração de sete lugares. Conta com teto solar panorâmico, bancos em couro, central multimídia e câmera com visão 360°. Veículo de único dono, com revisões em concessionária e em dia, garantia de fábrica, pneus novos, documentação conferida e laudo cautelar 100%.",
+  "destaque": false
+}
