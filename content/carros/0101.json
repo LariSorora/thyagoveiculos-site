@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0101",
+  "marca": "Honda",
+  "modelo": "City",
+  "versao": "EXL 1.5 16V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 77102,
+  "preco": 84900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este City EXL para quem quer um sedã completo, confortável e econômico para o dia a dia. Com 77.102 km, bancos de couro, central multimídia com GPS e câmbio CVT, ele entrega o pacote da versão topo de linha da Honda. É espaço para a família e tranquilidade para rodar.",
+  "itens": [
+    "Bancos de couro",
+    "Central multimídia com GPS",
+    "Câmera de ré",
+    "Sensor de estacionamento",
+    "Piloto automático",
+    "Ar-condicionado digital",
+    "Volante multifuncional",
+    "Rodas de liga leve"
+  ],
+  "descricao": "City EXL 1.5 com câmbio CVT, bancos de couro e central multimídia com GPS. Acompanha chave cópia e tem engate para reboque. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
