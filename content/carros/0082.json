@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0082",
+  "marca": "Volkswagen",
+  "modelo": "Saveiro",
+  "versao": "Cross 1.6 Total Flex CE",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 156368,
+  "preco": 69900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico esta Saveiro Cross para quem precisa de picape para o trabalho sem abrir mão de conforto no dia a dia. É a versão Cross 1.6 com cabine estendida, capota marítima e protetor de caçamba, pronta para carregar e viajar. Um carro versátil, que resolve a semana e o fim de semana.",
+  "itens": [
+    "Motor 1.6 MSI Flex de 120 cv",
+    "Cabine estendida com capota marítima e protetor de caçamba",
+    "Controle de estabilidade e de tração com assistente de partida em rampa",
+    "Sensor de estacionamento traseiro",
+    "Ar-condicionado e direção hidráulica",
+    "Volante multifuncional revestido em couro",
+    "Rodas de liga leve aro 15 e rack de teto"
+  ],
+  "descricao": "Saveiro Cross 1.6 manual, cabine estendida, com capota marítima e protetor de caçamba. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
