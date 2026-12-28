@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0100",
+  "marca": "Chevrolet",
+  "modelo": "Camaro",
+  "versao": "SS 6.2 V8",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 55000,
+  "preco": 247900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Cupê",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Camaro SS para quem sempre sonhou com um muscle car americano de verdade: V8 6.2 de 406 cv, câmbio automático e bancos de couro. Com 55.000 km, ele rodou pouco para um 2015 e mantém a presença que para o trânsito. É um carro de garagem e de fim de semana, cada vez mais raro.",
+  "itens": [
+    "Motor 6.2 V8 de 406 cv",
+    "Câmbio automático de 6 marchas",
+    "Bancos de couro",
+    "Central multimídia MyLink",
+    "Controle de estabilidade e de tração",
+    "Freios ABS com discos ventilados",
+    "Rodas de liga leve aro 20"
+  ],
+  "descricao": "Camaro SS 6.2 V8 automático, com bancos de couro e central multimídia. Preço promocional para pagamento à vista via PIX ou transferência. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": true
+}
