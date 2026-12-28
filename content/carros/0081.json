@@ -1,0 +1,40 @@
+{
+  "status": "disponivel",
+  "ref": "0081",
+  "marca": "Renault",
+  "modelo": "Duster",
+  "versao": "Dynamique 1.6 SCe",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 123000,
+  "preco": 69900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "etiquetas": [
+    "Laudo cautelar aprovado"
+  ],
+  "curadoria": [
+    "Documentação conferida",
+    "Revisões em dia",
+    "Manual e chave reserva",
+    "Pneus novos",
+    "Sem detalhes de funilaria"
+  ],
+  "parecer": "Recomendo este Renault Duster Dynamique para quem procura um SUV espaçoso, robusto e versátil. O motor 1.6 SCe Flex, o câmbio manual e a posição elevada de dirigir oferecem praticidade para o uso urbano e viagens.",
+  "itens": [
+    "Motor 1.6 SCe Flex",
+    "Câmbio manual de 5 marchas",
+    "Central multimídia Media Evolution de 7 polegadas com GPS, Android Auto e Apple CarPlay",
+    "Ar-condicionado",
+    "Sensor de estacionamento traseiro",
+    "Rodas de liga leve aro 16",
+    "Faróis de neblina",
+    "Vidros elétricos nas quatro portas"
+  ],
+  "descricao": "Renault Duster Dynamique 1.6 SCe Flex 2019/2020, prata, com 123.000 km. SUV espaçoso e robusto, equipado com central multimídia, ar-condicionado, sensor de estacionamento, rodas de liga leve e direção eletro-hidráulica. Uma opção versátil para quem busca conforto e espaço no dia a dia.",
+  "destaque": true
+}
