@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0092",
+  "marca": "Renault",
+  "modelo": "Duster",
+  "versao": "Dynamique 2.0 16V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 174521,
+  "preco": 49800,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Duster Dynamique 2.0 para quem precisa de um SUV alto, robusto e barato de manter. O motor 2.0 com câmbio manual de seis marchas encara estrada de terra e cidade com a mesma disposição. É espaço e altura por menos de cinquenta mil.",
+  "itens": [
+    "Motor 2.0 Hi-Flex de 142 cv",
+    "Câmbio manual de 6 marchas",
+    "Sensor de estacionamento traseiro",
+    "Faróis de neblina",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Airbags frontais e freios ABS com EBD"
+  ],
+  "descricao": "Duster Dynamique 2.0 manual de 6 marchas, com sensor de estacionamento traseiro. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

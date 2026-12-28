@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0098",
+  "marca": "Volkswagen",
+  "modelo": "Jetta",
+  "versao": "Highline 2.0 TSI",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2012,
+  "km": 160595,
+  "preco": 67900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Jetta Highline TSI para quem gosta de dirigir: são 200 cv, câmbio Tiptronic e bancos de couro num sedã alemão cada vez mais raro. O desempenho é de esportivo, com conforto de executivo. É carro para quem entende e procura exatamente isso.",
+  "itens": [
+    "Motor 2.0 TSI de 200 cv a gasolina",
+    "Câmbio automático Tiptronic",
+    "Bancos de couro",
+    "Ar-condicionado",
+    "Rodas de liga leve",
+    "Retrovisores e vidros elétricos",
+    "Freios ABS"
+  ],
+  "descricao": "Jetta Highline 2.0 TSI a gasolina, com câmbio Tiptronic e bancos de couro. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

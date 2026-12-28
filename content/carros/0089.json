@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0089",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "XEi 2.0 16V Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2012,
+  "km": 158987,
+  "preco": 64800,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Corolla XEi para quem quer um sedã automático espaçoso, confortável e com a confiabilidade Toyota. O motor 2.0 com bancos de couro e ar digital entrega rodagem de carro executivo. É uma compra segura para quem roda bastante.",
+  "itens": [
+    "Motor 2.0 Dual VVT-i Flex de 153 cv",
+    "Câmbio automático de 4 marchas",
+    "Bancos de couro",
+    "Ar-condicionado automático digital",
+    "Piloto automático",
+    "Direção elétrica",
+    "Airbags frontais e laterais"
+  ],
+  "descricao": "Corolla XEi 2.0 automático, com bancos de couro e ar-condicionado digital. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

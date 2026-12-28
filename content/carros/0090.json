@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0090",
+  "marca": "Hyundai",
+  "modelo": "Creta",
+  "versao": "Prestige 2.0 16V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 98000,
+  "preco": 89900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Creta Prestige para quem procura um SUV automático forte e completo: é a versão topo de linha, com motor 2.0 de 166 cv e bancos de couro. O pacote de segurança vem completo, com seis airbags e controles de estabilidade. Conforto para a família toda.",
+  "itens": [
+    "Motor 2.0 Flex de 166 cv",
+    "Câmbio automático de 6 marchas",
+    "Bancos de couro",
+    "6 airbags (frontais, laterais e de cortina)",
+    "Controle de estabilidade e de tração",
+    "Assistente de partida em rampa",
+    "Monitoramento de pressão dos pneus"
+  ],
+  "descricao": "Creta Prestige 2.0 automático, com bancos de couro e seis airbags. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

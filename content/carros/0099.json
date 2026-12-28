@@ -1,0 +1,28 @@
+{
+  "status": "disponivel",
+  "ref": "0099",
+  "marca": "Fiat",
+  "modelo": "Siena",
+  "versao": "EL 1.0 Fire Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2012,
+  "km": 173001,
+  "preco": 31800,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Siena EL para quem precisa de um sedã com porta-malas grande por pouco mais de trinta mil. O motor 1.0 Fire é econômico e de manutenção barata em qualquer lugar. É a opção direta para trabalhar ou para a família que precisa de espaço.",
+  "itens": [
+    "Motor 1.0 Fire Flex de 75 cv",
+    "Câmbio manual de 5 marchas",
+    "Computador de bordo",
+    "Banco traseiro bipartido e rebatível",
+    "Volante com ajuste de altura",
+    "Desembaçador do vidro traseiro"
+  ],
+  "descricao": "Siena EL 1.0 manual, com porta-malas amplo e manutenção barata. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

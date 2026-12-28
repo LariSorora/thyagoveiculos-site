@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0087",
+  "marca": "Renault",
+  "modelo": "Captur",
+  "versao": "Iconic 1.3 Turbo Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2022,
+  "km": 73000,
+  "preco": 89990,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Captur Iconic para quem quer um SUV compacto com desempenho de sobra: o motor 1.3 turbo de 170 cv é o mais forte da categoria. A versão Iconic traz ainda visão 360° e alerta de ponto cego. É um carro completo para cidade e estrada.",
+  "itens": [
+    "Motor 1.3 TCe Turbo Flex de 170 cv",
+    "Câmbio automático CVT com 8 marchas simuladas",
+    "Sistema Multiview com 4 câmeras (visão 360°)",
+    "Alerta de ponto cego",
+    "4 airbags (frontais e laterais)",
+    "Controle de estabilidade e de tração",
+    "Assistente de partida em rampa"
+  ],
+  "descricao": "Captur Iconic 1.3 Turbo com câmbio CVT e sistema de câmeras 360°. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0084",
+  "marca": "Ford",
+  "modelo": "Fiesta",
+  "versao": "S 1.5 16V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 138323,
+  "preco": 43900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Fiesta S 1.5 para quem procura um hatch manual ágil e econômico para o dia a dia. O motor Sigma 1.5 tem bom desempenho, a direção elétrica facilita as manobras e o pacote é honesto pelo valor. Uma opção prática para primeiro carro ou uso diário.",
+  "itens": [
+    "Motor Sigma 1.5 Flex de 111 cv",
+    "Câmbio manual de 5 marchas",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Airbags frontais",
+    "Freios ABS com EBD",
+    "Vidros elétricos dianteiros e travas elétricas"
+  ],
+  "descricao": "Fiesta S 1.5 manual, com ar-condicionado e direção elétrica. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

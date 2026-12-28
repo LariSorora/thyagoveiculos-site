@@ -1,0 +1,28 @@
+{
+  "status": "disponivel",
+  "ref": "0095",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LS 1.0 8V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 107124,
+  "preco": 45800,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Onix LS para quem procura um hatch econômico e barato de manter para o uso diário. O motor 1.0 com câmbio manual entrega consumo baixo e manutenção simples em qualquer oficina. É o carro certo para trabalhar ou estudar sem gastar muito.",
+  "itens": [
+    "Motor 1.0 SPE/4 Flex de 80 cv",
+    "Câmbio manual de 5 marchas",
+    "Airbags frontais",
+    "Freios ABS com EBD",
+    "Direção hidráulica",
+    "Banco do motorista com ajuste de altura"
+  ],
+  "descricao": "Onix LS 1.0 manual, econômico e de manutenção simples. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

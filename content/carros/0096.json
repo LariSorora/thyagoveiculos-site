@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0096",
+  "marca": "Citroën",
+  "modelo": "Aircross",
+  "versao": "Live 1.6 VTI 120 Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 168586,
+  "preco": 49990,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Aircross Live automático para quem quer posição de dirigir alta e interior espaçoso por menos de cinquenta mil. O kit multimídia, o sensor de estacionamento e as rodas de liga leve completam o pacote. É um SUV compacto honesto para a família.",
+  "itens": [
+    "Câmbio automático",
+    "Kit multimídia",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Faróis de neblina",
+    "Ar-condicionado",
+    "Airbags e freios ABS"
+  ],
+  "descricao": "Aircross Live 1.6 automático, com kit multimídia e sensor de estacionamento. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

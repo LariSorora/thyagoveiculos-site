@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0083",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LT 1.8 16V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 117057,
+  "preco": 54800,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Cruze LT para quem quer um sedã médio automático completo por preço de compacto. O motor 1.8 com câmbio de seis marchas, os bancos de couro e o ar digital entregam conforto de categoria superior. É a escolha racional para rodar com folga na cidade e na estrada.",
+  "itens": [
+    "Motor 1.8 Ecotec Flex de 144 cv",
+    "Câmbio automático de 6 marchas",
+    "Ar-condicionado automático digital",
+    "Bancos de couro",
+    "Controle de estabilidade e de tração",
+    "Airbags frontais e laterais",
+    "Freios ABS com EBD e discos nas quatro rodas"
+  ],
+  "descricao": "Cruze LT 1.8 automático, com bancos de couro e ar-condicionado digital. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

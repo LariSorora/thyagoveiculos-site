@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0088",
+  "marca": "Honda",
+  "modelo": "Fit",
+  "versao": "EXL 1.5 16V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 121571,
+  "preco": 64900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Fit EXL para quem precisa de espaço interno de sobra num carro compacto e econômico. É a versão topo de linha, com bancos de couro, central multimídia e câmera de ré, além do sistema de bancos que dobra de todo jeito. Praticidade difícil de igualar.",
+  "itens": [
+    "Bancos de couro",
+    "Central multimídia",
+    "Câmera de ré",
+    "Câmbio automático CVT",
+    "Direção elétrica",
+    "Rodas de liga leve",
+    "Controle de som no volante"
+  ],
+  "descricao": "Fit EXL 1.5 automático CVT, com bancos de couro, central multimídia e câmera de ré. Acompanha manual do proprietário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

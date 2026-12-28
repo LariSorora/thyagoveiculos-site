@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0086",
+  "marca": "Honda",
+  "modelo": "HR-V",
+  "versao": "EXL 1.8 16V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 87325,
+  "preco": 92900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este HR-V EXL para quem busca um SUV confiável, econômico e fácil de revender. A versão EXL é a topo de linha, com seis airbags, câmera de ré e o câmbio CVT com trocas no volante. É o tipo de carro que resolve a vida da família por muitos anos.",
+  "itens": [
+    "Motor 1.8 i-VTEC FlexOne de 140 cv",
+    "Câmbio automático CVT com trocas no volante",
+    "6 airbags (frontais, laterais e de cortina)",
+    "Câmera de ré multivisão",
+    "Controle de estabilidade e tração (VSA)",
+    "Assistente de partida em rampa",
+    "Freios a disco nas quatro rodas"
+  ],
+  "descricao": "HR-V EXL 1.8 com câmbio CVT e câmera de ré multivisão. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,28 @@
+{
+  "status": "disponivel",
+  "ref": "0094",
+  "marca": "Honda",
+  "modelo": "Fit",
+  "versao": "LX 1.4 16V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 147782,
+  "preco": 57900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Fit LX automático para quem quer economia e espaço num carro só. Por fora ele é compacto; por dentro, os bancos Honda acomodam a família e a carga com folga. É a mecânica Honda de sempre: simples, confiável e barata de manter.",
+  "itens": [
+    "Câmbio automático",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Ar-condicionado",
+    "Vidros e travas elétricas",
+    "Alarme"
+  ],
+  "descricao": "Fit LX 1.4 automático, com sensor de estacionamento e rodas de liga leve. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

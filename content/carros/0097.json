@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0097",
+  "marca": "Renault",
+  "modelo": "Sandero",
+  "versao": "Expression 1.0 16V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 156321,
+  "preco": 36800,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-28",
+  "parecer": "Indico este Sandero Expression para quem quer um hatch espaçoso e econômico na faixa dos trinta e poucos mil. O motor 1.0 tem manutenção barata e o interior é um dos maiores da categoria. É uma escolha prática para o dia a dia.",
+  "itens": [
+    "Motor 1.0 16V Hi-Power Flex de 80 cv",
+    "Câmbio manual de 5 marchas",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Airbags frontais e freios ABS com EBD"
+  ],
+  "descricao": "Sandero Expression 1.0 manual, com ar-condicionado e direção hidráulica. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
