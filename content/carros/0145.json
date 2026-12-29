@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0145",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "City 1.0 Mi Total Flex 8V",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 109265,
+  "preco": 37700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Gol City 1.0 para quem busca o máximo de economia no dia a dia: motor 1.0 flex, manutenção barata e um pacote completo com ar-condicionado e direção hidráulica. Com 109.265 km, é uma opção prática para quem está comprando o primeiro carro ou roda muito na cidade.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Freios ABS",
+    "Airbag motorista e passageiro",
+    "Desembaçador traseiro"
+  ],
+  "descricao": "Gol City 1.0 flex manual, completo e muito econômico, com ar-condicionado e direção hidráulica. Ideal para o dia a dia, com manutenção barata. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

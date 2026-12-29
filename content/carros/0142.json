@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0142",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "Trendline 1.6 MSI Total Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 115696,
+  "preco": 48900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol Trendline 1.6 para quem quer um hatch completo e econômico, mas sem abrir mão de força: o motor 1.6 MSI responde bem na cidade e na estrada. Com ar-condicionado, direção hidráulica e sensor de estacionamento, ele facilita a rotina e mantém a manutenção simples e barata.",
+  "itens": [
+    "Motor 1.6 MSI Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Sensor de estacionamento",
+    "Airbags motorista e passageiro",
+    "Freios ABS"
+  ],
+  "descricao": "Gol Trendline 1.6 MSI flex manual, completo, com ar-condicionado, direção hidráulica e sensor de estacionamento. Hatch econômico e de manutenção barata, pronto para o dia a dia e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0146",
+  "marca": "Chevrolet",
+  "modelo": "Montana",
+  "versao": "Conquest 1.8 MPFI Flex CS",
+  "ano_fabricacao": 2003,
+  "ano_modelo": 2004,
+  "km": 250000,
+  "preco": 32900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Montana Conquest 1.8 para quem precisa de uma picape cabine simples pronta para o trabalho: motor 1.8 flex forte, caçamba com capota marítima e rack de teto. É uma ferramenta prática para quem carrega material durante a semana e ainda usa o carro no dia a dia.",
+  "itens": [
+    "Motor 1.8 Flex",
+    "Cabine simples, 2 portas",
+    "Vidros elétricos",
+    "Capota marítima",
+    "Rack de teto",
+    "Santo antônio com grade de proteção do vidro traseiro",
+    "Alargadores de para-lama",
+    "Bancos em tecido"
+  ],
+  "descricao": "Montana Conquest 1.8 flex manual, cabine simples, com capota marítima, rack de teto e santo antônio. Picape robusta, pronta para o trabalho e para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0150",
+  "marca": "Honda",
+  "modelo": "Civic",
+  "versao": "EXL Flex CVT",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 79000,
+  "preco": 132900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Civic EXL 2021 para quem quer um sedã confortável e bem equipado para rodar tranquilo: câmbio CVT, bancos em couro e 79.000 km. Segundo o anúncio, ele tem todas as revisões na concessionária e pneus novos, um conjunto que traz segurança para a compra.",
+  "itens": [
+    "Câmbio automático CVT",
+    "Bancos em couro",
+    "Ar-condicionado digital",
+    "Central multimídia",
+    "Volante multifuncional",
+    "Piloto automático",
+    "Rodas de liga leve",
+    "Pneus novos"
+  ],
+  "descricao": "Civic EXL flex com câmbio CVT, bancos em couro e ar-condicionado digital. Conforme o anúncio, conta com pneus novos e todas as revisões na concessionária. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

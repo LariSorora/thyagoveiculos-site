@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0147",
+  "marca": "Chevrolet",
+  "modelo": "S10",
+  "versao": "LTZ 2.8 Turbo Diesel 4x4 CD",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2022,
+  "km": 153000,
+  "preco": 169900,
+  "cambio": "Automático",
+  "combustivel": "Diesel",
+  "categoria": "Picape",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta S10 LTZ 2.8 diesel 4x4 para quem precisa de força de verdade sem abrir mão de conforto: são 200 cv, tração 4x4 com reduzida e bancos em couro. Acompanham manual do proprietário e chave reserva. Serve tanto para o trabalho pesado quanto para viajar com a família.",
+  "itens": [
+    "Motor 2.8 Turbo Diesel de 200 cv",
+    "Câmbio automático de 6 marchas",
+    "Tração 4x4 com reduzida",
+    "Bancos revestidos em couro",
+    "Central multimídia MyLink com Android Auto e Apple CarPlay",
+    "Câmera de ré e sensores de estacionamento",
+    "Banco do motorista com ajustes elétricos",
+    "6 airbags"
+  ],
+  "descricao": "S10 LTZ 2.8 Turbo Diesel 4x4 automática, cabine dupla, com bancos em couro, MyLink e câmera de ré. Acompanham manual do proprietário e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

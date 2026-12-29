@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0143",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "Trendline 1.6 MSI Total Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 109599,
+  "preco": 45990,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol Trendline 1.6 para quem procura um hatch completo, econômico e com central multimídia para o uso diário. Com 109.599 km, ar-condicionado e direção hidráulica, ele entrega praticidade para a família e a confiabilidade conhecida do motor 1.6 MSI.",
+  "itens": [
+    "Motor 1.6 MSI Flex",
+    "Ar-condicionado",
+    "Central multimídia com bluetooth",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Airbag motorista e passageiro",
+    "Freios ABS"
+  ],
+  "descricao": "Gol Trendline 1.6 MSI flex manual, com 109.599 km, ar-condicionado e central multimídia com bluetooth. Hatch completo e econômico, ideal para o dia a dia e para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

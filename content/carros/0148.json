@@ -1,0 +1,34 @@
+{
+  "status": "disponivel",
+  "ref": "0148",
+  "marca": "Toyota",
+  "modelo": "Hilux",
+  "versao": "CD SRV 4x4 2.7 Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 125000,
+  "preco": 149900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 111014,
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Hilux SRV 4x4 flex para quem quer uma picape cabine dupla completa e versátil: tração 4x4 com reduzida, bancos em couro e central multimídia. Com 125.000 km, ela atende quem trabalha com o carro durante a semana e viaja com a família no fim de semana.",
+  "itens": [
+    "Motor 2.7 Flex",
+    "Câmbio automático",
+    "Tração 4x4 com reduzida",
+    "Bancos em couro",
+    "Central multimídia",
+    "Piloto automático",
+    "Capota marítima",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Hilux CD SRV 4x4 flex automática, cabine dupla, com bancos em couro, central multimídia e capota marítima. Força e conforto para o trabalho e para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

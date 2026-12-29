@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0149",
+  "marca": "Ford",
+  "modelo": "Ranger",
+  "versao": "XL 2.2 Diesel 4x4 CS",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2023,
+  "km": 90000,
+  "preco": 141900,
+  "cambio": "Manual",
+  "combustivel": "Diesel",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Ranger XL cabine simples 2.2 diesel 4x4 para quem precisa de uma picape de trabalho atual e econômica no diesel. Com 90.000 km, câmbio manual e tração 4x4, ela encara estrada de terra e serviço pesado, e ainda acompanham manual e chave reserva.",
+  "itens": [
+    "Motor 2.2 diesel",
+    "Tração 4x4",
+    "Câmbio manual",
+    "Cabine simples",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Controle de tração",
+    "Manual e chave reserva"
+  ],
+  "descricao": "Ranger XL 2.2 diesel 4x4 manual, cabine simples, com direção elétrica e ar-condicionado. Acompanham manual e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
