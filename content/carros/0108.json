@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0108",
+  "marca": "Nissan",
+  "modelo": "Versa",
+  "versao": "SL 1.6 16V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 93945,
+  "preco": 66900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Versa SL para quem quer um sedã espaçoso, econômico e completo. Com 93.945 km, bancos de couro e multimídia com Android Auto e Apple CarPlay, ele entrega conforto de categoria acima. É espaço para a família e baixo custo para rodar todos os dias.",
+  "itens": [
+    "Bancos de couro",
+    "Central multimídia com Android Auto e Apple CarPlay",
+    "Câmera de ré",
+    "Rodas de liga leve",
+    "Farol de neblina",
+    "Volante multifuncional"
+  ],
+  "descricao": "Versa SL 1.6 com câmbio CVT, bancos de couro e câmera de ré. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
