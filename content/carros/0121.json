@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0121",
+  "marca": "Volkswagen",
+  "modelo": "Fox",
+  "versao": "1.0 Mi 8V Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 120000,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Fox 1.0 para quem quer um hatch econômico, alto e completo para a cidade. Com 120.000 km, multimídia e câmera de ré, ele tem equipamento acima da média da categoria. É ideal como primeiro carro ou para trabalhar no dia a dia com conforto.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Central multimídia",
+    "Câmera de ré",
+    "Farol de neblina",
+    "Travas elétricas"
+  ],
+  "descricao": "Fox 1.0 Mi manual com central multimídia, câmera de ré e farol de neblina. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
