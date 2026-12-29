@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0119",
+  "marca": "Chevrolet",
+  "modelo": "Celta",
+  "versao": "Life 1.0 MPFI 8V Flex",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2009,
+  "km": 59838,
+  "preco": 39990,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Celta Life para quem quer um carro econômico e muito conservado para o dia a dia. Com 59.838 km no hodômetro, ele rodou pouco para um 2009 e tem ar-condicionado e direção hidráulica. É manutenção barata e consumo baixo, ideal como primeiro carro.",
+  "itens": [
+    "Ar-condicionado",
+    "Ar quente",
+    "Direção hidráulica",
+    "Travas elétricas",
+    "Alarme",
+    "CD player"
+  ],
+  "descricao": "Celta Life 1.0 manual, completo, com ar-condicionado e direção hidráulica. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
