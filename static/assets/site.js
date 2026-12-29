@@ -57,7 +57,7 @@
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-wa]');
     if (!a) return;
-    var dados = { local: a.getAttribute('data-wa'), ref: a.getAttribute('data-ref') || '', pagina: location.pathname };
+    var dados = { local: a.getAttribute('data-wa'), ref: a.getAttribute('data-ref') || '', pagina: location.pathname, origem: origem };
     if (window.gtag) gtag('event', 'clique_whatsapp', dados);
     if (window.fbq) fbq('track', 'Contact', dados);
   });
