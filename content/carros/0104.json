@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0104",
+  "marca": "BYD",
+  "modelo": "Dolphin Mini",
+  "versao": "GS EV",
+  "ano_fabricacao": 2024,
+  "ano_modelo": 2025,
+  "km": 91000,
+  "preco": 99900,
+  "cambio": "Automático",
+  "combustivel": "Elétrico",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Dolphin Mini GS para quem quer rodar de elétrico pagando pouco por quilômetro. Com 91.000 km, bancos de couro, câmera 360 e piloto automático, ele tem o pacote completo da versão GS. É economia real para a rotina da cidade, sem abrir mão de equipamento.",
+  "itens": [
+    "Bancos de couro",
+    "Central multimídia",
+    "Câmera 360",
+    "Piloto automático",
+    "Chave presencial",
+    "Freio de mão elétrico",
+    "Carregador por indução",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Dolphin Mini GS EV elétrico, com bancos de couro, câmera 360 e piloto automático. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false,
+  "fipe": 101757
+}
