@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0139",
+  "marca": "Volkswagen",
+  "modelo": "Polo",
+  "versao": "Comfortline 1.0 TSI Flex",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2023,
+  "km": 99009,
+  "preco": 84900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Polo Comfortline TSI para quem quer um hatch moderno, automático e econômico. Com 99.009 km, painel digital, multimídia com espelhamento de celular e sensor de estacionamento, ele entrega tecnologia e conforto para o uso diário.",
+  "itens": [
+    "Ar-condicionado",
+    "Multimídia com espelhamento de celular",
+    "Painel digital",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Direção elétrica",
+    "Assistente de partida em rampa",
+    "Controle de som no volante"
+  ],
+  "descricao": "Polo Comfortline 1.0 TSI flex automático, com painel digital, multimídia com espelhamento de celular e sensor de estacionamento. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

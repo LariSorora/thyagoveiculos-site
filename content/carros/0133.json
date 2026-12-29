@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0133",
+  "marca": "Volkswagen",
+  "modelo": "Polo",
+  "versao": "1.0 200 TSI Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 118587,
+  "preco": 63900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Polo 200 TSI manual para quem quer um hatch turbo com câmbio manual e bom consumo. Com 118.587 km, ar-condicionado, som original com bluetooth e rodas de liga leve, ele é uma opção ágil e econômica para o dia a dia.",
+  "itens": [
+    "Motor 1.0 TSI Flex",
+    "Ar-condicionado",
+    "Som original com bluetooth",
+    "Computador de bordo",
+    "Rodas de liga leve",
+    "Vidros e travas elétricas",
+    "Película solar"
+  ],
+  "descricao": "Polo 1.0 200 TSI flex manual, com ar-condicionado, som original com bluetooth e rodas de liga leve. Hatch turbo econômico para cidade e estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0125",
+  "marca": "Hyundai",
+  "modelo": "HB20S",
+  "versao": "Copa do Mundo 1.0 12V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 175000,
+  "preco": 47900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este HB20S Copa do Mundo 1.0 para quem quer um sedã econômico e barato de manter. Com 175.000 km, motor 1.0 flex, ar-condicionado e direção hidráulica, ele é uma opção prática para o trabalho e para os deslocamentos do dia a dia.",
+  "itens": [
+    "Motor 1.0 12V Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Rodas de liga leve",
+    "Farol de milha",
+    "Controle de som no volante",
+    "Computador de bordo",
+    "Entrada USB"
+  ],
+  "descricao": "HB20S Copa do Mundo 1.0 flex manual, com ar-condicionado, direção hidráulica e rodas de liga leve. Sedã econômico e de manutenção acessível. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

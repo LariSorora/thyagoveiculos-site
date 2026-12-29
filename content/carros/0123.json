@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0123",
+  "marca": "Volkswagen",
+  "modelo": "Polo",
+  "versao": "Comfortline 200 TSI Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 99895,
+  "preco": 72900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Polo Comfortline 200 TSI para quem quer um hatch turbo econômico e bem equipado. Com 99.895 km, bancos de couro, câmera de ré e central multimídia, ele junta desempenho do motor TSI com conforto para o uso diário. Acompanha chave reserva e manual.",
+  "itens": [
+    "Motor 200 TSI turbo",
+    "Ar-condicionado digital",
+    "Central multimídia",
+    "Câmera de ré",
+    "Bancos de couro",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Comando de som no volante"
+  ],
+  "descricao": "Polo Comfortline 200 TSI automático, com bancos de couro, central multimídia e câmera de ré. Acompanha chave reserva e manual do proprietário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

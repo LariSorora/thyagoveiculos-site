@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0124",
+  "marca": "Kia",
+  "modelo": "Sportage",
+  "versao": "LX 2.0 16V Gasolina 4x2",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2012,
+  "km": 184479,
+  "preco": 59700,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 58998,
+  "etiquetas": [],
+  "parecer": "Indico esta Sportage LX 2.0 para quem procura um SUV automático espaçoso por um valor acessível. Com 184.479 km, motor 2.0 a gasolina, central multimídia e rodas de liga leve, ela atende bem a família que precisa de espaço e conforto em qualquer trajeto.",
+  "itens": [
+    "Motor 2.0 16V gasolina",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Central multimídia",
+    "Rodas de liga leve",
+    "Freios ABS",
+    "Airbags laterais",
+    "Engate de reboque"
+  ],
+  "descricao": "Sportage LX 2.0 gasolina automática, com central multimídia, rodas de liga leve e engate de reboque. SUV espaçoso e confortável para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

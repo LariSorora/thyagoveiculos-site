@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0132",
+  "marca": "Volkswagen",
+  "modelo": "Virtus",
+  "versao": "Comfortline 200 TSI Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 98171,
+  "preco": 79900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 77878,
+  "etiquetas": [],
+  "parecer": "Indico este Virtus Comfortline 200 TSI para quem quer um sedã espaçoso, econômico e automático. Com 98.171 km, motor turbo, multimídia e airbags frontais e laterais, ele atende bem a família e quem roda bastante entre cidade e estrada.",
+  "itens": [
+    "Motor 1.0 200 TSI turbo flex",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Multimídia com controle de som no volante",
+    "Retrovisores elétricos",
+    "Freios ABS",
+    "Airbags frontais e laterais",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Virtus Comfortline 1.0 200 TSI turbo automático, com multimídia, direção elétrica e rodas de liga leve. Sedã espaçoso e econômico. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

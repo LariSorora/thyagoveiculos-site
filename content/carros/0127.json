@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0127",
+  "marca": "Toyota",
+  "modelo": "Hilux",
+  "versao": "CD SRV 4x2 2.7 16V Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 140039,
+  "preco": 185900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Hilux SRV 2.7 flex para quem quer uma picape cabine dupla robusta e confortável. Com 140.039 km, bancos de couro, central multimídia e capota marítima, ela serve tanto para o trabalho quanto para o uso da família nos fins de semana.",
+  "itens": [
+    "Motor 2.7 16V Flex",
+    "Bancos revestidos em couro",
+    "Central multimídia",
+    "Volante multifuncional",
+    "Capota marítima",
+    "Estribos laterais",
+    "Engate para reboque",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Hilux CD SRV 4x2 2.7 flex automática, com bancos de couro, central multimídia, capota marítima e estribos laterais. Picape versátil para trabalho e lazer. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

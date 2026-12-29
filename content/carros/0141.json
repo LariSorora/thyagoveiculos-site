@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0141",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.4 Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 102248,
+  "preco": 53900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Onix LT 1.4 automático para quem quer um hatch completo sem câmbio manual. Com 102.248 km, central multimídia MyLink, volante multifuncional e ar-condicionado, ele facilita o trânsito do dia a dia e mantém o consumo sob controle.",
+  "itens": [
+    "Motor 1.4 Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Central multimídia MyLink",
+    "Volante multifuncional",
+    "Vidros e travas elétricas",
+    "Engate para reboque"
+  ],
+  "descricao": "Onix LT 1.4 flex automático, com central multimídia MyLink, direção hidráulica e volante multifuncional. Hatch completo e econômico. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

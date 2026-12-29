@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0134",
+  "marca": "Peugeot",
+  "modelo": "2008",
+  "versao": "Allure 1.6 16V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 162919,
+  "preco": 54990,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Peugeot 2008 Allure 1.6 para quem quer um SUV compacto automático com bom pacote de conforto. Com 162.919 km, multimídia, sensor de estacionamento e rodas de liga leve, ele serve bem ao uso urbano e a viagens curtas com a família.",
+  "itens": [
+    "Ar-condicionado",
+    "Multimídia",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Retrovisores elétricos",
+    "Farol de neblina",
+    "Freios ABS e airbag"
+  ],
+  "descricao": "Peugeot 2008 Allure 1.6 flex automático, com multimídia, sensor de estacionamento e rodas de liga leve. SUV compacto confortável para cidade e estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

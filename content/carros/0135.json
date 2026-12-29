@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0135",
+  "marca": "Volkswagen",
+  "modelo": "Voyage",
+  "versao": "1.0 12V MPI TotalFlex",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2023,
+  "km": 99172,
+  "preco": 52700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 59239,
+  "etiquetas": [],
+  "parecer": "Indico este Voyage 1.0 MPI para quem procura um sedã econômico, com porta-malas espaçoso e manutenção acessível. Com 99.172 km, ar-condicionado e direção hidráulica, ele atende bem quem usa o carro para trabalho, família e uso diário.",
+  "itens": [
+    "Motor 1.0 12V MPI Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Airbags motorista e passageiro",
+    "Freios ABS",
+    "Som original Volkswagen",
+    "Banco do motorista com ajuste de altura"
+  ],
+  "descricao": "Voyage 1.0 MPI flex manual, com ar-condicionado, direção hidráulica e som original Volkswagen. Sedã econômico e espaçoso para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

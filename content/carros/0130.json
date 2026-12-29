@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0130",
+  "marca": "Volkswagen",
+  "modelo": "Saveiro",
+  "versao": "Super Surf 1.8 Flex CS",
+  "ano_fabricacao": 2004,
+  "ano_modelo": 2005,
+  "km": 210000,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Saveiro Super Surf 1.8 para quem procura uma picape cabine simples com visual esportivo e mecânica simples. Com 210.000 km, rodas de liga leve aro 15, capota marítima e engate, ela atende o trabalho durante a semana e o lazer no fim de semana.",
+  "itens": [
+    "Motor 1.8 Flex",
+    "Vidros elétricos",
+    "Rodas de liga leve aro 15",
+    "Faróis de neblina",
+    "Capota marítima",
+    "Engate para reboque",
+    "Som"
+  ],
+  "descricao": "Saveiro Super Surf 1.8 flex cabine simples, com rodas de liga leve aro 15, capota marítima e engate para reboque. Versão difícil de encontrar nessa configuração. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

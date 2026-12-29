@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0126",
+  "marca": "Fiat",
+  "modelo": "Strada",
+  "versao": "Hard Working 1.4 MPI Flex CS",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 222738,
+  "preco": 58700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Strada Hard Working 1.4 para quem precisa de uma picape de trabalho econômica e resistente. Com 222.738 km e baú de fibra fechado na caçamba, ela protege a carga e serve bem para entregas, serviços e uso comercial diário.",
+  "itens": [
+    "Motor 1.4 MPI Flex 8V",
+    "Baú de fibra fechado na caçamba",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Alarme"
+  ],
+  "descricao": "Strada Hard Working 1.4 flex cabine simples, com baú de fibra fechado na caçamba, ar-condicionado e direção hidráulica. Pronta para o trabalho e para entregas. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0140",
+  "marca": "Hyundai",
+  "modelo": "ix35",
+  "versao": "2.0 16V 2WD",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 161900,
+  "preco": 63900,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "categoria": "SUV",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 54165,
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este ix35 2.0 manual para quem procura um SUV espaçoso e confortável para a família. Com 161.900 km, central multimídia, ar-condicionado e rodas de liga leve, ele oferece espaço interno e posição de dirigir elevada para cidade e viagens.",
+  "itens": [
+    "Ar-condicionado",
+    "Central multimídia",
+    "Retrovisores elétricos",
+    "Rodas de liga leve",
+    "Freios ABS e airbag",
+    "Vidros e travas elétricas"
+  ],
+  "descricao": "ix35 2.0 gasolina manual 2WD, com central multimídia, ar-condicionado e rodas de liga leve. Acompanha manual do proprietário. SUV espaçoso para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
