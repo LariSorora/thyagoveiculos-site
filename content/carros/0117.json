@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0117",
+  "marca": "Volkswagen",
+  "modelo": "Saveiro",
+  "versao": "Surf 1.6 MI CS 8V Flex",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2009,
+  "km": 151296,
+  "preco": 44700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Saveiro Surf para quem quer uma picape compacta versátil para trabalho e lazer. Com 151.296 km, bancos de couro, capota marítima e protetor de caçamba, ela já vem pronta para usar. É a versão Surf, cada vez mais difícil de encontrar nessa configuração.",
+  "itens": [
+    "Bancos de couro",
+    "Capota marítima",
+    "Protetor de caçamba",
+    "Rodas de liga leve",
+    "Farol de neblina",
+    "Vidros elétricos",
+    "Direção hidráulica"
+  ],
+  "descricao": "Saveiro Surf 1.6 cabine simples com bancos de couro, capota marítima e protetor de caçamba. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
