@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0112",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LTZ 1.8 16V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2012,
+  "km": 166000,
+  "preco": 53900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Cruze LTZ para quem quer entrar no sedã médio completo sem gastar muito. Com 166.000 km, bancos em couro bege, multimídia e partida por botão, ele é a versão topo de linha do ano. É conforto e equipamento de sobra por um valor bem acessível.",
+  "itens": [
+    "Bancos em couro",
+    "Central multimídia",
+    "Partida por botão",
+    "Rodas de liga leve",
+    "Faróis de neblina",
+    "Freios ABS",
+    "Direção elétrica"
+  ],
+  "descricao": "Cruze LTZ 1.8 automático com bancos em couro, central multimídia e partida por botão. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
