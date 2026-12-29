@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0120",
+  "marca": "Chevrolet",
+  "modelo": "Prisma",
+  "versao": "Joy 1.4 MPFI 8V Flex",
+  "ano_fabricacao": 2009,
+  "ano_modelo": 2010,
+  "km": 190000,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Prisma Joy para quem quer um sedã econômico e barato de manter. Com 190.000 km, motor 1.4 flex e ar-condicionado, ele entrega o essencial com porta-malas de sedã. É uma opção prática para o dia a dia e para quem precisa de espaço sem gastar muito.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Travas elétricas",
+    "Insulfilm",
+    "Engate para reboque"
+  ],
+  "descricao": "Prisma Joy 1.4 manual com ar-condicionado, direção hidráulica e engate para reboque. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
