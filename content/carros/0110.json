@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0110",
+  "marca": "Chevrolet",
+  "modelo": "Cobalt",
+  "versao": "LTZ 1.8 MPFI 8V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2019,
+  "km": 80000,
+  "preco": 65900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Cobalt LTZ para quem precisa de um sedã espaçoso e automático para a família. Com 80.000 km, central multimídia MyLink e o porta-malas generoso da versão, ele resolve o dia a dia e a viagem. É a versão topo de linha, completa e com manutenção acessível.",
+  "itens": [
+    "Central multimídia MyLink",
+    "Rodas de liga leve",
+    "Farol de milha",
+    "Retrovisores elétricos",
+    "Ar-condicionado",
+    "Freios ABS",
+    "Airbag motorista e passageiro"
+  ],
+  "descricao": "Cobalt LTZ 1.8 automático com central multimídia MyLink e rodas de liga leve. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
