@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0231",
+  "marca": "Ford",
+  "modelo": "Fiesta",
+  "versao": "Class 1.6 Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 204000,
+  "preco": 31900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Fiesta Class 1.6 para quem quer um hatch completo e econômico para rodar todos os dias. Com 204.000 km, central multimídia, câmera de ré e motor 1.6 flex de manutenção acessível, ele é uma opção prática de primeiro carro ou para a rotina.",
+  "itens": [
+    "Motor 1.6 Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Central multimídia",
+    "Câmera de ré"
+  ],
+  "descricao": "Fiesta Class 1.6 flex manual, completo, com central multimídia e câmera de ré. Hatch econômico e de manutenção acessível para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

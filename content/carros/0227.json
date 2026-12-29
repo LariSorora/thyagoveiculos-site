@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0227",
+  "marca": "Renault",
+  "modelo": "Clio",
+  "versao": "Expression 1.0 16V Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 97000,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Clio Expression 1.0 para quem precisa de um compacto prático para trabalhar, estudar e resolver os compromissos do dia. Com 97.000 km e quatro portas, ele facilita as manobras na cidade e o transporte de passageiros no dia a dia.",
+  "itens": [
+    "Motor 1.0 16V Flex",
+    "4 portas",
+    "Bancos em tecido",
+    "Banco traseiro rebatível",
+    "Airbags frontais",
+    "Freios ABS",
+    "Desembaçador do vidro traseiro"
+  ],
+  "descricao": "Clio Expression 1.0 flex manual na cor branca, com quatro portas, airbags frontais e freios ABS. Compacto prático e econômico para a rotina. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,27 @@
+{
+  "status": "disponivel",
+  "ref": "0229",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "City 1.0 Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 157000,
+  "preco": 32900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol City 1.0 para quem busca um hatch manual completo e econômico para a rotina. Com 157.000 km, ar-condicionado, vidros elétricos e airbags, ele entrega o pacote essencial do Gol com manutenção conhecida e acessível para o dia a dia.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Ar-condicionado",
+    "Vidros elétricos",
+    "Airbags"
+  ],
+  "descricao": "Gol City 1.0 flex manual, completo, com ar-condicionado, vidros elétricos e airbags. Hatch econômico e de manutenção acessível. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

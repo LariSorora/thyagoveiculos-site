@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0223",
+  "marca": "Nissan",
+  "modelo": "March",
+  "versao": "S 1.0 16V Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 108000,
+  "preco": 36900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este March S 1.0 para quem quer um compacto econômico e fácil de estacionar na cidade. Com 108.000 km, direção elétrica, ar-condicionado e vidros elétricos nas quatro portas, ele facilita as manobras e o uso diário. Acompanha manual e chave reserva.",
+  "itens": [
+    "Motor 1.0 16V Flex",
+    "Ar-condicionado",
+    "Direção elétrica progressiva",
+    "Vidros elétricos dianteiros e traseiros",
+    "Retrovisores com regulagem elétrica",
+    "Computador de bordo",
+    "Airbags frontais",
+    "Chave reserva"
+  ],
+  "descricao": "March S 1.0 flex manual, com ar-condicionado, direção elétrica e vidros elétricos nas quatro portas. Acompanha manual do proprietário e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

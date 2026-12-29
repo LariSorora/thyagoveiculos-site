@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0230",
+  "marca": "Ford",
+  "modelo": "EcoSport",
+  "versao": "XLT 2.0 16V",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2008,
+  "km": 197000,
+  "preco": 32700,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta EcoSport XLT 2.0 para quem procura um SUV com posição elevada de dirigir e motor forte. Com 197.000 km, câmbio automático, ar-condicionado e rodas de liga leve, ela oferece espaço e versatilidade para o dia a dia e para a família.",
+  "itens": [
+    "Motor 2.0 16V Duratec de 143 cv",
+    "Câmbio automático de 4 marchas",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Rodas de liga leve",
+    "Freios ABS",
+    "Airbags frontais",
+    "Estepe na tampa traseira"
+  ],
+  "descricao": "EcoSport XLT 2.0 16V a gasolina com câmbio automático de 4 marchas, ar-condicionado e rodas de liga leve. SUV espaçoso com posição elevada de dirigir. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

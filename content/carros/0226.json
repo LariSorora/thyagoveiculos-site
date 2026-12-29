@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0226",
+  "marca": "Chevrolet",
+  "modelo": "Celta",
+  "versao": "LT 1.0 Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 145258,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Celta LT 1.0 para quem busca um hatch econômico e completo para o dia a dia. Com 145.258 km, ar-condicionado, direção hidráulica e rodas de liga leve, ele é uma opção prática e de manutenção acessível, inclusive como primeiro carro.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Travas elétricas",
+    "Alarme",
+    "Rodas de liga leve",
+    "Desembaçador e limpador traseiro"
+  ],
+  "descricao": "Celta LT 1.0 flex manual, com ar-condicionado, direção hidráulica e rodas de liga leve. Hatch econômico e completo para o uso diário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

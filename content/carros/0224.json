@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0224",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "Power 1.6 Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 185361,
+  "preco": 35900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol Power 1.6 para quem busca um hatch completo e com mecânica forte para o dia a dia. Com 185.361 km, rodas de liga leve, faróis de neblina e engate de reboque já instalado, ele une desempenho e praticidade em um carro de manutenção acessível.",
+  "itens": [
+    "Motor 1.6 VHT Flex de 104 cv",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Faróis de neblina",
+    "Rodas de liga leve",
+    "Engate de reboque"
+  ],
+  "descricao": "Gol Power 1.6 flex manual na cor preta, com ar-condicionado, direção hidráulica, rodas de liga leve e engate de reboque. Hatch completo e de manutenção acessível. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

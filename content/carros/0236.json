@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0236",
+  "marca": "Fiat",
+  "modelo": "Uno",
+  "versao": "Mille Fire 1.0 Flex",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2008,
+  "km": 265000,
+  "preco": 23900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Uno Mille Fire 1.0 para quem procura um carro acessível, econômico e barato de manter. Com 265.000 km, mecânica simples, peças fáceis de encontrar e baixo custo de manutenção, ele serve bem ao trabalho e aos deslocamentos do dia a dia.",
+  "itens": [
+    "Motor 1.0 Fire 8V Flex",
+    "Câmbio manual de 5 marchas",
+    "Mecânica simples e conhecida",
+    "Facilidade de reposição de peças",
+    "Baixo custo de manutenção",
+    "Compacto para uso urbano"
+  ],
+  "descricao": "Uno Mille Fire 1.0 flex manual, versão básica, com mecânica simples e baixo custo de manutenção. Compacto econômico e prático para uso urbano. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

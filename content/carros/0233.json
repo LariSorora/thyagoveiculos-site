@@ -1,0 +1,27 @@
+{
+  "status": "disponivel",
+  "ref": "0233",
+  "marca": "Chevrolet",
+  "modelo": "Classic",
+  "versao": "1.0 Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 258000,
+  "preco": 28700,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Classic 1.0 para quem procura um sedã econômico e simples de manter para o trabalho e a rotina da família. Com 258.000 km e ar-condicionado, ele entrega o essencial com mecânica conhecida e custo de manutenção acessível no dia a dia.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Câmbio manual",
+    "Ar-condicionado",
+    "Economia de combustível para o dia a dia"
+  ],
+  "descricao": "Classic 1.0 flex manual, com ar-condicionado. Sedã econômico, de mecânica conhecida e manutenção acessível para o uso diário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

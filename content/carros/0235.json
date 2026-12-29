@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0235",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "GL 1.8 Mi",
+  "ano_fabricacao": 1998,
+  "ano_modelo": 1999,
+  "km": 111111,
+  "preco": 24700,
+  "cambio": "Manual",
+  "combustivel": "Gasolina",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 18479,
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Gol GL 1.8 para quem procura um clássico de mecânica simples e barata de manter. Com 111.111 km, motor 1.8 Mi a gasolina, quatro portas e rodas de liga leve, este Gol G2 prata é uma opção acessível para quem gosta do modelo e do seu custo baixo.",
+  "itens": [
+    "Motor 1.8 Mi a gasolina",
+    "4 portas",
+    "Bancos em tecido",
+    "Rodas de liga leve",
+    "Som",
+    "Limpador do vidro traseiro"
+  ],
+  "descricao": "Gol GL 1.8 Mi a gasolina manual 1998/1999, na cor prata, com quatro portas, rodas de liga leve e som. Clássico de mecânica simples e manutenção barata. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

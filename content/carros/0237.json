@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0237",
+  "marca": "Chevrolet",
+  "modelo": "Classic",
+  "versao": "Life",
+  "ano_fabricacao": 2007,
+  "ano_modelo": 2007,
+  "km": 95000,
+  "preco": 22900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Classic Life 2007 para quem busca um sedã econômico e prático com bom custo-benefício. Com 95.000 km, vidros elétricos, bom espaço interno e porta-malas espaçoso, ele atende bem ao dia a dia de quem precisa de um carro simples e funcional.",
+  "itens": [
+    "Versão Life",
+    "4 portas",
+    "Vidros elétricos",
+    "Espaço para até 5 ocupantes",
+    "Porta-malas espaçoso",
+    "Manutenção acessível"
+  ],
+  "descricao": "Classic Life 2007, com vidros elétricos, quatro portas e porta-malas espaçoso. Sedã econômico, prático e de manutenção acessível. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

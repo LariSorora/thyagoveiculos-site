@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0234",
+  "marca": "Chevrolet",
+  "modelo": "Classic",
+  "versao": "1.0",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2008,
+  "km": 102000,
+  "preco": 26900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Classic 2008 para quem busca um sedã econômico, confiável e prático para o dia a dia. Com 102.000 km, ar-condicionado e porta-malas espaçoso, ele oferece bom espaço interno e manutenção conhecida por um valor acessível para a rotina.",
+  "itens": [
+    "Ar-condicionado",
+    "4 portas",
+    "Espaço para até 5 ocupantes",
+    "Porta-malas espaçoso",
+    "Manutenção conhecida"
+  ],
+  "descricao": "Classic 2008 com ar-condicionado, quatro portas e porta-malas espaçoso. Sedã prático, econômico e de manutenção conhecida. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

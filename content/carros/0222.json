@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0222",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "Trendline 1.0 Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 157000,
+  "preco": 36900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol Trendline 1.0 para quem procura um hatch econômico e fácil de manter para o dia a dia. Com 157.000 km, ar-condicionado, direção hidráulica e computador de bordo, ele entrega o essencial com a praticidade que consagrou o Gol.",
+  "itens": [
+    "Motor 1.0 Flex",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros dianteiros elétricos",
+    "Travamento elétrico das portas",
+    "Computador de bordo"
+  ],
+  "descricao": "Gol Trendline 1.0 flex manual, com ar-condicionado, direção hidráulica e vidros dianteiros elétricos. Hatch econômico e de manutenção acessível para a rotina. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

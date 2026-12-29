@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0228",
+  "marca": "Chevrolet",
+  "modelo": "Agile",
+  "versao": "LTZ 1.4 Flex",
+  "ano_fabricacao": 2010,
+  "ano_modelo": 2010,
+  "km": 175000,
+  "preco": 34900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Agile LTZ 1.4 para quem procura um hatch confortável e prático para o dia a dia. Com 175.000 km, ar-condicionado digital, direção hidráulica e rodas de liga leve, a versão LTZ reúne equipamentos que fazem diferença na rotina da família.",
+  "itens": [
+    "Motor 1.4 MPFI 8V Flex",
+    "Ar-condicionado com controle digital",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Sistema de som",
+    "Rodas de liga leve",
+    "Bancos em tecido"
+  ],
+  "descricao": "Agile LTZ 1.4 flex manual na cor preta, com ar-condicionado digital, direção hidráulica e rodas de liga leve. Hatch espaçoso e confortável para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
