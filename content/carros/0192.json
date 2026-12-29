@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0192",
+  "marca": "Chevrolet",
+  "modelo": "Onix Plus",
+  "versao": "LT 1.0 Turbo Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 90321,
+  "preco": 59900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "fipe": 60632,
+  "etiquetas": [],
+  "parecer": "Indico este Onix Plus LT 1.0 Turbo manual para quem quer um sedã econômico e atual. Com 90.321 km, motor turbo, multimídia e sensor de estacionamento, ele combina desempenho, economia e um porta-malas generoso para a família.",
+  "itens": [
+    "Motor 1.0 Turbo Flex",
+    "Câmbio manual de 6 marchas",
+    "Central multimídia",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Ar-condicionado"
+  ],
+  "descricao": "Onix Plus LT 1.0 turbo flex manual, com central multimídia, sensor de estacionamento e rodas de liga leve. Sedã econômico e completo para o dia a dia e para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

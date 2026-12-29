@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0196",
+  "marca": "Chevrolet",
+  "modelo": "Prisma",
+  "versao": "LTZ 1.4 Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 112000,
+  "preco": 58900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Prisma LTZ 1.4 para quem procura um sedã completo, econômico e com bom porta-malas. Com 112.000 km e a lista de itens da versão LTZ, ele atende a rotina da família com conforto e custo de uso sob controle.",
+  "itens": [
+    "Motor 1.4 Flex",
+    "Câmbio manual",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros e travas elétricas",
+    "Rodas de liga leve",
+    "Porta-malas espaçoso"
+  ],
+  "descricao": "Prisma LTZ 1.4 flex, com ar-condicionado, direção hidráulica e rodas de liga leve. Sedã confortável e econômico, com porta-malas espaçoso para o dia a dia da família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

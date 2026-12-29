@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0183",
+  "marca": "Chevrolet",
+  "modelo": "Prisma",
+  "versao": "LT 1.4 Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 114000,
+  "preco": 67900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Prisma LT 1.4 automático para quem quer um sedã completo e prático para a rotina. Com 114.000 km, central multimídia, câmera de ré e manual e chave reserva, ele entrega conforto no trânsito e praticidade para estacionar.",
+  "itens": [
+    "Motor 1.4 Flex",
+    "Câmbio automático",
+    "Central multimídia",
+    "Câmera de ré",
+    "Sensor de estacionamento",
+    "Rodas de liga leve",
+    "Manual e chave reserva"
+  ],
+  "descricao": "Prisma LT 1.4 flex automático, com central multimídia, câmera de ré, sensor de estacionamento e rodas de liga leve. Acompanha manual e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

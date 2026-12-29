@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0185",
+  "marca": "Nissan",
+  "modelo": "March",
+  "versao": "SL 1.6 16V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 99480,
+  "preco": 66900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este March SL 1.6 CVT para quem busca um hatch econômico e fácil de dirigir na cidade. Com 99.480 km, ar-condicionado digital, direção elétrica e manual e chave reserva, ele facilita os trajetos diários com conforto e baixo consumo.",
+  "itens": [
+    "Motor 1.6 16V Flex",
+    "Câmbio automático CVT",
+    "Ar-condicionado digital",
+    "Direção elétrica",
+    "Rodas de liga leve",
+    "Computador de bordo",
+    "Manual do proprietário e chave reserva"
+  ],
+  "descricao": "March SL 1.6 flex com câmbio CVT, ar-condicionado digital e direção elétrica, na cor branco pérola. Acompanha manual do proprietário e chave reserva. Hatch ágil e econômico para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

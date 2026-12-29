@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0194",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LT 1.8 16V Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 107000,
+  "preco": 59900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Cruze LT 1.8 automático para quem quer um sedã confortável e bem equipado. Com 107.000 km, bancos em couro, ar-condicionado digital e manual e chave reserva, ele entrega uma condução agradável no dia a dia e na estrada.",
+  "itens": [
+    "Motor 1.8 16V Flex",
+    "Câmbio automático de 6 marchas",
+    "Bancos revestidos em couro",
+    "Ar-condicionado digital automático",
+    "Piloto automático",
+    "Rodas de liga leve aro 17",
+    "Manual do proprietário e chave reserva"
+  ],
+  "descricao": "Cruze LT 1.8 flex automático, com bancos em couro, ar-condicionado digital e rodas de liga leve aro 17. Acompanha manual do proprietário e chave reserva. Sedã espaçoso e confortável. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

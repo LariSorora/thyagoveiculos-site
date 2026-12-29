@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0186",
+  "marca": "Honda",
+  "modelo": "City",
+  "versao": "EX 1.5 Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 157000,
+  "preco": 66900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este City EX 1.5 automático para quem quer um sedã confiável e confortável para a família. Com 157.000 km e bancos em couro, ele entrega o conforto da versão EX, bom espaço interno e um porta-malas amplo para as viagens.",
+  "itens": [
+    "Motor 1.5 Flex",
+    "Câmbio automático",
+    "Versão EX",
+    "Bancos em couro",
+    "Ar-condicionado",
+    "Vidros elétricos",
+    "Amplo porta-malas"
+  ],
+  "descricao": "City EX 1.5 flex automático, com bancos em couro, ar-condicionado e amplo porta-malas. Sedã confortável e confiável para o dia a dia e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0197",
+  "marca": "Fiat",
+  "modelo": "Strada",
+  "versao": "Adventure Locker 1.8 CE Flex",
+  "ano_fabricacao": 2010,
+  "ano_modelo": 2011,
+  "km": 142675,
+  "preco": 55900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Strada Adventure Locker cabine estendida para quem quer uma picape versátil para trabalho e lazer. Com 142.675 km, bancos em couro, capota marítima e sistema Locker, ela está pronta para encarar diferentes terrenos.",
+  "itens": [
+    "Motor 1.8 Flex",
+    "Câmbio manual",
+    "Cabine estendida",
+    "Sistema Locker",
+    "Bancos em couro",
+    "Capota marítima",
+    "Protetor de caçamba",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Strada Adventure Locker 1.8 flex manual, cabine estendida, com bancos em couro, capota marítima, protetor de caçamba e rodas de liga leve. Picape versátil para o trabalho e o lazer. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

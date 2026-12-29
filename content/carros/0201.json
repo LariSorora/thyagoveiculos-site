@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0201",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Premium 1.6 Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 97407,
+  "preco": 52900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este HB20 Premium 1.6 manual para quem quer a versão mais completa do hatch. Com 97.407 km, multimídia blueMedia, sensor de estacionamento e manual do proprietário, ele entrega conforto e desempenho para o dia a dia.",
+  "itens": [
+    "Motor 1.6 Flex de 128 cv",
+    "Câmbio manual de 5 marchas",
+    "Central multimídia blueMedia",
+    "Sensor de estacionamento traseiro",
+    "Rodas de liga leve aro 15",
+    "Faróis de neblina",
+    "Manual do proprietário"
+  ],
+  "descricao": "HB20 Premium 1.6 flex manual, na cor branca, com central multimídia blueMedia, sensor de estacionamento traseiro e rodas de liga leve. Acompanha manual do proprietário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

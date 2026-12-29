@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0200",
+  "marca": "Renault",
+  "modelo": "Duster",
+  "versao": "Dynamique 1.6 16V Flex 4x2",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 105000,
+  "preco": 53900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Duster Dynamique 1.6 manual para quem precisa de um SUV espaçoso e robusto. Com 105.000 km, suspensão elevada e porta-malas de 475 litros, ela leva a família com conforto na cidade e encara bem as estradas de fim de semana.",
+  "itens": [
+    "Motor 1.6 16V Flex",
+    "Câmbio manual de 5 marchas",
+    "Tração 4x2 dianteira",
+    "Porta-malas de 475 litros",
+    "Rodas de liga leve aro 16",
+    "Ar-condicionado",
+    "Suspensão elevada"
+  ],
+  "descricao": "Duster Dynamique 1.6 flex manual 4x2, com suspensão elevada, rodas de liga leve aro 16 e porta-malas de 475 litros. SUV espaçoso e versátil para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

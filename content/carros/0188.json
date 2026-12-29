@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0188",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "Advantage 1.4 Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 98000,
+  "preco": 62900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Onix Advantage 1.4 automático para quem quer um hatch prático sem câmbio manual. Com 98.000 km, direção elétrica e rodas de liga leve, ele torna o trânsito do dia a dia mais confortável e mantém o consumo sob controle.",
+  "itens": [
+    "Motor 1.4 Flex",
+    "Câmbio automático",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Computador de bordo",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Onix Advantage 1.4 flex automático, com ar-condicionado, direção elétrica e rodas de liga leve. Hatch confortável e prático para o dia a dia e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

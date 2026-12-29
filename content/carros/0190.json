@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0190",
+  "marca": "Chevrolet",
+  "modelo": "Cobalt",
+  "versao": "LTZ 1.8 Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 108000,
+  "preco": 61900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Cobalt LTZ 1.8 automático para quem precisa de espaço interno e de bagagem em um sedã. Com 108.000 km, multimídia MyLink e porta-malas de 563 litros, ele acomoda a família com conforto no dia a dia e nas viagens.",
+  "itens": [
+    "Motor 1.8 Flex",
+    "Câmbio automático de 6 marchas",
+    "Central multimídia MyLink",
+    "Porta-malas de 563 litros",
+    "Piloto automático",
+    "Sensor de estacionamento traseiro",
+    "Rodas de liga leve aro 15"
+  ],
+  "descricao": "Cobalt LTZ 1.8 flex automático, com central multimídia MyLink, piloto automático e porta-malas de 563 litros. Sedã espaçoso e confortável para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

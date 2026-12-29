@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0191",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.4 Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 79248,
+  "preco": 59900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Onix LT 1.4 manual para quem quer um hatch completo e econômico para a rotina. Com 79.248 km, multimídia MyLink, rodas de liga leve e engate de reboque, ele entrega praticidade e conforto em um carro pronto para rodar.",
+  "itens": [
+    "Motor 1.4 Flex",
+    "Câmbio manual de 6 marchas",
+    "Central multimídia MyLink",
+    "Direção elétrica",
+    "Rodas de liga leve",
+    "Engate de reboque",
+    "Manual do proprietário"
+  ],
+  "descricao": "Onix LT 1.4 flex manual, na cor vermelha, com central multimídia MyLink, direção elétrica, rodas de liga leve e engate de reboque. Acompanha manual do proprietário. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

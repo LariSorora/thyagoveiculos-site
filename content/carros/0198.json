@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0198",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "GLi 1.8 Flex",
+  "ano_fabricacao": 2010,
+  "ano_modelo": 2010,
+  "km": 179020,
+  "preco": 55900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Corolla GLi 1.8 automático para quem valoriza conforto e durabilidade em um sedã. Com 179.020 km, bancos de couro, multimídia com câmera de ré e manual e chave reserva, ele segue pronto para o dia a dia e para a estrada.",
+  "itens": [
+    "Motor 1.8 16V Flex",
+    "Câmbio automático",
+    "Bancos de couro",
+    "Central multimídia",
+    "Câmera de ré",
+    "Ar-condicionado digital",
+    "Rodas de liga leve",
+    "Manual do proprietário e chave reserva"
+  ],
+  "descricao": "Corolla GLi 1.8 flex automático, com bancos de couro, central multimídia, câmera de ré e ar-condicionado digital. Acompanha manual do proprietário e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

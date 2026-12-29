@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0195",
+  "marca": "Hyundai",
+  "modelo": "HB20X",
+  "versao": "Style Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 127132,
+  "preco": 59900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este HB20X Style automático para quem quer um hatch com posição de dirigir elevada e visual aventureiro. Com 127.132 km e câmbio automático, ele encara a cidade e as viagens com praticidade e conforto para o motorista.",
+  "itens": [
+    "Câmbio automático",
+    "Motor Flex",
+    "Ar-condicionado",
+    "Retrovisores elétricos",
+    "Computador de bordo",
+    "Sistema de som",
+    "Rodas de liga leve"
+  ],
+  "descricao": "HB20X Style flex automático, com ar-condicionado, computador de bordo e rodas de liga leve. Hatch de visual aventureiro e posição de dirigir elevada, prático para a cidade e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

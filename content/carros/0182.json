@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0182",
+  "marca": "Chevrolet",
+  "modelo": "Cobalt",
+  "versao": "LTZ 1.8 8V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2020,
+  "km": 89000,
+  "preco": 68900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Cobalt LTZ 1.8 para quem precisa de sedã automático espaçoso para a família. Com 89.000 km, bancos em couro, multimídia MyLink e porta-malas de 563 litros, ele resolve o dia a dia e as viagens com conforto e espaço de sobra.",
+  "itens": [
+    "Motor 1.8 8V Flex",
+    "Câmbio automático de 6 marchas",
+    "Bancos revestidos em couro",
+    "Central multimídia MyLink",
+    "Câmera de ré",
+    "Piloto automático",
+    "Rodas de liga leve aro 15",
+    "Porta-malas de 563 litros"
+  ],
+  "descricao": "Cobalt LTZ 1.8 flex automático, com bancos em couro, central multimídia MyLink, câmera de ré e amplo porta-malas de 563 litros. Sedã confortável e espaçoso para o uso diário e viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

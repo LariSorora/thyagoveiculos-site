@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0187",
+  "marca": "Chevrolet",
+  "modelo": "S10",
+  "versao": "Advantage 2.4 Flex 4x2 Cabine Simples",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 149000,
+  "preco": 65900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta S10 Advantage 2.4 cabine simples para quem precisa de uma picape forte para o trabalho. Com 149.000 km, motor 2.4 de até 147 cv e protetor de caçamba, ela encara a carga do dia a dia com robustez e manutenção conhecida.",
+  "itens": [
+    "Motor 2.4 Flex de até 147 cv",
+    "Câmbio manual de 5 marchas",
+    "Tração 4x2 traseira",
+    "Cabine simples",
+    "Protetor de caçamba",
+    "Ar-condicionado",
+    "Direção hidráulica"
+  ],
+  "descricao": "S10 Advantage 2.4 flex cabine simples, com câmbio manual de 5 marchas, tração 4x2 e protetor de caçamba. Picape robusta, pronta para o trabalho e para o transporte de cargas. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
