@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0109",
+  "marca": "Toyota",
+  "modelo": "Etios",
+  "versao": "XS 1.5 16V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 104176,
+  "preco": 66900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Etios XS para quem quer a confiabilidade Toyota com câmbio automático. Com 104.176 km no hodômetro, motor 1.5 flex e pacote completo, ele é econômico e simples de manter. É o hatch certo para quem roda muito e não quer dor de cabeça com manutenção.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Controle de som no volante",
+    "Airbag motorista e passageiro"
+  ],
+  "descricao": "Etios XS 1.5 automático, completo, com controle de som no volante. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
