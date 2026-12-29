@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0113",
+  "marca": "Fiat",
+  "modelo": "Grand Siena",
+  "versao": "Attractive 1.0 EVO Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2021,
+  "km": 95000,
+  "preco": 51900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Grand Siena Attractive para quem quer um sedã econômico, espaçoso e barato de manter. Com 95.000 km, motor 1.0 EVO e porta-malas grande, ele serve bem à família e ao trabalho. É o carro certo para rodar muito gastando pouco, inclusive em aplicativo.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Entrada USB",
+    "Banco do motorista com ajuste de altura"
+  ],
+  "descricao": "Grand Siena Attractive 1.0 manual, completo, com porta-malas generoso. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
