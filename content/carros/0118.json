@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0118",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "1.6 Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 209000,
+  "preco": 41900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol 1.6 para quem quer um hatch forte, simples e barato de manter. Com 209.000 km, motor 1.6 flex e pacote completo, ele aguenta a rotina de trabalho sem complicação. É o Gol que todo mundo conhece: peças em qualquer lugar e mecânica confiável.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Retrovisores elétricos",
+    "Faróis de milha",
+    "Chave canivete"
+  ],
+  "descricao": "Gol 1.6 manual, completo, com ar-condicionado e direção hidráulica. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
