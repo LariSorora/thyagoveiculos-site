@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0103",
+  "marca": "Volkswagen",
+  "modelo": "Tera",
+  "versao": "Outfit Highline 1.0 170 TSI",
+  "ano_fabricacao": 2026,
+  "ano_modelo": 2026,
+  "km": 29176,
+  "preco": 129900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Tera Outfit Highline para quem quer um SUV compacto atual, completo e econômico. Com 29.176 km, painel digital, bancos em couro bicolor e teto preto, ele entrega o pacote mais completo da linha. É tecnologia e presença em um carro fácil de usar todo dia.",
+  "itens": [
+    "Motor 1.0 170 TSI Flex",
+    "Bancos em couro bicolor",
+    "Central multimídia",
+    "Painel digital",
+    "Ar-condicionado digital automático",
+    "Partida por botão",
+    "Faróis em LED",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Tera Outfit Highline 1.0 170 TSI automático, com bancos em couro bicolor, painel digital e teto preto. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
