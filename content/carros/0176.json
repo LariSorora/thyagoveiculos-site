@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0176",
+  "marca": "Volkswagen",
+  "modelo": "Saveiro",
+  "versao": "Robust 1.6 16V Flex",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2023,
+  "km": 54204,
+  "preco": 69900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Saveiro Robust para quem precisa de uma picape de trabalho atual e completa. Com 54.204 km marcados no painel, capota marítima, engate traseiro e sensor de estacionamento, ela está pronta para encarar a rotina sem adaptações.",
+  "itens": [
+    "Cabine simples",
+    "Ar-condicionado",
+    "Central multimídia",
+    "Capota marítima",
+    "Engate traseiro",
+    "Sensor de estacionamento"
+  ],
+  "descricao": "Saveiro Robust 1.6 flex cabine simples com câmbio manual, ar-condicionado e central multimídia. Conta com capota marítima e engate traseiro, pronta para o trabalho e para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

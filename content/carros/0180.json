@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0180",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "XEi 2.0 16V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2012,
+  "km": 139000,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Corolla XEi para quem quer um sedã completo com a reconhecida confiabilidade da Toyota. Com 139.000 km, motor 2.0 flex e câmbio automático, ele oferece conforto e espaço para rodar com a família na cidade e na estrada.",
+  "itens": [
+    "Ar-condicionado",
+    "Volante com comandos",
+    "Rodas de liga leve",
+    "Computador de bordo",
+    "Retrovisores com regulagem elétrica",
+    "Sistema de som",
+    "Direção elétrica"
+  ],
+  "descricao": "Corolla XEi 2.0 flex com câmbio automático, ar-condicionado e rodas de liga leve. Sedã espaçoso e confortável, com a confiabilidade Toyota para o dia a dia e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

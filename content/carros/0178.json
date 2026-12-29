@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0178",
+  "marca": "Fiat",
+  "modelo": "Cronos",
+  "versao": "Precision 1.8 16V Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 119985,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Cronos Precision para famílias que querem um sedã automático bem equipado e com porta-malas amplo. Com 119.985 km, motor 1.8 flex, central multimídia e sensor de estacionamento, ele facilita o dia a dia e as viagens mais longas.",
+  "itens": [
+    "Central multimídia",
+    "Sensor de estacionamento",
+    "Controle de velocidade",
+    "Rodas de liga leve",
+    "Comandos de áudio no volante",
+    "Controle de estabilidade e tração",
+    "Ar-condicionado",
+    "Direção elétrica"
+  ],
+  "descricao": "Cronos Precision 1.8 flex com câmbio automático, central multimídia e amplo porta-malas. Sedã confortável e bem equipado para a família, na cidade e na estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

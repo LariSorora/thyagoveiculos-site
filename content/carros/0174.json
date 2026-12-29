@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0174",
+  "marca": "Volkswagen",
+  "modelo": "Virtus",
+  "versao": "MSI 1.6 16V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 127000,
+  "preco": 72900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Virtus MSI para quem precisa de um sedã espaçoso e econômico para a família. Com 127.000 km, motor 1.6 flex de manutenção simples e câmbio automático de 6 marchas, ele combina conforto no dia a dia com bom custo de uso.",
+  "itens": [
+    "Central multimídia",
+    "Volante multifuncional",
+    "Faróis com DRL",
+    "Rodas de liga leve",
+    "Faróis de neblina",
+    "Ar-condicionado",
+    "Direção elétrica"
+  ],
+  "descricao": "Virtus MSI 1.6 flex com câmbio automático de 6 marchas, central multimídia e rodas de liga leve. Sedã espaçoso e econômico, pensado para a família e para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

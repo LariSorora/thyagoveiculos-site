@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0177",
+  "marca": "Honda",
+  "modelo": "Civic",
+  "versao": "LXS 1.8 16V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 143000,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Civic LXS para quem procura um sedã confortável e confiável, com a dirigibilidade que consagrou o modelo. Com 143.000 km, motor 1.8 flex e câmbio automático, ele entrega condução suave para o dia a dia e para as viagens.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Computador de bordo",
+    "Rodas de liga leve",
+    "Vidros e travas elétricas"
+  ],
+  "descricao": "Civic LXS 1.8 flex com câmbio automático, ar-condicionado e rodas de liga leve. Sedã com amplo espaço interno e porta-malas, confortável para a rotina e para a estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0179",
+  "marca": "Honda",
+  "modelo": "City",
+  "versao": "EX 1.5 16V Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 127931,
+  "preco": 69900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este City EX para quem busca um sedã econômico, confortável e com a confiabilidade da Honda. Com 127.931 km, motor 1.5 flex e câmbio automático, ele entrega condução suave, bom espaço interno e porta-malas generoso para a família.",
+  "itens": [
+    "Volante multifuncional",
+    "Rodas de liga leve",
+    "Computador de bordo",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Vidros, travas e retrovisores elétricos"
+  ],
+  "descricao": "City EX 1.5 flex com câmbio automático, volante multifuncional e rodas de liga leve. Sedã econômico e confortável, ideal para o dia a dia e também para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

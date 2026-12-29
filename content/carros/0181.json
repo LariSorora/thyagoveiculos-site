@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0181",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Limited 1.0 12V Flex",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2023,
+  "km": 111000,
+  "preco": 69900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este HB20 Limited para quem quer um hatch moderno e completo, com histórico de revisões na concessionária. Com 111.000 km, multimídia de 8 polegadas com Apple CarPlay e Android Auto e câmera de ré, ele facilita todos os trajetos.",
+  "itens": [
+    "Central multimídia com tela de 8 polegadas",
+    "Apple CarPlay e Android Auto",
+    "Câmera de ré",
+    "Piloto automático e limitador de velocidade",
+    "Rodas de liga leve aro 15 diamantadas",
+    "6 airbags",
+    "Sensor de estacionamento traseiro",
+    "Revisões realizadas na concessionária"
+  ],
+  "descricao": "HB20 Limited 1.0 flex com câmbio manual de 5 marchas, central multimídia de 8 polegadas e câmera de ré. Hatch completo, com revisões realizadas na concessionária. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
