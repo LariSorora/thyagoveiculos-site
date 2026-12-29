@@ -152,6 +152,7 @@ const logo = (cls = '') => `<a class="logo ${cls}" href="/" aria-label="${esc(si
 
 function analytics() {
   let s = '';
+  if (site.ga4_id) s += `<script>try{var i=new URLSearchParams(location.search).get('interno');if(i==='1')localStorage.setItem('interno','1');if(i==='0')localStorage.removeItem('interno');if(localStorage.getItem('interno')==='1')window['ga-disable-${esc(site.ga4_id)}']=true}catch(e){}</script>`;
   if (site.ga4_id) s += `<script async src="https://www.googletagmanager.com/gtag/js?id=${esc(site.ga4_id)}"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','${esc(site.ga4_id)}');</script>`;
   if (site.meta_pixel_id) s += `<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');fbq('init','${esc(site.meta_pixel_id)}');fbq('track','PageView');</script>`;
   return s;

@@ -116,6 +116,7 @@ module.exports = ({ site, esc }) => {
         sec('O que são cookies', 'Cookies são pequenos arquivos salvos no seu navegador que permitem reconhecer visitas e medir o uso do site.'),
         sec('Quais usamos', ul([
           '<b>Essenciais:</b> necessários para o site funcionar. Não identificam você.',
+          '<b>Origem da visita:</b> guarda no seu navegador, por até 30 dias, o canal pelo qual você chegou ao site (por exemplo, Google ou Instagram). Uma sigla com essa origem aparece na mensagem do WhatsApp, e você pode apagá-la antes de enviar.',
           '<b>Análise</b> (Google Analytics, quando ativo): medem visitas, páginas vistas e cliques nos botões de contato, de forma agregada.',
           '<b>Publicidade</b> (Pixel da Meta, quando ativo): permitem mostrar anúncios no Instagram e no Facebook para quem visitou o site.',
         ])),

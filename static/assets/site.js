@@ -10,6 +10,49 @@
     btn.setAttribute('aria-expanded', aberto);
   });
 
+  // origem da visita: último canal conhecido, guardado por 30 dias, vira a sigla [Site-XX] na mensagem do WhatsApp
+  var ler = function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  var gravar = function (k, v) { try { localStorage.setItem(k, v); } catch (e) { } };
+  var descobrirOrigem = function () {
+    var q = new URLSearchParams(location.search), h = '';
+    try { h = document.referrer ? new URL(document.referrer).hostname.replace(/^www\./, '') : ''; } catch (e) { }
+    if (h === location.hostname.replace(/^www\./, '')) h = '';
+    var fonte = (q.get('utm_source') || '').toLowerCase(), meio = (q.get('utm_medium') || '').toLowerCase();
+    if (q.get('gclid') || q.get('gbraid') || q.get('wbraid') || /^(cpc|ppc|paid.*|ads?|anuncio)$/.test(meio)) return 'AD';
+    if ((q.get('utm_campaign') || '').toLowerCase() === 'perfil') return 'PG';
+    var f = fonte || h;
+    if (!f) return q.get('fbclid') ? 'FB' : '';
+    if (/instagram|^ig$/.test(f)) return 'IG';
+    if (/facebook|^fb$|^m\.me$/.test(f)) return 'FB';
+    if (/chatgpt|openai|perplexity|claude|gemini|copilot/.test(f)) return 'IA';
+    if (/(^|\.)google\.|^google$|googlequicksearchbox/.test(f)) return 'GO';
+    return 'OU';
+  };
+  var origem = descobrirOrigem(), guardada = (ler('origem') || '').split('|');
+  if (origem) gravar('origem', origem + '|' + Date.now());
+  else origem = guardada[0] && Date.now() - Number(guardada[1]) < 2592e6 ? guardada[0] : 'DI';
+  $$('a[data-wa]').forEach(function (a) {
+    try {
+      var u = new URL(a.href), t = u.searchParams.get('text') || '', sigla = '[Site-' + origem + ']';
+      // mensagens que terminam em "Procuro: " ficam com o final livre para o cliente completar
+      var novo = /: ?$/.test(t) ? t.replace(/([.!] )([^.!]*: ?)$/, '$1' + sigla + ' $2') : t + '\n' + sigla;
+      a.href = u.origin + u.pathname + '?text=' + encodeURIComponent(novo);
+    } catch (e) { }
+  });
+
+  // confirmação do link que tira as visitas internas das métricas (?interno=1 liga, ?interno=0 desliga)
+  var interno = new URLSearchParams(location.search).get('interno');
+  if (interno === '1' || interno === '0') {
+    var av = document.createElement('div');
+    av.setAttribute('role', 'status');
+    av.style.cssText = 'position:fixed;left:16px;right:16px;top:80px;z-index:999;max-width:420px;margin:auto;padding:16px 18px;border-radius:10px;background:#0f1f33;color:#fff;font-size:15px;line-height:1.45;box-shadow:0 8px 30px rgba(0,0,0,.35)';
+    av.textContent = interno === '1' ? 'Pronto! As visitas deste navegador não entram mais nas métricas do site.' : 'As visitas deste navegador voltaram a entrar nas métricas do site.';
+    if (interno === '1' && ler('interno') !== '1') av.textContent = 'Não foi possível salvar. Abra este link fora da janela anônima.';
+    document.body.appendChild(av);
+    setTimeout(function () { av.remove(); }, 9000);
+    history.replaceState(null, '', location.pathname);
+  }
+
   // mensuração: clique no WhatsApp (GA4 e Meta Pixel, se instalados)
   document.addEventListener('click', function (e) {
     var a = e.target.closest('[data-wa]');
