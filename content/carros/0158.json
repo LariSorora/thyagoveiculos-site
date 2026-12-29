@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0158",
+  "marca": "Chevrolet",
+  "modelo": "Cruze",
+  "versao": "LTZ 2 1.4 Turbo 16V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 98000,
+  "preco": 92900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Cruze LTZ 2 1.4 turbo para quem quer um sedã completo e com disposição: motor turbo, bancos em couro e pacote de assistência com alerta de colisão e permanência em faixa. Com 98.000 km, ele acomoda a família com conforto e anda bem na estrada.",
+  "itens": [
+    "Motor 1.4 Turbo 16V Flex",
+    "Câmbio automático de 6 marchas",
+    "Bancos revestidos em couro",
+    "Central multimídia MyLink de 8 polegadas com GPS, Apple CarPlay e Android Auto",
+    "Chave presencial com partida por botão",
+    "Alerta de colisão frontal e assistente de permanência em faixa",
+    "Sensores de estacionamento dianteiros e traseiros com câmera de ré",
+    "6 airbags"
+  ],
+  "descricao": "Cruze Sedan LTZ 2 1.4 turbo flex automático, com bancos em couro e MyLink de 8 polegadas com GPS. Sedã bem equipado, com alertas de colisão e de ponto cego. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

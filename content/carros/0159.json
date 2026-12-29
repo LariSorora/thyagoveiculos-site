@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0159",
+  "marca": "Chevrolet",
+  "modelo": "S10",
+  "versao": "LS 2.4 Flex 4x2 CD",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2013,
+  "km": 239600,
+  "preco": 89900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta S10 LS 2.4 flex cabine dupla para quem precisa de uma picape funcional para o trabalho e com espaço para a família. A mecânica flex é conhecida e de manutenção simples, e a cabine dupla com ar-condicionado torna o uso diário bem mais confortável.",
+  "itens": [
+    "Motor 2.4 8V Flex de até 147 cv",
+    "Câmbio manual de 5 marchas",
+    "Tração traseira 4x2",
+    "Cabine dupla com 4 portas",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Freios ABS com EBD",
+    "Airbags frontais"
+  ],
+  "descricao": "S10 LS 2.4 flex manual, cabine dupla 4x2, com ar-condicionado e direção hidráulica. Picape robusta e versátil para o trabalho, o lazer e a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

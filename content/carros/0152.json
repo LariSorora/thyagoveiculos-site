@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0152",
+  "marca": "Honda",
+  "modelo": "HR-V",
+  "versao": "EX 1.8 16V Flex",
+  "ano_fabricacao": 2020,
+  "ano_modelo": 2020,
+  "km": 89000,
+  "preco": 105800,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este HR-V EX 1.8 para quem quer um SUV confortável e confiável para a família: bancos em couro, central multimídia e câmbio automático. Com 89.000 km, ele combina espaço interno, economia e a baixa manutenção conhecida dos Honda no uso diário.",
+  "itens": [
+    "Motor 1.8 Flex",
+    "Câmbio automático",
+    "Bancos em couro",
+    "Central multimídia",
+    "Ar-condicionado digital",
+    "Direção elétrica",
+    "Rodas de liga leve aro 17",
+    "Sensor de estacionamento traseiro"
+  ],
+  "descricao": "HR-V EX 1.8 flex automático, com bancos em couro, central multimídia e ar-condicionado digital. SUV espaçoso e confortável, ideal para a família e o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

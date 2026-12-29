@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0154",
+  "marca": "Toyota",
+  "modelo": "Corolla",
+  "versao": "XEi 2.0 Flex CVT",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 130000,
+  "preco": 101900,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Corolla XEi 2.0 para quem quer um sedã automático confortável e muito bem equipado: bancos em couro, chave presencial, câmera de ré e 7 airbags. É a escolha certa para famílias que viajam com frequência e querem conforto e segurança em todos os trajetos.",
+  "itens": [
+    "Motor 2.0 Flex",
+    "Câmbio automático CVT com 7 marchas simuladas",
+    "Bancos em couro",
+    "Central multimídia Toyota Play de 7 polegadas com GPS",
+    "Chave presencial com partida por botão",
+    "Câmera de ré",
+    "Piloto automático",
+    "7 airbags"
+  ],
+  "descricao": "Corolla XEi 2.0 flex com câmbio CVT, bancos em couro e multimídia Toyota Play com GPS. Sedã espaçoso, com chave presencial, partida por botão e câmera de ré. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

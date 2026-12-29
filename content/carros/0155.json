@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0155",
+  "marca": "Toyota",
+  "modelo": "Yaris",
+  "versao": "XLS 1.5 Flex",
+  "ano_fabricacao": 2023,
+  "ano_modelo": 2023,
+  "km": 68925,
+  "preco": 99900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Yaris Sedan XLS 1.5 para quem quer um sedã atual, econômico e completo: teto solar, bancos em couro e faróis em LED. Com 68.925 km, ele traz a confiabilidade Toyota em um carro confortável para o dia a dia e econômico para manter.",
+  "itens": [
+    "Motor 1.5 Flex",
+    "Câmbio automático",
+    "Teto solar",
+    "Bancos em couro",
+    "Faróis em LED",
+    "Rodas de liga leve",
+    "Ar-condicionado"
+  ],
+  "descricao": "Yaris Sedan XLS 1.5 flex automático, com teto solar, bancos em couro e faróis em LED. Sedã confortável e econômico, com a confiabilidade Toyota. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

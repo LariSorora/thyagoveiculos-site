@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0160",
+  "marca": "Hyundai",
+  "modelo": "Creta",
+  "versao": "Pulse 1.6 16V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 70000,
+  "preco": 89900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Creta Pulse 1.6 para quem quer entrar no mundo dos SUVs com um carro confortável e espaçoso: são apenas 70.000 km para um 2018. A posição elevada de dirigir e o bom espaço interno fazem dele uma ótima escolha para a família no dia a dia e nas viagens.",
+  "itens": [
+    "Motor 1.6 16V Flex de até 130 cv",
+    "Direção elétrica",
+    "Ar-condicionado",
+    "Rodas de liga leve",
+    "Volante multifuncional",
+    "Computador de bordo",
+    "Vidros elétricos nas quatro portas",
+    "Banco do motorista com regulagem de altura"
+  ],
+  "descricao": "Creta Pulse 1.6 flex automático, com 70.000 km, direção elétrica e rodas de liga leve. SUV confortável, com ótimo espaço interno para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
