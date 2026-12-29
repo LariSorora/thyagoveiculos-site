@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0105",
+  "marca": "Honda",
+  "modelo": "HR-V",
+  "versao": "Touring 1.8 16V Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 77000,
+  "preco": 96900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta HR-V Touring para quem quer o SUV mais completo da Honda com a confiabilidade da marca. Com 77.000 km, bancos de couro, multimídia e freio de estacionamento eletrônico, ela está na versão topo de linha. É conforto para a família e tranquilidade para rodar.",
+  "itens": [
+    "Bancos de couro",
+    "Central multimídia",
+    "Câmera de ré",
+    "Piloto automático",
+    "Ar-condicionado digital",
+    "Freio de estacionamento eletrônico",
+    "Rodas de liga leve"
+  ],
+  "descricao": "HR-V Touring 1.8 automática com bancos de couro, central multimídia e câmera de ré. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
