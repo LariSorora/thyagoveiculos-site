@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0107",
+  "marca": "Fiat",
+  "modelo": "Argo",
+  "versao": "Drive 1.0 6V Flex",
+  "ano_fabricacao": 2026,
+  "ano_modelo": 2026,
+  "km": 28410,
+  "preco": 77900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Argo Drive 2026 para quem quer um hatch atual, econômico e completo. Com 28.410 km no hodômetro, central multimídia e direção elétrica, ele está pronto para a rotina sem gastos extras. É carro novo no uso, com manutenção barata e boa revenda.",
+  "itens": [
+    "Ar-condicionado",
+    "Central multimídia",
+    "Direção elétrica",
+    "Rodas de liga leve",
+    "Vidros elétricos",
+    "Freios ABS",
+    "Chave canivete"
+  ],
+  "descricao": "Argo Drive 1.0 manual com central multimídia, direção elétrica e rodas de liga leve. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
