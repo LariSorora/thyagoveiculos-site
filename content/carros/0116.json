@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0116",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "Joy 1.0 MPFI 8V Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2018,
+  "km": 120419,
+  "preco": 44900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Onix Joy para quem quer o hatch mais procurado do Brasil com manutenção barata. Com 120.419 km no hodômetro, motor 1.0 flex e pacote completo, ele está pronto para o dia a dia. É economia, peças fáceis e boa revenda em um carro só.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Freios ABS",
+    "Bluetooth",
+    "Airbag motorista e passageiro"
+  ],
+  "descricao": "Onix Joy 1.0 manual, completo, com freios ABS e Bluetooth. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
