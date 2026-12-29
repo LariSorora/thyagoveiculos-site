@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0208",
+  "marca": "Volkswagen",
+  "modelo": "Voyage",
+  "versao": "Highline 1.6 MI 8V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 150263,
+  "preco": 44990,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Voyage Highline 1.6 para quem precisa de um sedã espaçoso com porta-malas grande. Com 150.263 km e a versão Highline completa, ele atende bem a família e o trabalho. É espaço e mecânica conhecida por um valor acessível.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros e travas elétricas",
+    "Alarme",
+    "Farol de neblina",
+    "Freios ABS e airbag",
+    "Som original com CD player",
+    "Desembaçador traseiro"
+  ],
+  "descricao": "Voyage Highline 1.6 manual, sedã completo com porta-malas grande, farol de neblina e som original. Ideal para a família e para o trabalho. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

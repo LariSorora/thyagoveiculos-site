@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0203",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.4 Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 134000,
+  "preco": 50900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Onix LT 1.4 para quem quer um hatch completo e econômico para o dia a dia. Com 134.000 km, motor 1.4 flex de até 106 cv e porta-malas de 280 litros, ele responde bem na cidade e na estrada. É praticidade com manutenção conhecida e barata.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Rádio com Bluetooth e entrada USB",
+    "Computador de bordo",
+    "Freios ABS",
+    "Airbags frontais"
+  ],
+  "descricao": "Onix LT 1.4 flex com câmbio manual de 5 marchas, ar-condicionado e rádio com Bluetooth e entrada USB. Hatch prático e econômico para a rotina e para a estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

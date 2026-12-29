@@ -1,0 +1,28 @@
+{
+  "status": "disponivel",
+  "ref": "0213",
+  "marca": "Fiat",
+  "modelo": "Uno",
+  "versao": "Way 1.4 Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 137955,
+  "preco": 42900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Uno Way 1.4 para quem quer um hatch alto, econômico e completo. Com 137.955 km, multimídia com câmera de ré e motor 1.4 flex, ele facilita o dia a dia na cidade. É praticidade com manutenção simples e barata.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros e travas elétricas",
+    "Alarme",
+    "Multimídia com câmera de ré"
+  ],
+  "descricao": "Uno Way 1.4 flex manual, completo, com multimídia e câmera de ré. Hatch econômico e prático para a rotina. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

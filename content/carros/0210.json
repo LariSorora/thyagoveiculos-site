@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0210",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Comfort 1.0 12V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 187955,
+  "preco": 43900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este HB20 Comfort 1.0 para quem quer um carro econômico, compacto e funcional. Com 187.955 km e motor 1.0 flex de 3 cilindros, ele funciona bem como primeiro carro e nos deslocamentos diários. É praticidade com ótimo custo-benefício.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Banco do motorista com regulagem de altura",
+    "Desembaçador traseiro",
+    "Airbags frontais"
+  ],
+  "descricao": "HB20 Comfort 1.0 flex com câmbio manual de 5 marchas, ar-condicionado e direção hidráulica. Hatch econômico e prático para a rotina. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0221",
+  "marca": "Renault",
+  "modelo": "Sandero",
+  "versao": "Expression 1.0 16V Flex",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2015,
+  "km": 141098,
+  "preco": 36900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Sandero Expression 1.0 para quem busca economia, espaço interno e tecnologia por menos de R$ 37 mil. Com 141.098 km, central multimídia, câmera de ré e porta-malas de 320 litros, ele é completo para o dia a dia. É espaço e equipamento acima da média da faixa.",
+  "itens": [
+    "Central multimídia",
+    "Câmera de ré",
+    "Sensor de estacionamento",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "GPS integrado",
+    "Rádio com Bluetooth e entrada USB",
+    "Freios ABS"
+  ],
+  "descricao": "Sandero Expression 1.0 flex manual, com central multimídia, câmera de ré e sensor de estacionamento. Acompanha manual do proprietário e chave cópia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

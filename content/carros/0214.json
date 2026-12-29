@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0214",
+  "marca": "Renault",
+  "modelo": "Sandero",
+  "versao": "Stepway 1.6 8V Flex",
+  "ano_fabricacao": 2016,
+  "ano_modelo": 2016,
+  "km": 133242,
+  "preco": 41900,
+  "fipe": 40819,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Laranja",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Sandero Stepway 1.6 para quem quer um hatch alto, robusto e econômico. Com 133.242 km, central multimídia Media Nav e sensor de estacionamento, ele tem posição de dirigir elevada e suspensão reforçada. É versatilidade para a cidade e para a estrada.",
+  "itens": [
+    "Central multimídia Media Nav com tela touchscreen",
+    "Ar-condicionado",
+    "Comandos no volante",
+    "Sensor de estacionamento traseiro",
+    "Faróis de neblina",
+    "Rodas de liga leve",
+    "Rack de teto",
+    "Retrovisores elétricos"
+  ],
+  "descricao": "Sandero Stepway 1.6 flex manual, com central multimídia Media Nav, sensor de estacionamento traseiro e rodas de liga leve. Hatch alto e robusto para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

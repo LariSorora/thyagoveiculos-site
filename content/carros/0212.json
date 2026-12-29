@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0212",
+  "marca": "Chevrolet",
+  "modelo": "Astra",
+  "versao": "Advantage 2.0 MPFI Flex",
+  "ano_fabricacao": 2010,
+  "ano_modelo": 2011,
+  "km": 169859,
+  "preco": 42900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Sedã",
+  "cor": "Bege",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Astra Advantage 2.0 para quem quer um sedã com motor forte e espaço para a família. Com 169.859 km, rodas de liga leve e a versão Advantage completa, ele entrega desempenho que os modelos mais novos da faixa não têm. É um clássico confiável para o dia a dia e viagens.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Retrovisores elétricos",
+    "Alarme",
+    "Rodas de liga leve",
+    "CD player original"
+  ],
+  "descricao": "Astra Advantage 2.0 flex manual, sedã completo com rodas de liga leve, CD player original e aerofólio traseiro. Motor forte e espaço para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0219",
+  "marca": "Ford",
+  "modelo": "Ka",
+  "versao": "SE 1.0 Flex",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 117234,
+  "preco": 36900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Ka SE 1.0 para quem busca economia de combustível e manutenção barata em um hatch completo. Com 117.234 km registrados no painel, ele é ágil no trânsito e perfeito como primeiro carro. É praticidade para o dia a dia sem pesar no bolso.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Som original Ford",
+    "Airbags",
+    "Freios ABS"
+  ],
+  "descricao": "Ka SE 1.0 flex manual, versão SE completa, com ar-condicionado, direção hidráulica e som original Ford. Hatch econômico e ágil para a cidade. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

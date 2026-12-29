@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0217",
+  "marca": "Volkswagen",
+  "modelo": "Parati",
+  "versao": "Track & Field 1.6",
+  "ano_fabricacao": 2008,
+  "ano_modelo": 2008,
+  "km": 180000,
+  "preco": 38900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Utilitário",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta Parati Track & Field 1.6 para quem precisa de espaço de sobra para a família, o trabalho e as viagens. Com 180.000 km, rack de teto e visual exclusivo da versão, ela é uma perua versátil e cada vez mais rara de encontrar. É espaço e praticidade em um carro só.",
+  "itens": [
+    "Versão especial Track & Field",
+    "Rodas de liga leve",
+    "Rack de teto",
+    "Faróis auxiliares",
+    "Amplo espaço interno",
+    "Porta-malas espaçoso"
+  ],
+  "descricao": "Parati Track & Field 1.6, perua completa com rodas de liga leve, rack de teto e porta-malas espaçoso. Versátil para o trabalho e para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

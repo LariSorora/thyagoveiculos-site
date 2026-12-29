@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0211",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.0 FlexPower",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 136000,
+  "preco": 43900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Vermelho",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Onix LT 1.0 para quem procura um hatch econômico e prático por menos de R$ 44 mil. Com 136.000 km e motor 1.0 FlexPower, ele gasta pouco e resolve bem os trajetos urbanos. É uma opção versátil para o dia a dia.",
+  "itens": [
+    "Ar-condicionado",
+    "Vidros e travas elétricas",
+    "Computador de bordo",
+    "Sistema de som",
+    "Freios ABS",
+    "Airbags frontais"
+  ],
+  "descricao": "Onix LT 1.0 FlexPower manual, com ar-condicionado, computador de bordo e sistema de som. Hatch econômico e prático para a rotina urbana. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

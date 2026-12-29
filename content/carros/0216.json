@@ -1,0 +1,34 @@
+{
+  "status": "disponivel",
+  "ref": "0216",
+  "marca": "Kia",
+  "modelo": "Cerato",
+  "versao": "SX Gasolina",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 180000,
+  "preco": 38900,
+  "fipe": 42254,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Cerato SX para quem quer um sedã automático com bancos em couro e central multimídia por menos de R$ 39 mil. Com 180.000 km e câmbio automático, ele entrega conforto e espaço para a família. É um pacote completo em uma faixa de preço acessível.",
+  "itens": [
+    "Bancos em couro",
+    "Central multimídia",
+    "Volante multifuncional",
+    "Ar-condicionado digital",
+    "Rodas de liga leve",
+    "Faróis de neblina",
+    "Sensor de estacionamento",
+    "Engate traseiro"
+  ],
+  "descricao": "Cerato SX gasolina automático, com bancos em couro, central multimídia e ar-condicionado digital. Sedã confortável e espaçoso para a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

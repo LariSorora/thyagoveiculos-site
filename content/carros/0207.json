@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0207",
+  "marca": "Volkswagen",
+  "modelo": "Gol",
+  "versao": "G7 1.6 Flex",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 109000,
+  "preco": 45900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Gol G7 1.6 para quem quer potência e economia em um hatch completo. Com 109.000 km e motor 1.6 flex, ele tem desempenho de sobra para a cidade e para viagens. É um carro confiável, de manutenção simples e fácil de revender.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos",
+    "Travas elétricas",
+    "Sistema de som",
+    "Computador de bordo"
+  ],
+  "descricao": "Gol G7 1.6 flex com câmbio manual de 5 marchas, ar-condicionado e computador de bordo. Hatch completo e prático para o dia a dia e para viagens. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

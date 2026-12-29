@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0209",
+  "marca": "Hyundai",
+  "modelo": "HB20",
+  "versao": "Comfort Plus 1.0 12V Flex",
+  "ano_fabricacao": 2012,
+  "ano_modelo": 2013,
+  "km": 189000,
+  "preco": 43900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Prata",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este HB20 Comfort Plus 1.0 para quem busca economia de combustível e manutenção acessível. Com 189.000 km e motor 1.0 flex de até 80 cv, ele é uma opção versátil para o trabalho e o uso diário. É um dos hatches mais populares do Brasil, com peças fáceis de encontrar.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Computador de bordo",
+    "Freios ABS com EBD",
+    "Airbags frontais",
+    "Porta-malas de 300 litros"
+  ],
+  "descricao": "HB20 Comfort Plus 1.0 flex com câmbio manual de 5 marchas, ar-condicionado e computador de bordo. Hatch econômico e versátil para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

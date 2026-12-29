@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0202",
+  "marca": "Renault",
+  "modelo": "Duster",
+  "versao": "Dynamique 2.0 16V Flex 4x2",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 159500,
+  "preco": 52900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Duster Dynamique 2.0 para quem quer um SUV alto, espaçoso e com câmbio automático sem passar de R$ 53 mil. Com 159.500 km, central multimídia e porta-malas de 475 litros, ela serve bem à família no dia a dia e nas viagens. É robustez e espaço interno em um pacote só.",
+  "itens": [
+    "Central multimídia",
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Rodas de liga leve aro 16",
+    "Vidros elétricos nas quatro portas",
+    "Computador de bordo",
+    "Faróis de neblina",
+    "Freios ABS com EBD"
+  ],
+  "descricao": "Duster Dynamique 2.0 automática, com central multimídia, rodas de liga leve aro 16 e amplo porta-malas de 475 litros. Acompanha manual do proprietário e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

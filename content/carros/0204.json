@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0204",
+  "marca": "Chevrolet",
+  "modelo": "Onix",
+  "versao": "LT 1.4 Flex",
+  "ano_fabricacao": 2013,
+  "ano_modelo": 2014,
+  "km": 154000,
+  "preco": 47900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Onix LT 1.4 para quem procura um hatch econômico e confortável por menos de R$ 48 mil. Com 154.000 km, motor 1.4 flex e câmbio manual de 5 marchas, ele encara bem a cidade e a estrada. É uma escolha prática para o primeiro carro ou para o uso diário.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção hidráulica",
+    "Vidros elétricos dianteiros",
+    "Travas elétricas",
+    "Rádio com entrada USB",
+    "Freios ABS",
+    "Airbags frontais",
+    "Alarme antifurto"
+  ],
+  "descricao": "Onix LT 1.4 flex com câmbio manual de 5 marchas, ar-condicionado e direção hidráulica. Hatch prático, econômico e confortável para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

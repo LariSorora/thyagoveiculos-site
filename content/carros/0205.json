@@ -1,0 +1,27 @@
+{
+  "status": "disponivel",
+  "ref": "0205",
+  "marca": "Fiat",
+  "modelo": "Mobi",
+  "versao": "Drive 1.0",
+  "ano_fabricacao": 2018,
+  "ano_modelo": 2018,
+  "km": 138000,
+  "preco": 46900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Mobi Drive 1.0 para quem precisa de um carro compacto, econômico e fácil de estacionar. Com 138.000 km e motor 1.0, ele é ideal para trabalhar, estudar e circular pela cidade gastando pouco. É mobilidade prática para a rotina.",
+  "itens": [
+    "Motor 1.0",
+    "Câmbio manual",
+    "4 portas",
+    "Versão Drive completa"
+  ],
+  "descricao": "Mobi Drive 1.0 manual, compacto e econômico, ideal para o uso urbano. Carro prático e fácil de estacionar para o dia a dia. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

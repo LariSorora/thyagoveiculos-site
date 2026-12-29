@@ -1,0 +1,33 @@
+{
+  "status": "disponivel",
+  "ref": "0215",
+  "marca": "Ford",
+  "modelo": "EcoSport",
+  "versao": "Freestyle 1.6 Flex",
+  "ano_fabricacao": 2011,
+  "ano_modelo": 2011,
+  "km": 107136,
+  "preco": 39900,
+  "fipe": 39882,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Preto",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico esta EcoSport Freestyle 1.6 para quem quer um SUV completo por menos de R$ 40 mil. Com 107.136 km, bancos em couro e manual e chave reserva, ela entrega espaço e altura para a família. É uma opção espaçosa e equipada na faixa de preço.",
+  "itens": [
+    "Bancos em couro",
+    "Ar-condicionado",
+    "Som original",
+    "Rodas de liga leve",
+    "Faróis de neblina",
+    "Rack de teto",
+    "Engate traseiro"
+  ],
+  "descricao": "EcoSport Freestyle 1.6 flex manual, com bancos em couro, rodas de liga leve e rack de teto. Acompanha manual do proprietário e chave reserva. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
