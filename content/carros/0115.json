@@ -1,0 +1,30 @@
+{
+  "status": "disponivel",
+  "ref": "0115",
+  "marca": "Renault",
+  "modelo": "Kwid",
+  "versao": "Zen 1.0 12V SCE Flex",
+  "ano_fabricacao": 2022,
+  "ano_modelo": 2023,
+  "km": 67032,
+  "preco": 48900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Kwid Zen para quem quer um dos carros mais econômicos do Brasil com visual de SUV compacto. Com 67.032 km no hodômetro, direção elétrica e boa altura do solo, ele é fácil de dirigir e estacionar. É economia de verdade para a rotina da cidade.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Vidros elétricos",
+    "Alarme",
+    "Airbag motorista e passageiro",
+    "Entrada USB",
+    "Banco do motorista com ajuste de altura"
+  ],
+  "descricao": "Kwid Zen 1.0 manual com ar-condicionado, direção elétrica e entrada USB. Preço promocional para pagamento à vista; com troca, o valor é reavaliado. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
