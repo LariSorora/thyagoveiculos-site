@@ -18,6 +18,8 @@
   ],
   "horario": "Atendimento online todos os dias até 23h",
   "car_hunter_valor": "R$ 1.000",
+  "indexar": true,
+  "featurable_id": "",
   "ga4_id": "",
   "meta_pixel_id": "",
   "numeros": [

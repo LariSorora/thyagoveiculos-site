@@ -1,0 +1,31 @@
+name: Atualizar avaliações do Google
+
+on:
+  schedule:
+    - cron: '17 9 * * *' # todo dia às 6h17 de Brasília
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency: avaliacoes
+
+jobs:
+  atualizar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node src/atualiza-avaliacoes.js
+      - name: Salvar se houver novidade
+        run: |
+          git add content/avaliacoes.json
+          if [ -f content/google-resumo.json ]; then git add content/google-resumo.json; fi
+          git diff --cached --quiet && exit 0
+          git config user.name "Avaliações do Google"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Atualiza avaliações do Google"
+          git pull --rebase origin main
+          git push

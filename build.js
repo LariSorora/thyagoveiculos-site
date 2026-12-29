@@ -1,16 +1,27 @@
 // Gera o site estático em /dist a partir de /content.
-// Uso: node build.js   (INDEXAR=1 libera o Google; sem isso o site fica noindex)
+// Uso: node build.js   ("indexar": true em content/site.json libera o Google; versões de teste ficam sempre noindex)
 'use strict';
 const fs = require('fs');
 const path = require('path');
 
 const ROOT = __dirname;
 const OUT = path.join(ROOT, 'dist');
-const INDEXAR = process.env.INDEXAR === '1';
 const HOJE = new Date();
 const HOJE_ISO = HOJE.toISOString().slice(0, 10);
 const site = JSON.parse(fs.readFileSync(path.join(ROOT, 'content/site.json'), 'utf8'));
-if (process.env.URL && INDEXAR) site.url = process.env.URL;
+// Só a versão oficial (branch main no Cloudflare) entra no Google. Prévias de outros branches e o Netlify ficam fora.
+const VERSAO_TESTE = Boolean(process.env.NETLIFY) || Boolean(process.env.CF_PAGES_BRANCH && process.env.CF_PAGES_BRANCH !== 'main');
+const INDEXAR = site.indexar === true && !VERSAO_TESTE;
+// Nota e total do Google, gravados por src/atualiza-avaliacoes.js
+const resumoArq = path.join(ROOT, 'content/google-resumo.json');
+if (fs.existsSync(resumoArq)) {
+  const g = JSON.parse(fs.readFileSync(resumoArq, 'utf8'));
+  if (g.nota && g.total) {
+    site.google_nota = g.nota;
+    site.google_avaliacoes = g.total;
+    site.numeros = site.numeros.map(n => /estrelas no Google/.test(n.rotulo) ? { valor: g.nota, rotulo: `estrelas no Google, com ${g.total} avaliações` } : n);
+  }
+}
 const sitemap = [];
 const ETIQUETAS = ['Laudo cautelar 100%', 'Laudo cautelar aprovado', 'Baixa quilometragem', 'Único dono', 'Abaixo da FIPE'];
 const CH = site.car_hunter_valor;
