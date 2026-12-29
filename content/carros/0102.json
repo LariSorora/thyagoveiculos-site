@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0102",
+  "marca": "Porsche",
+  "modelo": "Macan",
+  "versao": "S 3.0 V6 Bi-Turbo",
+  "ano_fabricacao": 2015,
+  "ano_modelo": 2015,
+  "km": 128481,
+  "preco": 214900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Macan S para quem quer um SUV premium de verdade: V6 biturbo de 340 cv, câmbio PDK e tração integral. Com 128.481 km, ele rodou pouco para um 2015 e mantém o acabamento e a presença que só um Porsche tem. É desempenho com conforto para todos os dias.",
+  "itens": [
+    "Motor 3.0 V6 Bi-Turbo de 340 cv",
+    "Câmbio automático PDK",
+    "Tração integral",
+    "Bancos de couro",
+    "Central multimídia",
+    "Rodas de liga leve"
+  ],
+  "descricao": "Macan S 3.0 V6 Bi-Turbo com câmbio PDK, tração integral e bancos de couro. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
