@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0165",
+  "marca": "Fiat",
+  "modelo": "Toro",
+  "versao": "Endurance 1.8 16V Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 130000,
+  "preco": 83900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "Picape",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico esta Toro Endurance para quem precisa transportar carga sem abrir mão do espaço da cabine dupla para a família. Com 130.000 km, câmbio automático de 6 marchas, piloto automático e protetor de caçamba, ela está pronta para a rotina de trabalho.",
+  "itens": [
+    "Cabine dupla",
+    "Piloto automático",
+    "Sistema Start&Stop",
+    "Controle de estabilidade e tração",
+    "Protetor de caçamba",
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Computador de bordo"
+  ],
+  "descricao": "Toro Endurance 1.8 flex cabine dupla com câmbio automático de 6 marchas e protetor de caçamba. Praticidade para o trabalho com conforto para levar a família. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

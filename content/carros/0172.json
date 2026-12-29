@@ -1,0 +1,32 @@
+{
+  "status": "disponivel",
+  "ref": "0172",
+  "marca": "Nissan",
+  "modelo": "Kicks",
+  "versao": "S Direct 1.6 16V Flex",
+  "ano_fabricacao": 2019,
+  "ano_modelo": 2019,
+  "km": 69000,
+  "preco": 78500,
+  "cambio": "CVT",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [
+    "Baixa quilometragem"
+  ],
+  "parecer": "Indico este Kicks S Direct para quem busca um SUV completo e econômico com baixa quilometragem. Com 69.000 km, câmbio XTRONIC CVT, bancos Zero Gravity e porta-malas de 432 litros, ele atende bem à família na cidade e nas viagens.",
+  "itens": [
+    "Bancos dianteiros Zero Gravity",
+    "Porta-malas de 432 litros",
+    "Ar-condicionado",
+    "Volante multifuncional",
+    "Controle eletrônico de estabilidade",
+    "Assistente de partida em rampas",
+    "Sistema de áudio com Bluetooth e USB"
+  ],
+  "descricao": "Kicks S Direct 1.6 flex com câmbio automático XTRONIC CVT, direção elétrica e porta-malas de 432 litros. SUV espaçoso e econômico, com 69.000 km rodados. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

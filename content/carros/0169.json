@@ -1,0 +1,27 @@
+{
+  "status": "disponivel",
+  "ref": "0169",
+  "marca": "Ford",
+  "modelo": "Fusion",
+  "versao": "Titanium AWD 2.0 16V",
+  "ano_fabricacao": 2014,
+  "ano_modelo": 2014,
+  "km": 148000,
+  "preco": 78900,
+  "cambio": "Automático",
+  "combustivel": "Gasolina",
+  "categoria": "Sedã",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Fusion Titanium AWD para quem quer um sedã grande, completo e com tração integral. Com 148.000 km, teto solar e bancos com ajuste elétrico, ele entrega o conforto e a presença da versão topo de linha para viajar com a família.",
+  "itens": [
+    "Teto solar",
+    "Bancos com ajuste elétrico",
+    "Tração AWD integral",
+    "Câmbio automático"
+  ],
+  "descricao": "Fusion Titanium AWD 2.0 com câmbio automático, teto solar e bancos com ajuste elétrico. Sedã completo, com tração integral e ótimo conforto para o dia a dia e para a estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}

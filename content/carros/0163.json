@@ -1,0 +1,31 @@
+{
+  "status": "disponivel",
+  "ref": "0163",
+  "marca": "Nissan",
+  "modelo": "Kicks",
+  "versao": "SV 1.6 16V Flex",
+  "ano_fabricacao": 2021,
+  "ano_modelo": 2021,
+  "km": 69254,
+  "preco": 85900,
+  "cambio": "Automático",
+  "combustivel": "Flex",
+  "categoria": "SUV",
+  "cor": "Cinza",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Kicks SV para quem quer um SUV econômico, espaçoso e fácil de manobrar na cidade. Com 69.254 km, câmera de ré, central multimídia e botão Start/Stop, ele entrega o pacote completo da versão SV para a rotina da família.",
+  "itens": [
+    "Central multimídia",
+    "Câmera de ré",
+    "Botão Start/Stop",
+    "Rodas de liga leve",
+    "Assistente de partida em rampa",
+    "Espelhamento da tela do celular",
+    "Ar-condicionado",
+    "Direção elétrica"
+  ],
+  "descricao": "Kicks SV 1.6 flex com câmbio automático, central multimídia e câmera de ré. SUV com posição de dirigir elevada e bom espaço interno, confortável na cidade e na estrada. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições. Pagamento à vista via PIX ou transferência.",
+  "destaque": false
+}
