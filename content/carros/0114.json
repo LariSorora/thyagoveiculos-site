@@ -1,0 +1,29 @@
+{
+  "status": "disponivel",
+  "ref": "0114",
+  "marca": "Volkswagen",
+  "modelo": "Up",
+  "versao": "Track 1.0 Flex",
+  "ano_fabricacao": 2017,
+  "ano_modelo": 2017,
+  "km": 200000,
+  "preco": 49900,
+  "cambio": "Manual",
+  "combustivel": "Flex",
+  "categoria": "Hatch",
+  "cor": "Branco",
+  "origem": "Loja parceira",
+  "data_entrada": "2026-12-29",
+  "etiquetas": [],
+  "parecer": "Indico este Up Track para quem quer um compacto econômico, alto e fácil de dirigir na cidade. Com 200.000 km, ar-condicionado e direção elétrica, ele mantém o custo baixo que fez o Up famoso. É uma opção prática para o dia a dia e para quem está começando.",
+  "itens": [
+    "Ar-condicionado",
+    "Direção elétrica",
+    "Freios ABS",
+    "Travas elétricas",
+    "Vidros elétricos",
+    "Faróis de neblina"
+  ],
+  "descricao": "Up Track 1.0 manual com ar-condicionado, direção elétrica e faróis de neblina. Aceita veículo na troca mediante avaliação. Financiamento em até 60x, sujeito à análise de crédito, e cartão de crédito em até 18x, mediante consulta de taxas e condições.",
+  "destaque": false
+}
